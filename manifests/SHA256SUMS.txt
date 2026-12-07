@@ -10,7 +10,7 @@ e99aa816e2f255a8de785944b41b1e3d00b52906a14bf9f986bec2d635487cfa  ./.scratch/dhp
 2a8bec49c7fb4e7c267db50d50a55f6ded9fd5d25769e44a95af00b6a157d457  ./.scratch/dhp/165-166-crops.txt
 159538a7298fdaf8153e8ca904eaeb9174158f7c424f69c28ef2e721b7c77f33  ./.scratch/dhp/167-170-crops.txt
 c8af51aba9879356fe630be41d44c7eba0e6ca5a5df0e2f72030cb53b74233aa  ./CALL-FOR-HELP.md
-16419638fe2b3ef604ab40ca292381be0b9f7effcc6adf6dfdc6542f7e0cc745  ./CHANGELOG.md
+f2005fb25988dfc1a98c3fbcef9b65fd182341a990b235af39239c65e4fef6df  ./CHANGELOG.md
 fd2c788190e64fbb2c95dd9135fe60111adfcaa5547c7dffc73d902fc8c6bc54  ./CONTRIBUTORS.md
 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5  ./LICENSE
 fc503da1528f13953edf596ad6c88f8d2cd4efe07f2dff973f1542ebe03f36d9  ./README.md
@@ -137,6 +137,9 @@ c5d9d3e4e15405a82b03f0c75588fe1e7619184e5c03fcae0ffa137a0a13faad  ./decisions/20
 a14cfe466eec57f2c43a789f860615be2cdef1459c2ab5fc0af5dc936eca0c84  ./decisions/2026-11-20-dhp-sukhavagga-197-200-subagent.md
 b0423604627c5832bfe5147e41dca021e5befdacd9de0a6c9b66766efb515ea9  ./decisions/2026-11-20-dhp-sukhavagga-197-200.md
 554f8b074caa30505203caf8fbd64ac5ddcf1866d9a03e9c21c61e4fe1dc1d7f  ./decisions/2026-11-20.md
+ff6c8f144a7784f2cc0354df6552817c625d6160af00e553b7b6443657ce0c2f  ./decisions/2026-12-05-dhp-sukhavagga-201-204.md
+a442ddd9688fed1dca4e6484b1f0289b9053db62fec4e344b6d9af3b5e220a88  ./decisions/2026-12-05.md
+3ea69bb59f31f2f60b9bc605487d53566fa6aee8b29f68170d8fdf3ed075dc4b  ./decisions/2026-12-06.md
 a93395cda3c770fca4530ab8ce6bc259a58eddf0e571466df5f33f2b5ecc2a7d  ./docs/Gemfile
 e97ba4d82ad2abd7e6640b17ae58f4de2a50d8bc4b0ca31553d09b05c68c6cca  ./docs/Global-Buddhist-Canon-Transmission-Timeline.pdf
 27d710b6434f8e0e33d052796102414b87a4ac339ae758752f596dacef9e33af  ./docs/Sushruta-Tibetan-Project-Plan.docx
