@@ -10,12 +10,12 @@ e99aa816e2f255a8de785944b41b1e3d00b52906a14bf9f986bec2d635487cfa  ./.scratch/dhp
 2a8bec49c7fb4e7c267db50d50a55f6ded9fd5d25769e44a95af00b6a157d457  ./.scratch/dhp/165-166-crops.txt
 159538a7298fdaf8153e8ca904eaeb9174158f7c424f69c28ef2e721b7c77f33  ./.scratch/dhp/167-170-crops.txt
 c8af51aba9879356fe630be41d44c7eba0e6ca5a5df0e2f72030cb53b74233aa  ./CALL-FOR-HELP.md
-e3fd725ff677b1589df50989c4938d12ac0518582c321b6650b73c083d6ea30e  ./CHANGELOG.md
+4e32cedacf2fa1ac1ebcd73bf034be0ca80324d7d577480c863f48932f5550ea  ./CHANGELOG.md
 fd2c788190e64fbb2c95dd9135fe60111adfcaa5547c7dffc73d902fc8c6bc54  ./CONTRIBUTORS.md
 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5  ./LICENSE
 fc503da1528f13953edf596ad6c88f8d2cd4efe07f2dff973f1542ebe03f36d9  ./README.md
 efee61822384176cf960bd2c27ddf56952bf4edf9bbeb4e2b371a090c54626fa  ./RESOURCE-QUEUE.md
-fb2c11ced93a61ee302af2ebb32c7d99fa88d70460c73b6896c2bc7ed23bfc11  ./ROADMAP.md
+a4c35bd472a2e7664d795d64f7580ec9150a63c818f28ecf0d027011ae576619  ./ROADMAP.md
 52cd8b24127db93536ab7c391b5c86b7a40a63ff4271c71e5fe43d7245512f9a  ./announcements/PROMO-KIT.md
 fdc9867115beadd511b81c8f9e2f69b2ed990f1ee4fe5fdd1f894f505f816df1  ./announcements/academic-mailing-list-call.md
 e258560b3459ebfbf0e3c805adc681642fb84df9f8e1de5dc6d2961d15792d4e  ./announcements/blockchain-community-cn.md
@@ -144,7 +144,10 @@ cab5a3ee09a31c52e7cf1fbccf8d3e9f1c36cf11c2b7a0b755b39dfb6a8353dc  ./decisions/20
 f04095356b90723a017fabc3afe87bb6c29453af99df6f178f8cfd6eb66c7b03  ./decisions/2026-12-07.md
 b07b25f1eace294653a85bec644219c05cd9cbeb9b6e9c6732511d42dc77f79b  ./decisions/2026-12-08-dhp-sukhavagga-201-204.md
 813f0bf5402fc6c287843074aed536238dcb4003175edf6a1c544d966550a7d3  ./decisions/2026-12-08.md
+b766ec2b0fbb8d783621181d25ac7e32b630bec28e2c617a34942a4474427adc  ./decisions/2026-12-09-dhp-sukhavagga-201-204-subagent.md
+54c7732785a7ed80a98648f70bffba6a99a37e68d1a082272042b3d5159dbd37  ./decisions/2026-12-09-dhp-sukhavagga-201-204.md
 4da10e9f1efbbcafb770f50dc24bb23b2910ef2f03dda2a16b27e10a25057970  ./decisions/2026-12-09.md
+53d9cc646f0b848a791856085fbf37dd0962066c15920821c571c7760e488778  ./decisions/2026-12-10.md
 a93395cda3c770fca4530ab8ce6bc259a58eddf0e571466df5f33f2b5ecc2a7d  ./docs/Gemfile
 e97ba4d82ad2abd7e6640b17ae58f4de2a50d8bc4b0ca31553d09b05c68c6cca  ./docs/Global-Buddhist-Canon-Transmission-Timeline.pdf
 27d710b6434f8e0e33d052796102414b87a4ac339ae758752f596dacef9e33af  ./docs/Sushruta-Tibetan-Project-Plan.docx
@@ -398,6 +401,7 @@ c294f62e273cc3d8f5cf7ec431c5d5e01e9ad613b34cffc25081eff55e2bde73  ./translations
 f7e195a114e3e2011d64b86cb7eca91d31c0b25fe2d86020ea2d372357112e39  ./translations/dhammapada/sahassavagga-112-115-4lang.md
 86c90e3cb82548c3796b873090c65facf7555b00d7d98284d1645efe2678734d  ./translations/dhammapada/sukhavagga-189-192-4lang.md
 b1365b11f1cff4b3b2c82895d1dac1ada76a0a958cf7f75c4f701c8a140dedd7  ./translations/dhammapada/sukhavagga-197-200-4lang.md
+d6aeea8bc8b925e370ddbcb79b941f7e1bfa8db1a9b0255c03f8c183f071465e  ./translations/dhammapada/sukhavagga-201-204-4lang.md
 f87d381e458f39bba9c998727c1bb8c822ce072bfb9f8f5f960571a8b8851bf6  ./translations/dhammapada/yamakavagga-1-4-4lang.md
 7cfea12b8d0da49d18272a0429ef632b890f533d982e56468304f1c0d50521be  ./translations/dhammapada/yamakavagga-13-16-4lang.md
 5337cf55904ee0fac5ac7cb06c9cdaeaf612438486026ab2d2762861c96dac25  ./translations/dhammapada/yamakavagga-17-20-4lang.md
