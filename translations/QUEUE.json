@@ -1,0 +1,67 @@
+{
+  "_comment": "Single source of truth for sarasvati-daily-content batch selection. The cron brief reads this file and takes the FIRST entry with status=pending. Do not re-derive the queue from ROADMAP/CHANGELOG prose. Created 2026-12-13 after the 12-10..12-13 crash series showed prose-derived queueing was unreliable.",
+  "_schema": "sarasvati.content.queue.v1",
+  "_rules": [
+    "Take the FIRST entry whose status is 'pending'.",
+    "Entries with status 'blocked' are SKIPPED, never silently promoted. A blocked entry may only be changed to pending by Pan, or by a run that records in decisions/ that the named blocker is resolved with evidence.",
+    "A subagent that completes a batch flips that entry to 'done' and adds 'commit' + 'completed' fields in the same commit as the content file.",
+    "Never invent a batch that is not in this file."
+  ],
+  "updated": "2026-12-13",
+  "queue": [
+    {
+      "id": "xixia-first-sample",
+      "tier": 1,
+      "rank": 1,
+      "lane": "xixia",
+      "title": "West Xixia / Tangut (Khara-Khoto) first sample",
+      "status": "blocked",
+      "blocker": "TWO open gates, both require Pan. (1) IMAGE LICENCE: the only large digital collection is EAP140/1 at eap.bl.uk, marked research-purposes-only; EAP reuse policy forbids large-scale reuse. Sarasvati must NOT mirror EAP140 images. No confirmed public-domain image source yet. (2) SAMPLE CHOICE: translations/xixia/README.md states 'Pan will choose the first sample after seeing which image source is CC BY-SA-safe.'",
+      "unblock_options": [
+        "Pan names the first sample explicitly, and accepts a TEXT-ONLY file that links to an EAP140 shelf-mark rather than mirroring images.",
+        "Pan confirms a CC-safe image source (Gorbacheva & Kychanov 1963 facsimile plates: RUS 70-year rule needs confirming; or Ningxia / National Library of China holdings; or any post-2000 CC-licensed facsimile).",
+        "Outreach letters in drafts/2026-11-02-xixia-outreach-letters.md get Pan's send approval (IOM RAS, NLC Tangut Center, Ningxia Academy, Prof. Lin Ying-chin)."
+      ],
+      "note": "This is the highest-priority item in the whole archive and it has been blocked since 2026-11-02. It is NOT blocked on effort or compute. It is blocked on two decisions only Pan can make. Surfaced to Pan 2026-12-13."
+    },
+    {
+      "id": "dhp-piyavagga-209-212",
+      "tier": 3,
+      "rank": 1,
+      "lane": "dhammapada",
+      "title": "Dhammapada Piyavagga (ch. 16) V. 209-212",
+      "status": "pending",
+      "target": "translations/dhammapada/piyavagga-209-212-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (cached)",
+        "English: Muller SBE X 1881 (cached)",
+        "Chinese: T210 TEI with line refs"
+      ],
+      "note": "Chapter 15 Sukhavagga closed 2026-12-13 with 205-208 (commit 9d23747, 57th Dhp sample). This opens chapter 16. All sources already on disk: zero-fetch."
+    },
+    {
+      "id": "dhp-piyavagga-213-216",
+      "tier": 3,
+      "rank": 2,
+      "lane": "dhammapada",
+      "title": "Dhammapada Piyavagga (ch. 16) V. 213-216",
+      "status": "pending",
+      "target": "translations/dhammapada/piyavagga-213-216-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (cached)",
+        "English: Muller SBE X 1881 (cached)",
+        "Chinese: T210 TEI with line refs"
+      ]
+    }
+  ],
+  "done_recent": [
+    {
+      "id": "dhp-sukhavagga-205-208",
+      "completed": "2026-12-13",
+      "commit": "9d23747",
+      "note": "57th Dhp sample. Closed chapter 15. Took 3 retries (12-10, 12-11, 12-12/13) due to the chained-pseudo-command failure mode now banned in the cron brief."
+    }
+  ]
+}
