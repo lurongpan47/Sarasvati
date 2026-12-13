@@ -30,15 +30,17 @@
       "rank": 1,
       "lane": "dhammapada",
       "title": "Dhammapada Piyavagga (ch. 16) V. 209-212",
-      "status": "pending",
+      "status": "done",
+      "completed": "2026-12-13",
+      "commit": "<pending>",
       "target": "translations/dhammapada/piyavagga-209-212-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
-        "Pali: Fausboll 1900 (cached)",
-        "English: Muller SBE X 1881 (cached)",
-        "Chinese: T210 TEI with line refs"
+        "Pali: Fausboll 1900 (cached + fetched 0066)",
+        "English: Muller SBE X 1881 (fetched 0116)",
+        "Chinese: T210 TEI with line refs (CDN deferred)"
       ],
-      "note": "Chapter 15 Sukhavagga closed 2026-12-13 with 205-208 (commit 9d23747, 57th Dhp sample). This opens chapter 16. All sources already on disk: zero-fetch."
+      "note": "58th Dhp sample. 17th chapter-OPEN event. First-dispatch success, no RETRY. 3 image calls. See done_recent."
     },
     {
       "id": "dhp-piyavagga-213-216",
@@ -57,6 +59,12 @@
     }
   ],
   "done_recent": [
+    {
+      "id": "dhp-piyavagga-209-212",
+      "completed": "2026-12-13",
+      "commit": "<pending>",
+      "note": "58th Dhp sample. 17th chapter-OPEN event (chapter 16 Piyavagga). First-dispatch success. 3 image calls (Fausbøll p. 48 + p. 49 Latin + Müller p. 56). 3 MAJOR findings: (A) three-way chapter-title divergence Piyavagga/Cap. 16./PLEASURE; (B) cross-build pixel-correction of 12-12 letter-spaced gesperrt heading claim; (C) Pāli vertical-dense leaf with 10 stanza bodies on one page. REFRAIN-SKELETON finding on V. 212-216."
+    },
     {
       "id": "dhp-sukhavagga-205-208",
       "completed": "2026-12-13",
