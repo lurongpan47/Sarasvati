@@ -48,13 +48,16 @@
       "rank": 2,
       "lane": "dhammapada",
       "title": "Dhammapada Piyavagga (ch. 16) V. 213-216",
-      "status": "pending",
+      "status": "done",
+      "completed": "2026-12-14",
+      "commit": "<pending>",
+      "note": "59th Dhp sample. FIRST attested COMPLETED-REFRAIN-SKELETON event (closes V. 212-216 arc opened 12-13). First-dispatch success. 5 image calls (Fausbøll p. 48 Pāli + p. 49 Latin + p. 50 Pāli pagination-confirm + p. 51 Latin + Müller p. 56). 3 MAJOR findings: (A) FIRST four-stanza apparatus-silent bloc on Fausbøll; (B) five-term Latin taxonomy jucundum/caritas/voluptas/cupiditas/desiderium; (C) Müller Victorian lexical flattening — `love` for kāma- + `greed` for taṇhā-; plus Chinese T210 TAXONOMY-COLLAPSE sub-finding (5 Pāli → 3 Chinese pairs).",
       "target": "translations/dhammapada/piyavagga-213-216-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
         "Pali: Fausboll 1900 (cached)",
         "English: Muller SBE X 1881 (cached)",
-        "Chinese: T210 TEI with line refs"
+        "Chinese: T210 TEI with line refs (CDN deferred)"
       ]
     }
   ],
