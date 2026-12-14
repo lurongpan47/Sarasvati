@@ -33,7 +33,7 @@ fi
 # temp copy instead and move it back only if it actually gained attestations.
 BEFORE_HASH=$(shasum -a 256 "$STAMP" | awk '{print $1}')
 echo "== OTS upgrade attempt =="
-TMP=$(mktemp -t sarasvati-ots).ots
+TMP=$(mktemp -t sarasvati-ots.XXXXXX).ots
 cp "$STAMP" "$TMP"
 "$OTS_BIN" upgrade "$TMP" 2>&1 || true
 TMP_HASH=$(shasum -a 256 "$TMP" | awk '{print $1}')

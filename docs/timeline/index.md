@@ -6,10 +6,10 @@ permalink: /timeline/
 
 # Global Buddhist Canon Transmission Timeline
 
-**97 events × 8 traditions.** Trilingual titles (English · 中文 · བོད་ཡིག). Living dataset — PRs welcome.
+**98 events × 8 traditions.** Trilingual titles (English · 中文 · བོད་ཡིག). Living dataset — PRs welcome.
 
 <p align="center">
-  <img src="{{ '/timeline-preview-3lang.png' | relative_url }}" alt="Timeline preview — 8 traditions, 97 events" style="max-width:100%; height:auto; border:1px solid #ddd; border-radius:6px;">
+  <img src="{{ '/timeline-preview-3lang.png' | relative_url }}" alt="Timeline preview — 8 traditions, 98 events" style="max-width:100%; height:auto; border:1px solid #ddd; border-radius:6px;">
 </p>
 
 <p style="margin: 1.5rem 0;">

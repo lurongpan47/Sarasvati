@@ -5,7 +5,7 @@ Structured extraction of the **World Buddhist Canon Transmission Timeline** (八
 ## Files
 
 - `traditions.jsonl` — 8 traditions/branches
-- `events.jsonl` — 97 canonical-transmission milestones
+- `events.jsonl` — 98 canonical-transmission milestones
 - `events.csv` — same, comma-separated
 
 ## Schema
@@ -39,7 +39,7 @@ Structured extraction of the **World Buddhist Canon Transmission Timeline** (八
 | silkroad         | 6      |
 | chinese          | 13     |
 | sinosphere       | 9      |
-| tibetan          | 12     |
+| tibetan          | 13     |
 | (multi-branch)   | 11     |
 
 *(counts approximate; see `events.jsonl` for canonical source)*
@@ -60,6 +60,10 @@ CC BY-SA 4.0 (same as project). Attribution: "Sarasvatī project, timeline data 
 - Extend by adding rows; PRs welcome
 
 ## Revision history
+
+### revision v10 · 2026-12-14
+
+Additive: `evt_098` appended from the weekly evidence proposal `proposals/timeline-2026-W51.md`, written directly under Pan's 2026-09-21 auto-approve instruction. Row: Northwest Minzu University (Lanzhou) + Shanghai Chinese Classics Publishing House complete 20-year publication (2005–2025) of the Dunhuang Tibetan Manuscripts held in London (British Library, 26 vols, Stein nos. 1774) + Paris (BnF, 35 vols, Pelliot nos. 3,174–3,375; 28,000+ facsimile images) — 61 vols total; 7th–11th c. Tubo-period original paper mss. (`tibetan`). French set complete 2021, British set complete end-2025, public announcement via Xinhua 2026-03-17 + Guangming Daily 2026-03-22 (2+ independent sources). Why not sooner: project predates the W37 (2026-09-13) weekly scan start; gap-closed by today's Chinese-wire `web_search`. One additional candidate (CBETA 2026.R3 on 2026-12-01) considered and deferred: all citations trace to CBETA/DILA (same institutional family) — fails the ≥2-independent-source bar; may revisit on W52/W1 if Buddhistdoor or an independent Chinese academic journal reports. No revisions, no deletions. **Total after v10:** 98 events (was 97). Data-only until the canonical PDF / preview image is redrawn. Reversible by `git revert`.
 
 ### revision v9 · 2026-11-16
 
