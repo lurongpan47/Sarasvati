@@ -9,8 +9,8 @@
 
 set -euo pipefail
 
-OTS_BIN="/Users/lucy/Library/Python/3.13/bin/ots"
-REPO="/Users/lucy/clawd/Sarasvati"
+OTS_BIN="${OTS_BIN:-$HOME/.local/bin/ots}"
+REPO="${REPO:-$HOME/Sarasvati}"
 STAMP="$REPO/manifests/SHA256SUMS.ots"
 MARKER="$REPO/manifests/.ots_confirmed"
 
