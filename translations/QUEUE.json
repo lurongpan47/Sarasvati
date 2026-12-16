@@ -7,7 +7,7 @@
     "A subagent that completes a batch flips that entry to 'done' and adds 'commit' + 'completed' fields in the same commit as the content file.",
     "Never invent a batch that is not in this file."
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "queue": [
     {
       "id": "xixia-first-sample",
@@ -32,7 +32,7 @@
       "title": "Dhammapada Piyavagga (ch. 16) V. 209-212",
       "status": "done",
       "completed": "2026-12-13",
-      "commit": "<pending>",
+      "commit": "ab672e7",
       "target": "translations/dhammapada/piyavagga-209-212-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -50,7 +50,7 @@
       "title": "Dhammapada Piyavagga (ch. 16) V. 213-216",
       "status": "done",
       "completed": "2026-12-14",
-      "commit": "<pending>",
+      "commit": "7f3814c",
       "note": "59th Dhp sample. FIRST attested COMPLETED-REFRAIN-SKELETON event (closes V. 212-216 arc opened 12-13). First-dispatch success. 5 image calls (Fausbøll p. 48 Pāli + p. 49 Latin + p. 50 Pāli pagination-confirm + p. 51 Latin + Müller p. 56). 3 MAJOR findings: (A) FIRST four-stanza apparatus-silent bloc on Fausbøll; (B) five-term Latin taxonomy jucundum/caritas/voluptas/cupiditas/desiderium; (C) Müller Victorian lexical flattening — `love` for kāma- + `greed` for taṇhā-; plus Chinese T210 TAXONOMY-COLLAPSE sub-finding (5 Pāli → 3 Chinese pairs).",
       "target": "translations/dhammapada/piyavagga-213-216-4lang.md",
       "scratch": ".scratch/dhp/",
