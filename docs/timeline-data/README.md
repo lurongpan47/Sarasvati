@@ -5,7 +5,7 @@ Structured extraction of the **World Buddhist Canon Transmission Timeline** (八
 ## Files
 
 - `traditions.jsonl` — 8 traditions/branches
-- `events.jsonl` — 98 canonical-transmission milestones
+- `events.jsonl` — 99 canonical-transmission milestones
 - `events.csv` — same, comma-separated
 
 ## Schema
@@ -39,7 +39,7 @@ Structured extraction of the **World Buddhist Canon Transmission Timeline** (八
 | silkroad         | 6      |
 | chinese          | 13     |
 | sinosphere       | 9      |
-| tibetan          | 13     |
+| tibetan          | 14     |
 | (multi-branch)   | 11     |
 
 *(counts approximate; see `events.jsonl` for canonical source)*
@@ -60,6 +60,10 @@ CC BY-SA 4.0 (same as project). Attribution: "Sarasvatī project, timeline data 
 - Extend by adding rows; PRs welcome
 
 ## Revision history
+
+### revision v11 · 2026-12-21
+
+Additive: `evt_099` appended from the weekly evidence proposal `proposals/timeline-2026-W52.md`, written directly under Pan's 2026-09-21 auto-approve instruction. Row: ERC-funded **TibSchol project** ("The Dawn of Tibetan Buddhist Scholasticism, 11th–13th c.") at the Institute for the Cultural and Intellectual History of Asia (IKGA), Austrian Academy of Sciences (ÖAW), PI Pascale Hugon, **concluded its 5-year run on 30 June 2026** (`tibetan`). Deliverables: (1) open-access critical editions of early Tibetan scholastic texts deposited in `epub.oeaw` + Zenodo; (2) TEI/XML digital library (`github.com/ERC-TibSchol/TibSchol-TEI-Library`) of newly surfaced manuscript materials from the Drepung Nechu temple collection; (3) **first public release of HTR ground-truth datasets for pre-15th-c. Tibetan manuscript scripts `'bru tsha` and `dpe tshugs`** — a public-infrastructure milestone for automated transcription of early Tibetan manuscripts; (4) APIS prosopographical database of 11th–13th c. gSang phu Ne'u thog + related monastic networks. Focal figures: Phya pa Chos kyi seng ge (1109–1169) + Sa skya Paṇḍita (1182–1251). Sources (5+ independent): ÖAW IKGA project page + ÖAW ACDH DH-infrastructure record + ERC-TibSchol GitHub + FWF Research Radar grant record (10.55776/P23422) + ÖAW publications index + Zenodo community deposits. One candidate considered and deferred: 84000 November 2026 batch (7 short dhāraṇīs/ritual manuals bringing published total to 629 Toh) — in-the-noise relative to evt_079 + evt_083 which already cover 84000 as an institution (including the 100,000-line *Prajñāpāramitā* completion). Lotus Sutra IDP project (BL, 793 scrolls, 17,000 images) also considered — concluded Dec 2022, out of scope for a 2026 weekly-fresh lane. No revisions, no deletions. **Total after v11:** 99 events (was 98). Data-only until the canonical PDF / preview image is redrawn. Reversible by `git revert`.
 
 ### revision v10 · 2026-12-14
 
