@@ -169,6 +169,7 @@ ad7835e612f89504e191f9d4fc243e50dd3c1d9ad6b97b0215887df139f41dc0  ./decisions/20
 e9ccf68849b94aef32c5de82378a6c90bc5e57b63ea39f912d13dc526462c169  ./decisions/2026-12-22.md
 e8c78c4a3fee0a766d02a4d2021c677e72e4875f3ca5fd8d313eddc67a5ebc6b  ./decisions/2026-12-23.md
 335ca30729ceeb04f440a8f0286282802930d6912f255e2d96d9b5c47497601d  ./decisions/2026-12-24.md
+07ca40d73d15807d1d82df6836bd60624763aa9b6b2feed42d0f325c27a7b744  ./decisions/2026-12-25.md
 a93395cda3c770fca4530ab8ce6bc259a58eddf0e571466df5f33f2b5ecc2a7d  ./docs/Gemfile
 e97ba4d82ad2abd7e6640b17ae58f4de2a50d8bc4b0ca31553d09b05c68c6cca  ./docs/Global-Buddhist-Canon-Transmission-Timeline.pdf
 27d710b6434f8e0e33d052796102414b87a4ac339ae758752f596dacef9e33af  ./docs/Sushruta-Tibetan-Project-Plan.docx
@@ -363,6 +364,7 @@ c12b23c874e90cafb067b65bca8e7a1f8137e42b361d436089ac70d8675c3cd1  ./proposals/ti
 52eb36838cb8372313200aff70f98c681adb8e50dccd9b9d7b30b4e12f6875f4  ./proposals/timeline-2026-W47.md
 349c7d751fd0edbdea7a88ef9a44f88331bc111aaad3b0467e7a1ce42cd03fbb  ./proposals/timeline-2026-W51.md
 fd7c9db62987a842eb3e24e1d5a338858639195e95006ff773c5bbf4532d6299  ./proposals/timeline-2026-W52.md
+fb03b2bbf8bbc57176685e5325c12344aaf7ac72f239ded90504eecfe98d220d  ./research/2026-12-25-xixia-image-licence-findings.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./resource-leads/.gitkeep
 6f3b066f8dea4e962d7c0f70bfa979b97402d4b6b3e3d64dac27a854f8439274  ./resource-leads/compute-credits.md
 b365b02bc911ddbf6eeb7c3f010e2e137252669455723385bb7822f9746133a6  ./resource-leads/human-reviewers.md
@@ -372,7 +374,7 @@ c16f8cce0db36f1d8d410ead29054f33445485c6a715cd622ddbc8b83f4b16f2  ./scripts/char
 3c86c13661477e9bc19a977a59cd19e4e3946ffd12518cdc3180c652cc4352b6  ./scripts/ots_upgrade_watch.sh
 6860e436faadfb69376f48ae8b7b2814055007a094525514fd7f2dc83602b9b3  ./scripts/timeline_evidence_scan.sh
 ce198376728802eaa00d3afa37035b55f8e9f6fc83d6132420b0b7a640b06db3  ./scripts/translate-health-check.sh
-6532813a409cb8568e57b6e418a6e1ecbbee44aa321a8b871028f2fb2582c605  ./translations/QUEUE.json
+1bcabb8c267ce40ed85b15849580984f2527509c11e172a2914369f4cc039e8f  ./translations/QUEUE.json
 d9fec99d51ab21e313391fb7b8f4d6ebffcc7f4f4d375db6a37f619a88541221  ./translations/abhidharma-vinaya-chinese/README.md
 75423e48c22ec336ce6b0a28319b09a28b31262b65f558c9bd9b3198aa733db9  ./translations/abhidharma-vinaya-chinese/mahavibhasa-t1545/juan1-opening-4lang.md
 5ac1460a86fff3ce3bfe2cfc7a4866ad2ade824c1ad841d1f2dc867026ef42d6  ./translations/ashoka-edicts/calcutta-bairat-rock-inscription-4lang.md
@@ -910,5 +912,6 @@ e3fdfbd761dc0eecb369edce55b23d8656df541806c424c1510bc056a9862216  ./translations
 af642ba7ef52092b47f04f46c46666cebb0d06ffaa45adc1dcf8259d863b9a18  ./translations/vajracchedika/sections-1-2-4lang.md
 626800b6a06097b154a7871c18faaeb42cccf51d37298ebd4aa04b5928d68054  ./translations/wonhyo-prologue/balsim-suhaeng-jang-opening-4lang.md
 982649896d52200283ab1aefc1ae3de4983ae8a27c90271da993832dba089ad7  ./translations/wonhyo-prologue/daeseung-gisillon-so-prologue-3lang.md
-7ae915cafb7217fb6b91b7c4d361de782f565c64c2878bfeb34e6284e126cbd2  ./translations/xixia/README.md
+ff653837da84ced7679b6a596d2ca9f77737a3746ffc5bdce26e2a490522b829  ./translations/xixia/001-golden-light-sutra-chrysographic.md
+239d664f6bd091631b55ea1a122d416596cb2c4132b9242915c5babdbd7f7169  ./translations/xixia/README.md
 0623016bfda89e6c7eda0843704b7057d0bd49db05788704db48de3135bd3ba8  ./translations/zangwai/README.md
