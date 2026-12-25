@@ -7,7 +7,7 @@
     "A subagent that completes a batch flips that entry to 'done' and adds 'commit' + 'completed' fields in the same commit as the content file.",
     "Never invent a batch that is not in this file."
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "queue": [
     {
       "id": "xixia-first-sample",
@@ -15,14 +15,16 @@
       "rank": 1,
       "lane": "xixia",
       "title": "West Xixia / Tangut (Khara-Khoto) first sample",
-      "status": "blocked",
-      "blocker": "TWO open gates, both require Pan. (1) IMAGE LICENCE: the only large digital collection is EAP140/1 at eap.bl.uk, marked research-purposes-only; EAP reuse policy forbids large-scale reuse. Sarasvati must NOT mirror EAP140 images. No confirmed public-domain image source yet. (2) SAMPLE CHOICE: translations/xixia/README.md states 'Pan will choose the first sample after seeing which image source is CC BY-SA-safe.'",
+      "status": "partial",
+      "blocker": "GATE 1 (IMAGE LICENCE) RESOLVED 2026-12-25 with evidence: public-domain Tangut Buddhist manuscript leaf located on Wikimedia Commons (File:Chrysographic Tangut Golden Light Sutra.jpg; License=pd, AttributionRequired=false). EAP140 / IOM RAS / IDP each verified INCOMPATIBLE with CC BY-SA 4.0 against verbatim licence text - see research/2026-12-25-xixia-image-licence-findings.md. GATE 2 (SAMPLE CHOICE) satisfied by autonomous pick under Pan's 2026-12-25 'you decide'. REMAINING WORK, none of it Pan-blocked: (a) no shelf-mark / holding institution established; (b) sutra identification is the source's claim, unverified by this archive; (c) no transcription - requires a reader of Tangut, refused as fabrication otherwise.",
       "unblock_options": [
-        "Pan names the first sample explicitly, and accepts a TEXT-ONLY file that links to an EAP140 shelf-mark rather than mirroring images.",
-        "Pan confirms a CC-safe image source (Gorbacheva & Kychanov 1963 facsimile plates: RUS 70-year rule needs confirming; or Ningxia / National Library of China holdings; or any post-2000 CC-licensed facsimile).",
-        "Outreach letters in drafts/2026-11-02-xixia-outreach-letters.md get Pan's send approval (IOM RAS, NLC Tangut Center, Ningxia Academy, Prof. Lin Ying-chin)."
+        "Establish holding institution + shelf-mark, starting from the iea.cass.cn credit URL on the Commons record.",
+        "Recruit a reader of Tangut to confirm the Golden Light Sutra identification and begin column-by-column transcription, scan open.",
+        "Decide whether this lane mirrors public-domain image binaries into the repo or links to them with SHA-256 pinning."
       ],
-      "note": "This is the highest-priority item in the whole archive and it has been blocked since 2026-11-02. It is NOT blocked on effort or compute. It is blocked on two decisions only Pan can make. Surfaced to Pan 2026-12-13."
+      "note": "Unblocked 2026-12-25 after 53 days (2026-11-02 -> 2026-12-25). Sample file: translations/xixia/001-golden-light-sutra-chrysographic.md. Physical description is scan-first and first-hand from the pixels; identification and reading are explicitly NOT. Status 'partial' not 'done': the lane is open with a real lawfully-sourced artifact in it, but the sample carries no transcription and no shelf-mark. The next blocker is EXPERTISE (a Tangut reader), not permission - a recruitment problem, not a decision Pan owes.",
+      "evidence": "decisions/2026-12-25.md",
+      "partial_commit_file": "translations/xixia/001-golden-light-sutra-chrysographic.md"
     },
     {
       "id": "dhp-piyavagga-209-212",

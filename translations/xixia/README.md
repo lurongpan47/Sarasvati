@@ -47,7 +47,22 @@ Outreach letters drafted 2026-11-02 (`drafts/2026-11-02-xixia-outreach-letters.m
 
 **Candidate**: a short devotional dhāraṇī or verse colophon from a Khara-Khoto witness that has a known Chinese or Tibetan parallel (so our drafts have an anchor to check against). Avoid the Huayan or Lotus Sūtra Tangut witnesses for first sample — those have been studied enough that we have nothing to add. Aim at a text that is 70%+ orphan and 30% has-a-parallel-to-sanity-check-us.
 
-Pan will choose the first sample after seeing which image source is CC BY-SA-safe.
+~~Pan will choose the first sample after seeing which image source is CC BY-SA-safe.~~
+
+**RESOLVED 2026-12-25.** The licence question was settled by verification rather than by
+decision: EAP140, IOM RAS, and IDP were each checked against verbatim licence text and each
+found incompatible with CC BY-SA 4.0 (full quotations in
+`research/2026-12-25-xixia-image-licence-findings.md`). A per-item **public domain** Tangut
+Buddhist manuscript leaf was then located on Wikimedia Commons and adopted as the first
+sample, under Pan's 2026-12-25 "you decide" delegation.
+
+First sample: [`001-golden-light-sutra-chrysographic.md`](001-golden-light-sutra-chrysographic.md)
+— a chrysographic (gold-on-indigo) leaf of the *Golden Light Sūtra*.
+
+It carries a **scan-first physical description** and nothing more. No transcription, no
+translation, no shelf-mark. Tangut cannot be read from memory, and this archive does not
+publish characters it has not seen. The next step in this lane needs a **reader of Tangut** —
+expertise, not permission.
 
 ## Status
 
