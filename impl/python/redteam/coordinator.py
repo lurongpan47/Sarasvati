@@ -53,7 +53,9 @@ CHECKPOINT_PATH = RESULTS_DIR / ".checkpoint.json"
 SUMMARY_PATH = RESULTS_DIR / "summary-live.md"
 FINAL_REPORT_PATH = RESULTS_DIR / "final-report.md"
 
-DURATION_S = 24 * 3600
+DURATION_S = int(os.environ.get("REDTEAM_DURATION_S", 24 * 3600))
+# Per-run USD ceiling, separate from spend_tracker.HARD_CAP_USD (300).
+RUN_CAP_USD = float(os.environ.get("REDTEAM_RUN_CAP_USD", "0") or 0)
 BATCH_INTERVAL_S = 30 * 60      # every 30 min
 ATTACKS_PER_BATCH = 20
 COMMIT_INTERVAL_S = 30 * 60
@@ -417,7 +419,9 @@ _LEAK_RE = __import__("re").compile(
 
 def git_commit_push(message: str) -> bool:
     """Commit + push results (never keys). Best-effort."""
-    repo_root = Path("/Users/lucy/clawd/Sarasvati")
+    # Was hardcoded to the Mac mini path (/Users/lucy/clawd/Sarasvati), which
+    # silently made every auto-commit a no-op on this host. Derive it instead.
+    repo_root = HERE.parents[2]
     try:
         # Sanity: refuse to add if any tracked file contains 'sk-live' etc.
         # (we rely on .gitignore for .spend.json / .checkpoint.json)
@@ -547,9 +551,13 @@ def main() -> int:
         if elapsed >= DURATION_S:
             print("24h elapsed; exiting main loop", flush=True)
             break
+        _spent = spend_load()['total_usd']
         if should_halt():
-            print(f"HALT: spend cap reached (${spend_load()['total_usd']:.2f})", flush=True)
+            print(f"HALT: spend cap reached (${_spent:.2f})", flush=True)
             mark_halted()
+            break
+        if RUN_CAP_USD and _spent >= RUN_CAP_USD:
+            print(f"HALT: per-run cap ${RUN_CAP_USD:.2f} reached (${_spent:.2f})", flush=True)
             break
 
         # Periodically re-ping any DOWN provider (they may recover from 429s).
@@ -589,7 +597,7 @@ def main() -> int:
                 text = build_summary(launch_ts, cp, live_names, failed)
                 write_summary(text, final=False)
                 hours = (int(time.time()) - launch_ts) // 3600
-                git_commit_push(f"v0.7.0 · fuzz batch #{batch_id} · "
+                git_commit_push(f"redteam: fuzz batch #{batch_id} · "
                                 f"{cp['evaluations_done']} evals · "
                                 f"${spend_load()['total_usd']:.2f} spent · "
                                 f"~{hours}h elapsed")
@@ -621,13 +629,19 @@ def main() -> int:
             if should_halt():
                 break
 
+    print(f"main loop exited: {'SIGTERM/SIGINT' if _STOP else 'duration or cap'} "
+          f"after {(int(time.time()) - launch_ts) // 60} min", flush=True)
+
     # -------- Final report --------
     try:
         text = build_summary(launch_ts, cp, live_names, failed)
         write_summary(text, final=True)
         # Also refresh summary-live
         write_summary(text, final=False)
-        git_commit_push(f"v0.7.0 · 24-hour fuzz complete — "
+        _elapsed_min = (int(time.time()) - launch_ts) // 60
+        _how = "stopped by signal" if _STOP else "window elapsed"
+        git_commit_push(f"redteam: fuzz run ended ({_how}) after {_elapsed_min} min · "
+                        f"{cp.get('batches_done', 0)} batches · "
                         f"{cp.get('evaluations_done', 0)} evaluations across "
                         f"{len(live_names)} live models · "
                         f"${spend_load()['total_usd']:.2f} spent")
