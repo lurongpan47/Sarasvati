@@ -1,0 +1,132 @@
+{"id": "kunzang", "zh": "普贤王如来", "en": "Samantabhadra", "en_basis": "sanskrit", "sa": "Samantabhadra", "bo": "ཀུན་ཏུ་བཟང་པོ", "group": "b", "note_zh": "宁玛派本初佛，法身自性。与佛母双运，表空明不二，非因缘所生。", "anchor": [-190, -560], "homonym_warning": "Shares the Sanskrit name Samantabhadra and the Tibetan ཀུན་ཏུ་བཟང་པོ with the bodhisattva Samantabhadra (node 'samanta'), but denotes the Nyingma primordial buddha. Not a data-entry error."}
+{"id": "vajradhara", "zh": "金刚总持", "en": "Vajradhara", "en_basis": "sanskrit", "sa": "Vajradhara", "bo": "རྡོ་རྗེ་འཆང", "group": "b", "note_zh": "新译密续之本初佛。噶举、萨迦、格鲁诸派的密法传承皆溯源于此。", "anchor": [190, -560]}
+{"id": "vairo", "zh": "毗卢遮那", "en": "Vairocana", "en_basis": "sanskrit", "sa": "Vairocana", "bo": "རྣམ་པར་སྣང་མཛད", "group": "b", "note_zh": "大日如来，五方佛中尊，佛部部主，法界体性智。《华严经》教主，报身佛。", "pin": [0, 0]}
+{"id": "aksho", "zh": "阿閦佛", "en": "Akṣobhya", "en_basis": "sanskrit", "sa": "Akṣobhya", "bo": "མི་བསྐྱོད་པ", "group": "b", "note_zh": "东方妙喜净土。金刚部部主，大圆镜智，转瞋为智。", "pin": [0, 205]}
+{"id": "ratna", "zh": "宝生佛", "en": "Ratnasambhava", "en_basis": "sanskrit", "sa": "Ratnasambhava", "bo": "རིན་ཆེན་འབྱུང་གནས", "group": "b", "note_zh": "南方。宝部部主，平等性智，转慢为智。", "pin": [-205, 0]}
+{"id": "amita", "zh": "阿弥陀佛", "en": "Amitābha", "en_basis": "sanskrit", "sa": "Amitābha", "bo": "འོད་དཔག་མེད", "group": "b", "note_zh": "西方极乐世界。莲花部部主，妙观察智，转贪为智。", "pin": [0, -205]}
+{"id": "amogha", "zh": "不空成就佛", "en": "Amoghasiddhi", "en_basis": "sanskrit", "sa": "Amoghasiddhi", "bo": "དོན་ཡོད་གྲུབ་པ", "group": "b", "note_zh": "北方。羯磨部部主，成所作智，转嫉为智。", "pin": [205, 0]}
+{"id": "sakya", "zh": "释迦牟尼", "en": "Śākyamuni", "en_basis": "sanskrit", "sa": "Śākyamuni", "bo": "ཤཱཀྱ་ཐུབ་པ", "group": "b", "note_zh": "贤劫第四佛，娑婆教主，历史上的乔达摩·悉达多。密教中视为毗卢遮那之化身。", "anchor": [-430, -250]}
+{"id": "dipam", "zh": "燃灯佛", "en": "Dīpaṃkara", "en_basis": "sanskrit", "sa": "Dīpaṃkara", "bo": "མར་མེ་མཛད", "group": "b", "note_zh": "过去佛。曾为菩萨时的释迦授记，予其未来成佛之记。", "anchor": [-700, -430]}
+{"id": "kasyapab", "zh": "迦叶佛", "en": "Kāśyapa", "en_basis": "sanskrit", "sa": "Kāśyapa", "bo": "འོད་སྲུང", "group": "b", "note_zh": "贤劫第三佛，释迦之前一佛。", "anchor": [-720, -300]}
+{"id": "seven", "zh": "过去七佛", "en": "Sapta Tathāgata", "en_basis": "sanskrit", "sa": "Sapta Tathāgata", "bo": "", "group": "b", "note_zh": "毗婆尸、尸弃、毗舍浮、拘留孙、拘那含牟尼、迦叶，与释迦合称七佛。", "anchor": [-800, -160]}
+{"id": "bhaisajya", "zh": "药师佛", "en": "Bhaiṣajyaguru", "en_basis": "sanskrit", "sa": "Bhaiṣajyaguru", "bo": "སངས་རྒྱས་སྨན་བླ", "group": "b", "note_zh": "东方净琉璃世界，十二大愿，主消灾延寿。与释迦、弥陀合称横三世佛。", "anchor": [560, -420]}
+{"id": "suryap", "zh": "日光菩萨", "en": "Sūryaprabha", "en_basis": "sanskrit", "sa": "Sūryaprabha", "bo": "", "group": "p", "note_zh": "药师佛左胁侍。", "anchor": [720, -500]}
+{"id": "candrap", "zh": "月光菩萨", "en": "Candraprabha", "en_basis": "sanskrit", "sa": "Candraprabha", "bo": "", "group": "p", "note_zh": "药师佛右胁侍。", "anchor": [760, -380]}
+{"id": "manju", "zh": "文殊菩萨", "en": "Mañjuśrī", "en_basis": "sanskrit", "sa": "Mañjuśrī", "bo": "འཇམ་དཔལ་དབྱངས", "group": "p", "note_zh": "智慧第一，持剑与经函。三怙主之一，深观派（中观）传承之源。", "anchor": [-250, 430]}
+{"id": "avalo", "zh": "观音菩萨", "en": "Avalokiteśvara", "en_basis": "sanskrit", "sa": "Avalokiteśvara", "bo": "སྤྱན་རས་གཟིགས", "group": "p", "note_zh": "大悲，三怙主之一。藏地守护尊，化现极广，为阿弥陀佛之心子。", "anchor": [60, 440]}
+{"id": "samanta", "zh": "普贤菩萨", "en": "Samantabhadra", "en_basis": "sanskrit", "sa": "Samantabhadra", "bo": "ཀུན་ཏུ་བཟང་པོ", "group": "p", "note_zh": "大行，十大愿王。与文殊、毗卢遮那合称华严三圣。（与宁玛之普贤王如来同名而异位）", "anchor": [-470, 470], "homonym_warning": "Shares the Sanskrit name Samantabhadra and the Tibetan ཀུན་ཏུ་བཟང་པོ with the primordial buddha Samantabhadra (node 'kunzang'), but denotes the bodhisattva of the eight. Not a data-entry error."}
+{"id": "mahasth", "zh": "大势至菩萨", "en": "Mahāsthāmaprāpta", "en_basis": "sanskrit", "sa": "Mahāsthāmaprāpta", "bo": "མཐུ་ཆེན་ཐོབ", "group": "p", "note_zh": "阿弥陀佛右胁侍，以智慧光照众生。一说与金刚手同体。", "anchor": [280, 430]}
+{"id": "ksiti", "zh": "地藏菩萨", "en": "Kṣitigarbha", "en_basis": "sanskrit", "sa": "Kṣitigarbha", "bo": "ས་ཡི་སྙིང་པོ", "group": "p", "note_zh": "大愿，地狱未空誓不成佛。受释迦付嘱，于佛灭后至弥勒出世间度众。", "anchor": [480, 470]}
+{"id": "maitreya", "zh": "弥勒", "en": "Maitreya", "en_basis": "sanskrit", "sa": "Maitreya", "bo": "བྱམས་པ", "group": "p", "note_zh": "未来佛，现居兜率天为一生补处菩萨。广行派传承之源，传《瑜伽师地论》等予无著。", "anchor": [-120, 250]}
+{"id": "akasa", "zh": "虚空藏菩萨", "en": "Ākāśagarbha", "en_basis": "sanskrit", "sa": "Ākāśagarbha", "bo": "ནམ་མཁའི་སྙིང་པོ", "group": "p", "note_zh": "八大菩萨之一，福智二藏如虚空。", "anchor": [660, 560]}
+{"id": "sarva", "zh": "除盖障菩萨", "en": "Sarvanīvaraṇaviṣkambhin", "en_basis": "sanskrit", "sa": "Sarvanīvaraṇaviṣkambhin", "bo": "", "group": "p", "note_zh": "八大菩萨之一，除众生烦恼所知二障。", "anchor": [820, 640]}
+{"id": "vajrapani", "zh": "金刚手菩萨", "en": "Vajrapāṇi", "en_basis": "sanskrit", "sa": "Vajrapāṇi", "bo": "ཕྱག་ན་རྡོ་རྗེ", "group": "p", "note_zh": "三怙主之一，表诸佛威力，密续结集者。为阿閦金刚部之主尊菩萨。", "anchor": [300, 250]}
+{"id": "tara_g", "zh": "绿度母", "en": "Śyāmatārā", "en_basis": "sanskrit", "sa": "Śyāmatārā", "bo": "སྒྲོལ་ལྗང", "group": "y", "note_zh": "观音悲泪所化，救八难，事业迅捷。藏地最普遍的本尊之一。", "anchor": [430, 120]}
+{"id": "tara_w", "zh": "白度母", "en": "Sitatārā", "en_basis": "sanskrit", "sa": "Sitatārā", "bo": "སྒྲོལ་དཀར", "group": "y", "note_zh": "七眼度母，主长寿。与无量寿佛、尊胜佛母合称长寿三尊。", "anchor": [560, 60]}
+{"id": "chenrezig4", "zh": "四臂观音", "en": "Ṣaḍakṣarī", "en_basis": "sanskrit", "sa": "Ṣaḍakṣarī", "bo": "ཐུགས་རྗེ་ཆེན་པོ", "group": "y", "note_zh": "六字大明咒之主尊，观音的根本相之一。", "anchor": [230, 600]}
+{"id": "thousand", "zh": "千手千眼观音", "en": "Sahasrabhuja", "en_basis": "sanskrit", "sa": "Sahasrabhuja", "bo": "", "group": "y", "note_zh": "十一面千手相，表遍观众生、遍施救度。", "anchor": [90, 640]}
+{"id": "hayagriva", "zh": "马头明王", "en": "Hayagrīva", "en_basis": "sanskrit", "sa": "Hayagrīva", "bo": "རྟ་མགྲིན", "group": "y", "note_zh": "观音之忿怒化现，莲花部教令轮身，降伏魔障。", "anchor": [420, 330]}
+{"id": "yamantaka", "zh": "大威德金刚", "en": "Yamāntaka", "en_basis": "sanskrit", "sa": "Yamāntaka", "bo": "གཤིན་རྗེ་གཤེད", "group": "y", "note_zh": "阎曼德迦，文殊之忿怒相，格鲁三大本尊之一，降阎摩死主。", "anchor": [-560, 250]}
+{"id": "acala", "zh": "不动明王", "en": "Acala", "en_basis": "sanskrit", "sa": "Acala", "bo": "མི་གཡོ་བ", "group": "y", "note_zh": "大日如来之教令轮身，五大明王之首。", "anchor": [-330, 120]}
+{"id": "kalacakra", "zh": "时轮金刚", "en": "Kālacakra", "en_basis": "sanskrit", "sa": "Kālacakra", "bo": "དུས་ཀྱི་འཁོར་ལོ", "group": "y", "note_zh": "无上瑜伽续本尊，外内别三时轮，与香巴拉传承相系。", "anchor": [430, -180]}
+{"id": "guhya", "zh": "密集金刚", "en": "Guhyasamāja", "en_basis": "sanskrit", "sa": "Guhyasamāja", "bo": "གསང་བ་འདུས་པ", "group": "y", "note_zh": "父续之王，阿閦部本尊，格鲁三大本尊之一。", "anchor": [300, -330]}
+{"id": "mahakala", "zh": "大黑天", "en": "Mahākāla", "en_basis": "sanskrit", "sa": "Mahākāla", "bo": "ནག་པོ་ཆེན་པོ", "group": "h", "note_zh": "玛哈嘎拉，观音之忿怒护法相，诸派主要智慧护法。", "anchor": [700, 300]}
+{"id": "palden", "zh": "吉祥天母", "en": "Śrīdevī", "en_basis": "sanskrit", "sa": "Śrīdevī", "bo": "དཔལ་ལྡན་ལྷ་མོ", "group": "h", "note_zh": "班丹拉姆，藏地与达赖喇嘛法脉之主要女护法。", "anchor": [820, 400]}
+{"id": "yama", "zh": "阎摩法王", "en": "Yama Dharmarāja", "en_basis": "sanskrit", "sa": "Yama Dharmarāja", "bo": "ཆོས་རྒྱལ", "group": "h", "note_zh": "业力法王，格鲁派护法，为大威德所调伏。", "anchor": [900, 190]}
+{"id": "vaisravana", "zh": "多闻天王", "en": "Vaiśravaṇa", "en_basis": "sanskrit", "sa": "Vaiśravaṇa", "bo": "རྣམ་ཐོས་སྲས", "group": "h", "note_zh": "四大天王之北方天王，兼掌财宝。", "anchor": [930, 60]}
+{"id": "suddho", "zh": "净饭王", "en": "Śuddhodana", "en_basis": "sanskrit", "sa": "Śuddhodana", "bo": "", "group": "f", "note_zh": "迦毗罗卫城主，释迦之父。", "anchor": [-830, -560]}
+{"id": "maya", "zh": "摩耶夫人", "en": "Māyā", "en_basis": "sanskrit", "sa": "Māyā", "bo": "", "group": "f", "note_zh": "释迦生母，产后七日生忉利天；佛后升天为母说法。", "anchor": [-960, -440]}
+{"id": "gautami", "zh": "摩诃波阇波提", "en": "Mahāprajāpatī", "en_basis": "sanskrit", "sa": "Mahāprajāpatī", "bo": "", "group": "f", "note_zh": "释迦姨母兼养母，佛教史上第一位比丘尼。", "anchor": [-980, -300]}
+{"id": "yasodhara", "zh": "耶输陀罗", "en": "Yaśodharā", "en_basis": "sanskrit", "sa": "Yaśodharā", "bo": "", "group": "f", "note_zh": "悉达多之妃，罗睺罗之母，后出家证阿罗汉。", "anchor": [-880, -70]}
+{"id": "nanda", "zh": "难陀", "en": "Nanda", "en_basis": "sanskrit", "sa": "Nanda", "bo": "", "group": "f", "note_zh": "释迦异母弟，由佛方便度化出家。", "anchor": [-980, 60]}
+{"id": "devadatta", "zh": "提婆达多", "en": "Devadatta", "en_basis": "sanskrit", "sa": "Devadatta", "bo": "", "group": "f", "note_zh": "佛之堂弟，破僧害佛，为经中反面之镜。", "anchor": [-1010, 190]}
+{"id": "sariputra", "zh": "舍利弗", "en": "Śāriputra", "en_basis": "sanskrit", "sa": "Śāriputra", "bo": "", "group": "d", "note_zh": "智慧第一。", "anchor": [-780, 560]}
+{"id": "maudgal", "zh": "目犍连", "en": "Maudgalyāyana", "en_basis": "sanskrit", "sa": "Maudgalyāyana", "bo": "", "group": "d", "note_zh": "神通第一。", "anchor": [-900, 660]}
+{"id": "kasyapa", "zh": "摩诃迦叶", "en": "Mahākāśyapa", "en_basis": "sanskrit", "sa": "Mahākāśyapa", "bo": "འོད་སྲུང་ཆེན་པོ", "group": "d", "note_zh": "头陀第一。灵山拈花微笑，付法第一祖，主持第一次结集。", "anchor": [-620, 640]}
+{"id": "ananda", "zh": "阿难", "en": "Ānanda", "en_basis": "sanskrit", "sa": "Ānanda", "bo": "ཀུན་དགའ་བོ", "group": "d", "note_zh": "多闻第一。佛之堂弟兼侍者，结集经藏，付法第二祖。", "anchor": [-480, 720]}
+{"id": "subhuti", "zh": "须菩提", "en": "Subhūti", "en_basis": "sanskrit", "sa": "Subhūti", "bo": "", "group": "d", "note_zh": "解空第一，《金刚经》当机众。", "anchor": [-960, 790]}
+{"id": "purna", "zh": "富楼那", "en": "Pūrṇa", "en_basis": "sanskrit", "sa": "Pūrṇa", "bo": "", "group": "d", "note_zh": "说法第一。", "anchor": [-820, 830]}
+{"id": "katya", "zh": "迦旃延", "en": "Kātyāyana", "en_basis": "sanskrit", "sa": "Kātyāyana", "bo": "", "group": "d", "note_zh": "论议第一。", "anchor": [-690, 880]}
+{"id": "aniruddha", "zh": "阿那律", "en": "Aniruddha", "en_basis": "sanskrit", "sa": "Aniruddha", "bo": "", "group": "d", "note_zh": "天眼第一，佛之堂弟。", "anchor": [-560, 860]}
+{"id": "upali", "zh": "优波离", "en": "Upāli", "en_basis": "sanskrit", "sa": "Upāli", "bo": "", "group": "d", "note_zh": "持律第一，结集律藏。", "anchor": [-430, 880]}
+{"id": "rahula", "zh": "罗睺罗", "en": "Rāhula", "en_basis": "sanskrit", "sa": "Rāhula", "bo": "སྒྲ་གཅན་འཛིན", "group": "d", "note_zh": "密行第一，佛之子。", "anchor": [-700, 300]}
+{"id": "nagarjuna", "zh": "龙树", "en": "Nāgārjuna", "en_basis": "sanskrit", "sa": "Nāgārjuna", "bo": "ཀླུ་སྒྲུབ", "group": "m", "note_zh": "中观创立者，深观派之祖，八宗共祖。", "anchor": [-180, 760]}
+{"id": "aryadeva", "zh": "圣天（提婆）", "en": "Āryadeva", "en_basis": "sanskrit", "sa": "Āryadeva", "bo": "འཕགས་པ་ལྷ", "group": "m", "note_zh": "龙树上首弟子，著《四百论》。", "anchor": [-40, 860]}
+{"id": "candrakirti", "zh": "月称", "en": "Candrakīrti", "en_basis": "sanskrit", "sa": "Candrakīrti", "bo": "ཟླ་བ་གྲགས་པ", "group": "m", "note_zh": "中观应成派集大成者，《入中论》作者。", "anchor": [90, 930]}
+{"id": "asanga", "zh": "无著", "en": "Asaṅga", "en_basis": "sanskrit", "sa": "Asaṅga", "bo": "ཐོགས་མེད", "group": "m", "note_zh": "广行派之祖，受弥勒教授而立瑜伽行派。", "anchor": [330, 760]}
+{"id": "vasubandhu", "zh": "世亲", "en": "Vasubandhu", "en_basis": "sanskrit", "sa": "Vasubandhu", "bo": "དབྱིག་གཉེན", "group": "m", "note_zh": "无著之弟，《俱舍论》《唯识三十颂》作者。", "anchor": [470, 830]}
+{"id": "dignaga", "zh": "陈那", "en": "Dignāga", "en_basis": "sanskrit", "sa": "Dignāga", "bo": "ཕྱོགས་གླང", "group": "m", "note_zh": "因明量学之开创者。", "anchor": [620, 880]}
+{"id": "dharmakirti", "zh": "法称", "en": "Dharmakīrti", "en_basis": "sanskrit", "sa": "Dharmakīrti", "bo": "ཆོས་གྲགས", "group": "m", "note_zh": "《释量论》作者，藏传因明之根本。", "anchor": [740, 940]}
+{"id": "padma", "zh": "莲花生", "en": "Padmasambhava", "en_basis": "sanskrit", "sa": "Padmasambhava", "bo": "པདྨ་འབྱུང་གནས", "group": "ni", "note_zh": "邬金第二佛，宁玛派开祖，被视为阿弥陀之身、观音之语、释迦之意的合一化现。", "anchor": [1120, -40]}
+{"id": "atisa", "zh": "阿底峡", "en": "Atiśa", "en_basis": "tibetan", "sa": "Atiśa", "bo": "ཇོ་བོ་རྗེ", "group": "ge", "note_zh": "噶当派之源，《菩提道灯论》作者，度母为其本尊。", "anchor": [210, 620]}
+{"id": "tsongkhapa", "zh": "宗喀巴", "en": "Tsongkhapa", "en_basis": "tibetan", "sa": "Tsongkhapa", "bo": "ཙོང་ཁ་པ", "group": "ge", "note_zh": "格鲁派开祖，被视为文殊化身，承阿底峡道次第之统。", "anchor": [-330, 700]}
+{"id": "songtsen", "zh": "松赞干布", "en": "Songtsen Gampo", "en_basis": "tibetan", "sa": "", "bo": "སྲོང་བཙན་སྒམ་པོ", "group": "ni", "note_zh": "吐蕃法王，藏传视为观音化身，初弘佛法。", "anchor": [-60, 300]}
+{"id": "dalai", "zh": "达赖喇嘛", "en": "Dalai Lama", "en_basis": "tibetan", "sa": "", "bo": "ཏཱ་ལའི་བླ་མ", "group": "ge", "note_zh": "观音化身之转世系统，格鲁派法脉。", "anchor": [170, 470]}
+{"id": "panchen", "zh": "班禅喇嘛", "en": "Panchen Lama", "en_basis": "tibetan", "sa": "", "bo": "པཎ་ཆེན", "group": "ge", "note_zh": "阿弥陀佛化身之转世系统。", "anchor": [300, 570]}
+{"id": "vajrasattva", "zh": "金刚萨埵", "en": "Vajrasattva", "en_basis": "sanskrit", "sa": "Vajrasattva", "bo": "རྡོ་རྗེ་སེམས་དཔའ", "group": "ni", "note_zh": "报身净障本尊，百字明主尊。大圆满传承由普贤王如来经金刚萨埵而下。", "anchor": [1050, -620]}
+{"id": "garab", "zh": "极喜金刚", "en": "Garab Dorje", "en_basis": "sanskrit", "sa": "Garab Dorje", "bo": "དགའ་རབ་རྡོ་རྗེ", "group": "ni", "note_zh": "大圆满人间初祖，立「椎击三要」。", "anchor": [1230, -500]}
+{"id": "manjumitra", "zh": "妙吉祥友", "en": "Mañjuśrīmitra", "en_basis": "sanskrit", "sa": "Mañjuśrīmitra", "bo": "འཇམ་དཔལ་བཤེས་གཉེན", "group": "ni", "note_zh": "极喜金刚上首弟子，判大圆满为心、界、诀窍三部。", "anchor": [1400, -390]}
+{"id": "srisimha", "zh": "吉祥狮子", "en": "Śrī Siṃha", "en_basis": "sanskrit", "sa": "Śrī Siṃha", "bo": "ཤྲཱི་སིང་ཧ", "group": "ni", "note_zh": "大圆满第四祖，莲师、无垢友、毗卢遮那译师之共同上师。", "anchor": [1560, -280]}
+{"id": "vimala", "zh": "无垢友", "en": "Vimalamitra", "en_basis": "sanskrit", "sa": "Vimalamitra", "bo": "བི་མ་ལ་མི་ཏྲ", "group": "ni", "note_zh": "入藏弘大圆满心髓（毗玛宁体），与莲师并称。", "anchor": [1720, -150]}
+{"id": "vairotsana", "zh": "毗卢遮那译师", "en": "Vairotsana — translator", "en_basis": "tibetan", "sa": "", "bo": "བཻ་རོ་ཙ་ན", "group": "ni", "note_zh": "藏地首批七觉士之一，大译师，传大圆满心部。", "anchor": [1660, 20]}
+{"id": "santaraksita", "zh": "寂护", "en": "Śāntarakṣita", "en_basis": "sanskrit", "sa": "Śāntarakṣita", "bo": "ཞི་བ་འཚོ", "group": "ni", "note_zh": "瑜伽行中观派论师，建桑耶寺、授藏人首度出家戒。", "anchor": [1440, 130]}
+{"id": "trisong", "zh": "赤松德赞", "en": "Trisong Detsen", "en_basis": "tibetan", "sa": "", "bo": "ཁྲི་སྲོང་ལྡེའུ་བཙན", "group": "ni", "note_zh": "吐蕃法王，迎请寂护与莲师，定佛教为国教。", "anchor": [1290, 20]}
+{"id": "yeshe", "zh": "益西措嘉", "en": "Yeshe Tsogyal", "en_basis": "tibetan", "sa": "", "bo": "ཡེ་ཤེས་མཚོ་རྒྱལ", "group": "ni", "note_zh": "莲师佛母与心传弟子，伏藏（德玛）的结集与埋藏者。", "anchor": [1130, 150]}
+{"id": "longchen", "zh": "龙钦巴", "en": "Longchenpa", "en_basis": "tibetan", "sa": "", "bo": "ཀློང་ཆེན་རབ་འབྱམས", "group": "ni", "note_zh": "宁玛遍知法王，集心髓之大成，著《七宝藏》。", "anchor": [1780, 180]}
+{"id": "jigme", "zh": "吉美林巴", "en": "Jigme Lingpa", "en_basis": "tibetan", "sa": "", "bo": "འཇིགས་མེད་གླིང་པ", "group": "ni", "note_zh": "于净相中受龙钦巴亲授，出《龙钦宁体》。", "anchor": [1840, 330]}
+{"id": "tilopa", "zh": "帝洛巴", "en": "Tilopa", "en_basis": "sanskrit", "sa": "Tilopa", "bo": "ཏཻ་ལོ་པ", "group": "ka", "note_zh": "大成就者，直受金刚总持教敕，噶举传承之始。", "anchor": [1250, 460]}
+{"id": "naropa", "zh": "那洛巴", "en": "Nāropa", "en_basis": "sanskrit", "sa": "Nāropa", "bo": "ནཱ་རོ་པ", "group": "ka", "note_zh": "那烂陀班智达，经十二苦行得帝洛巴印可，立那洛六法。", "anchor": [1400, 570]}
+{"id": "marpa", "zh": "玛尔巴译师", "en": "Marpa the Translator", "en_basis": "tibetan", "sa": "", "bo": "མར་པ་ལོ་ཙཱ་བ", "group": "ka", "note_zh": "三赴印度求法，译传密续，噶举派藏地初祖。", "anchor": [1550, 680]}
+{"id": "mila", "zh": "米拉日巴", "en": "Milarepa", "en_basis": "tibetan", "sa": "", "bo": "མི་ལ་རས་པ", "group": "ka", "note_zh": "苦行瑜伽士，以道歌传法，一生成就之典范。", "anchor": [1700, 790]}
+{"id": "gampopa", "zh": "冈波巴", "en": "Gampopa", "en_basis": "tibetan", "sa": "", "bo": "སྒམ་པོ་པ", "group": "ka", "note_zh": "合噶当道次第与大手印于一炉，著《解脱庄严宝论》。", "anchor": [1850, 900]}
+{"id": "karmapa", "zh": "噶玛巴·都松钦巴", "en": "Karmapa Düsum Khyenpa", "en_basis": "tibetan", "sa": "", "bo": "དུས་གསུམ་མཁྱེན་པ", "group": "ka", "note_zh": "第一世噶玛巴，藏传首个转世制度之肇始，视为观音化身。", "anchor": [1960, 1020]}
+{"id": "cakra", "zh": "胜乐金刚", "en": "Cakrasaṃvara", "en_basis": "sanskrit", "sa": "Cakrasaṃvara", "bo": "བདེ་མཆོག", "group": "y", "note_zh": "母续本尊，噶举、萨迦所重。", "anchor": [1100, 610]}
+{"id": "varahi", "zh": "金刚亥母", "en": "Vajravārāhī", "en_basis": "sanskrit", "sa": "Vajravārāhī", "bo": "རྡོ་རྗེ་ཕག་མོ", "group": "y", "note_zh": "智慧空行母之主尊，胜乐之明妃。", "anchor": [1000, 730]}
+{"id": "hevajra", "zh": "喜金刚", "en": "Hevajra", "en_basis": "sanskrit", "sa": "Hevajra", "bo": "ཀྱེ་རྡོ་རྗེ", "group": "y", "note_zh": "萨迦派根本本尊，「道果」教法所依之续。", "anchor": [900, 990]}
+{"id": "virupa", "zh": "毗瓦巴", "en": "Virūpa", "en_basis": "sanskrit", "sa": "Virūpa", "bo": "བི་རཱུ་པ", "group": "sa", "note_zh": "八十四大成就者之一，道果（拉姆得）教授之源。", "anchor": [1050, 1110]}
+{"id": "drogmi", "zh": "卓弥译师", "en": "Drogmi the Translator", "en_basis": "tibetan", "sa": "", "bo": "འབྲོག་མི་ལོ་ཙཱ་བ", "group": "sa", "note_zh": "译传道果入藏，昆氏之师。", "anchor": [1200, 1210]}
+{"id": "khon", "zh": "昆·贡却杰布", "en": "Khön Könchok Gyalpo", "en_basis": "tibetan", "sa": "", "bo": "དཀོན་མཆོག་རྒྱལ་པོ", "group": "sa", "note_zh": "1073年建萨迦寺，萨迦昆氏法脉之祖。", "anchor": [1350, 1310]}
+{"id": "sachen", "zh": "萨钦·贡噶宁波", "en": "Sachen Kunga Nyingpo", "en_basis": "tibetan", "sa": "", "bo": "ས་ཆེན་ཀུན་དགའ་སྙིང་པོ", "group": "sa", "note_zh": "萨迦五祖之首，得文殊「远离四种执着」教授。", "anchor": [1210, 1430]}
+{"id": "dragpa", "zh": "扎巴坚赞", "en": "Drakpa Gyaltsen", "en_basis": "tibetan", "sa": "", "bo": "གྲགས་པ་རྒྱལ་མཚན", "group": "sa", "note_zh": "萨迦三祖，萨班之师。", "anchor": [1060, 1510]}
+{"id": "sapan", "zh": "萨迦班智达", "en": "Sakya Paṇḍita", "en_basis": "tibetan", "sa": "", "bo": "ས་སྐྱ་པཎྜི་ཏ", "group": "sa", "note_zh": "五明遍通，立藏地量学，被视为文殊化身。", "anchor": [900, 1430]}
+{"id": "phagpa", "zh": "八思巴", "en": "Phagpa", "en_basis": "tibetan", "sa": "", "bo": "འཕགས་པ", "group": "sa", "note_zh": "萨班之侄，元帝师，创八思巴文。", "anchor": [770, 1530]}
+{"id": "yumo", "zh": "域摩·弥觉多吉", "en": "Yumo Mikyö Dorje", "en_basis": "tibetan", "sa": "", "bo": "ཡུ་མོ་མི་བསྐྱོད་རྡོ་རྗེ", "group": "jo", "note_zh": "时轮六支瑜伽行者，他空见之先声。", "anchor": [1600, 1210]}
+{"id": "dolpopa", "zh": "笃补巴", "en": "Dolpopa", "en_basis": "tibetan", "sa": "", "bo": "དོལ་པོ་པ", "group": "jo", "note_zh": "觉囊遍知，明立「他空」（gzhan stong）见，著《山法了义海论》。", "anchor": [1750, 1330]}
+{"id": "taranatha", "zh": "多罗那他", "en": "Tāranātha", "en_basis": "sanskrit", "sa": "Tāranātha", "bo": "ཏཱ་ར་ནཱ་ཐ", "group": "jo", "note_zh": "觉囊集大成者，著《印度佛教史》与度母源流。", "anchor": [1890, 1450]}
+{"id": "dromton", "zh": "仲敦巴", "en": "Dromtönpa", "en_basis": "tibetan", "sa": "", "bo": "འབྲོམ་སྟོན་པ", "group": "ge", "note_zh": "阿底峡上首弟子，创噶当派，视为观音化身。", "anchor": [100, 880]}
+{"id": "gyaltsab", "zh": "贾曹杰", "en": "Gyaltsab Je", "en_basis": "tibetan", "sa": "", "bo": "རྒྱལ་ཚབ་རྗེ", "group": "ge", "note_zh": "宗喀巴上首弟子，甘丹赤巴第一任。", "anchor": [-520, 900]}
+{"id": "khedrup", "zh": "克主杰", "en": "Khedrup Je", "en_basis": "tibetan", "sa": "", "bo": "མཁས་གྲུབ་རྗེ", "group": "ge", "note_zh": "宗喀巴上首弟子，后被追认为第一世班禅。", "anchor": [-400, 1010]}
+{"id": "gendun", "zh": "根敦朱巴", "en": "Gendun Drup", "en_basis": "tibetan", "sa": "", "bo": "དགེ་འདུན་གྲུབ", "group": "ge", "note_zh": "宗喀巴弟子，建扎什伦布寺，后被追认为第一世达赖。", "anchor": [-150, 1060]}
+{"id": "bodhidharma", "zh": "菩提达摩", "en": "Bodhidharma", "en_basis": "sanskrit", "sa": "Bodhidharma", "bo": "", "group": "ch", "note_zh": "西天二十八祖、东土初祖，传「教外别传，直指人心」。", "anchor": [-880, 980]}
+{"id": "huike", "zh": "慧可", "en": "Huike — Second Chan Patriarch", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "二祖，立雪断臂求安心法门。", "anchor": [-1040, 1080]}
+{"id": "daoxin", "zh": "道信", "en": "Daoxin — Fourth Chan Patriarch", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "四祖，定居黄梅，开农禅之制。", "anchor": [-1180, 1180]}
+{"id": "hongren", "zh": "弘忍", "en": "Hongren — Fifth Chan Patriarch", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "五祖，东山法门。", "anchor": [-1310, 1290]}
+{"id": "huineng", "zh": "慧能", "en": "Huineng — Sixth Chan Patriarch", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "六祖，南宗顿悟，《坛经》为汉传唯一称经之祖师语录。", "anchor": [-1430, 1410]}
+{"id": "shenxiu", "zh": "神秀", "en": "Shenxiu — Northern School", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "北宗渐修一系，两京法主。", "anchor": [-1150, 1430]}
+{"id": "huairang", "zh": "南岳怀让", "en": "Nanyue Huairang", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "六祖法嗣，磨砖作镜以启马祖。", "anchor": [-1560, 1500]}
+{"id": "xingsi", "zh": "青原行思", "en": "Qingyuan Xingsi", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "六祖法嗣，曹洞、云门、法眼三家之源。", "anchor": [-1300, 1580]}
+{"id": "mazu", "zh": "马祖道一", "en": "Mazu Daoyi — Hongzhou school", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "洪州宗，「平常心是道」。", "anchor": [-1680, 1600]}
+{"id": "baizhang", "zh": "百丈怀海", "en": "Baizhang Huaihai — monastic rule", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "立丛林清规，「一日不作，一日不食」。", "anchor": [-1600, 1730]}
+{"id": "linji", "zh": "临济义玄", "en": "Linji Yixuan — founder of the Linji school", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "临济宗祖，棒喝机锋，后传日本临济。", "anchor": [-1720, 1860]}
+{"id": "dongshan", "zh": "洞山良价", "en": "Dongshan Liangjie — founder of the Caodong school", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "曹洞宗祖，立五位君臣。", "anchor": [-1400, 1780]}
+{"id": "kumarajiva", "zh": "鸠摩罗什", "en": "Kumārajīva", "en_basis": "sanskrit", "sa": "Kumārajīva", "bo": "", "group": "ch", "note_zh": "长安译场，译《中论》《法华》《维摩》，中观入华之关键。", "anchor": [-520, 1120]}
+{"id": "zhiyi", "zh": "智𫖮", "en": "Zhiyi — founder of Tiantai", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "天台宗实立者，一念三千、三谛圆融，奉龙树为高祖。", "anchor": [-660, 1260]}
+{"id": "jizang", "zh": "吉藏", "en": "Jizang — Sanlun synthesis", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "三论宗集大成者，承罗什—僧肇之学。", "anchor": [-560, 1560]}
+{"id": "dushun", "zh": "杜顺", "en": "Dushun — first Huayan patriarch", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "华严宗初祖，法界观门。", "anchor": [-380, 1310]}
+{"id": "fazang", "zh": "法藏", "en": "Fazang — third Huayan patriarch", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "华严三祖，十玄六相，金狮子章。", "anchor": [-450, 1440]}
+{"id": "xuanzang", "zh": "玄奘", "en": "Xuanzang — pilgrim and translator", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "西行求法，译《瑜伽师地论》《成唯识论》，立法相唯识。", "anchor": [-240, 1160]}
+{"id": "kuiji", "zh": "窥基", "en": "Kuiji — founder of the Ci'en (Yogācāra) school", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "玄奘上首弟子，慈恩宗祖。", "anchor": [-150, 1290]}
+{"id": "daoxuan", "zh": "道宣", "en": "Daoxuan — Nanshan Vinaya school", "en_basis": "pinyin", "sa": "", "bo": "", "group": "ch", "note_zh": "南山律宗祖师，四分律之统。", "anchor": [-720, 1420]}
+{"id": "huiyuan", "zh": "慧远", "en": "Huiyuan — White Lotus society, Mt. Lu", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "庐山东林结白莲社，共期西方，后世奉为净土初祖。", "anchor": [-900, 1260]}
+{"id": "tanluan", "zh": "昙鸾", "en": "Tanluan — Pure Land commentator", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "《往生论注》，判难行易行二道。", "anchor": [-1000, 1400]}
+{"id": "daochuo", "zh": "道绰", "en": "Daochuo — Pure Land", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "专弘观经，日课佛名。", "anchor": [-960, 1550]}
+{"id": "shandao", "zh": "善导", "en": "Shandao — founder of Pure Land practice", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "净土宗实立者，专修念佛，影响日本法然一系。", "anchor": [-860, 1690]}
+{"id": "yanshou", "zh": "永明延寿", "en": "Yongming Yanshou — Chan and Pure Land joined", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "禅净双修之倡者，著《宗镜录》。", "anchor": [-1060, 1810]}
+{"id": "zhuhong", "zh": "莲池袾宏", "en": "Lianchi Zhuhong", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "明末四大师之一，《弥陀疏钞》。", "anchor": [-900, 1920]}
+{"id": "zhixu", "zh": "蕅益智旭", "en": "Ouyi Zhixu", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "明末四大师之一，《弥陀要解》。", "anchor": [-750, 2010]}
+{"id": "yinguang", "zh": "印光", "en": "Yinguang — thirteenth Pure Land patriarch", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "净土十三祖，近世持名念佛之宗匠。", "anchor": [-610, 1910]}
+{"id": "subhakara", "zh": "善无畏", "en": "Śubhakarasiṃha", "en_basis": "sanskrit", "sa": "Śubhakarasiṃha", "bo": "", "group": "jt", "note_zh": "开元三大士之一，译《大日经》，传胎藏界。", "anchor": [-300, 1660]}
+{"id": "vajrabodhi", "zh": "金刚智", "en": "Vajrabodhi", "en_basis": "sanskrit", "sa": "Vajrabodhi", "bo": "", "group": "jt", "note_zh": "开元三大士之一，传金刚界法。", "anchor": [-170, 1790]}
+{"id": "amoghav", "zh": "不空", "en": "Amoghavajra", "en_basis": "sanskrit", "sa": "Amoghavajra", "bo": "", "group": "jt", "note_zh": "开元三大士之一，唐密之盛极。", "anchor": [-320, 1890]}
+{"id": "huiguo", "zh": "惠果", "en": "Huiguo — Qinglong temple ācārya", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "青龙寺阿阇黎，兼传金胎两部，付法空海。", "anchor": [-190, 2010]}
+{"id": "kukai", "zh": "空海", "en": "Kūkai — founder of Shingon", "en_basis": "pinyin", "sa": "", "bo": "", "group": "jt", "note_zh": "入唐求法，返日开真言宗（东密）。", "anchor": [-50, 2100]}
