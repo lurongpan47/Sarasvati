@@ -1,0 +1,429 @@
+{
+  "file": "docs/lineage-data/sinosphere/edges.jsonl",
+  "at": "2026-12-27T23:52:47Z",
+  "models": [
+    {
+      "name": "claude",
+      "model_id": "claude-opus-4-7"
+    },
+    {
+      "name": "gpt",
+      "model_id": "gpt-4o-mini"
+    },
+    {
+      "name": "gemini",
+      "model_id": "gemini-2.5-flash"
+    },
+    {
+      "name": "deepseek",
+      "model_id": "deepseek-chat"
+    }
+  ],
+  "checked": 28,
+  "promoted": 15,
+  "disputed": [
+    {
+      "link": "nanpo->daito",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.98,
+          "reason": "Shūhō Myōchō received Dharma transmission directly from Nanpo Jōmyō, forming the 'Tō' (燈) of the Ō-Tō-Kan lineage, and the chronology runs forward.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The date direction does run forward in time, but the stated basis does not support a direct relationship as a mere 'successor' designation does not signify direct textual descent.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Nanpo Jōmyō (1235–1308) is the direct master of Shūhō Myōchō (1282–1337), forming the 'Tō' (燈) in the Ōtōkan lineage of Rinzai Zen.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The link runs forward in time (Nanpo 1235–1308 → Daitō 1282–1337), and the stated basis explicitly gives Shūhō Myōchō as Nanpo Jōmyō's dharma heir (法嗣), which is direct lineage descent rather than mere influence.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "daito->kanzan",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.95,
+          "reason": "Kanzan Egen was indeed Daitō Kokushi's Dharma heir and founder of Myōshinji, forming the '關' of the Ō-Tō-Kan lineage; direction and basis are correct.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The asserted direction FROM->TO does not run forward in time as Kanzan Egen's period (1277–1360) overlaps and slightly precedes Daitō Kokushi's period (1282–1337), making the direct succession inaccurate.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The timeline runs forward from Daitō (1282–1337) to Kanzan (1277–1360) in terms of death/activity periods, and the stated basis explicitly confirms Kanzan Egen as the Dharma successor (法嗣) of Daitō Kokushi.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.93,
+          "reason": "Kanzan Egen (1277–1360) is traditionally recorded as dharma heir of Daitō Kokushi (1282–1337), so the direction runs forward and the stated basis supports a direct master–disciple link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "gikai->keizan",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.97,
+          "reason": "Keizan received dharma transmission from Tettsū Gikai at Daijōji, a well-attested direct Sōtō lineage link flowing forward in time.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The direction FROM->TO runs forward in time, but the stated basis does not support a direct textual descent, as it implies a lineage connection rather than a direct transmission link.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Tettsū Gikai (1219–1309) is the Dharma teacher of Keizan Jōkin (1264–1325), which runs forward in time and is supported by the stated basis and historical record of Sōtō Zen lineage.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.93,
+          "reason": "Gikai (1219–1309) precedes Keizan (1264–1325) and Keizan was Gikai's dharma heir (法嗣), making the asserted direct, forward-in-time master-to-disciple link consistent with the stated basis.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "keizan->gasan",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.95,
+          "reason": "Gasan Jōseki was indeed a principal Dharma heir of Keizan and became the second abbot of Sōjiji, a well-attested direct teacher-disciple transmission.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The relation is incorrectly asserted as direct; while Gasan is indeed a successor of Keizan, the basis does not establish a direct textual transmission link but rather indicates a lineage connection.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Keizan Jōkin (1264–1325) is the teacher and Gasan Jōseki (1275–1366) is his primary Dharma heir (法嗣) and successor at Sōji-ji, representing a direct transmission and moving forward in time.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.82,
+          "reason": "Keizan (1264–1325) precedes Gasan (1275–1366), and Gasan Jōseki is traditionally recorded as Keizan's Dharma heir and second abbot of Sōji-ji, so the stated basis supports a direct master–disciple link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "saicho->enchin",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Enchin (814–891) postdates Saichō (767–822) and belongs to the Tendai lineage Saichō founded, so a 'skip' (indirect lineage) relation is appropriate.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The assertion correctly identifies a forward chronological link between Saichō and Enchin within the Tendai tradition, and the stated basis supports this relationship of succession.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline moves forward from Saicho (767–822) to Enchin (814–891), and the stated basis correctly identifies Enchin as a later successor within Saicho's Tendai lineage.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "Though the link runs forward in time and the basis correctly notes Enchin was not Saichō's direct disciple (he studied under Saichō's disciple Gishin), the relation is labelled 'skip' with strength 'skip', which conveys no transmission content and is unsupported by the cited basis.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nichiren->nissho",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Nisshō was one of the six senior disciples (rokurōsō) designated by Nichiren, making this a direct teacher-disciple transmission forward in time.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does not run forward in time, as Nichiren predates Nisshō.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline runs forward from Nichiren (1222–1282) to his disciple Nisshō (1221–1323), and the stated basis correctly identifies Nisshō as one of Nichiren's six senior disciples.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.75,
+          "reason": "The stated basis only says Nisshō was named one of the six senior disciples at Nichiren's deathbed, an institutional teacher–disciple link, not a 'direct' textual/transmission descent with matching dates (1221 start vs. 1222 for Nichiren).",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nichiren->nichiro",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.95,
+          "reason": "Nichirō was one of Nichiren's six senior disciples (rokurōsō), a direct master-disciple relationship consistent with the dates and basis.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction from Nichiren (1222–1282) to Nichirō (1245–1320) runs forward in time, but the stated basis does not conclusively support a direct relationship.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Nichiro (1245–1320) was one of the Six Senior Disciples directly under Nichiren (1222–1282), representing a direct master-disciple transmission link running forward in time.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "Nichirō was indeed one of Nichiren's six senior disciples, so the basis supports a teacher-disciple relationship, but the assertion's 'direct' transmission link with 'direct' strength is not substantiated as direct textual descent — it is an institutional/discipleship link, and Nichirō's dates (1245",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nichiren->nikko",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.95,
+          "reason": "Nikkō was one of Nichiren's six senior disciples (rokurōsō), making direct teacher-disciple transmission from Nichiren to Nikkō historically well-established.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does run forward in time, but the stated basis does not directly support a direct relationship, as it is more about being a disciple than a direct transmission link.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Nikkō was a direct disciple of Nichiren and one of his six senior disciples, representing a direct historical transmission link from master to disciple.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.72,
+          "reason": "Direction is forward (1222–1282 to 1246–1333), and Nikkō was one of Nichiren's six senior disciples, so the cited basis plausibly supports a direct teacher-disciple link, though the basis describes discipleship rather than textual transmission specifically.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nichiren->niko",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Nikō was indeed one of Nichiren's six senior disciples (rokurōsō) and became the second head of Minobu-san, making this a direct teacher-disciple transmission forward in time.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The stated assertion of direct lineage between Nichiren and Nikō is incorrect as it misrepresents the historical context and does not adequately support a direct transmission link.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Nikō was a direct disciple (one of the Six Senior Disciples) of Nichiren, and the temporal periods of both figures support this direct master-disciple relationship.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.82,
+          "reason": "Nichiren (1222–1282) precedes Nikō (1253–1314) and Nikō is attested as one of his six senior disciples and his successor at Minobu, so a direct master–disciple link runs forward in time and the cited basis supports it.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nichiren->nitcho",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Nitchō was one of Nichiren's six senior disciples (rokurōsō), establishing a direct teacher-disciple relation forward in time.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The assertion misrepresents the relationship as direct; Nitchō is not a direct successor but rather a later figure in the tradition.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline runs forward (1222–1282 to 1252–1317) and the stated basis correctly identifies Nitchō as one of the six senior disciples of Nichiren, representing a direct master-disciple transmission link.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.78,
+          "reason": "Nitchō was one of Nichiren's senior disciples (六老僧), which is a master–disciple/contemporary affiliation rather than a direct onward textual descent (Nichiren 1222–1282 is not an ancestor text in a descending chain to a 1252-born disciple), so the stated basis does not support a forward 'transmissio",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nichiren->nichiji",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Nichiji was indeed one of Nichiren's six senior disciples (rokurōsō), a direct master-disciple relation running forward in time.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does not run forward in time as Nichiji (1250–None) follows Nichiren (1222–1282) and the stated basis does not sufficiently support the assertion of a direct transmission link.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline runs forward from Nichiren (1222–1282) to his disciple Nichiji (born 1250), and the stated basis correctly identifies Nichiji as one of Nichiren's Six Senior Disciples.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Nichiji (b. 1250) is chronologically after Nichiren (1222–1282) and was one of Nichiren's six senior disciples, so a direct master-to-disciple link is supported by the cited basis.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "phaploa->huyenquang",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.95,
+          "reason": "Pháp Loa (2nd patriarch) directly transmitted dharma to Huyền Quang (3rd patriarch) of Trúc Lâm, chronologically forward and supported by the cited source.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.0,
+          "reason": "The timeline direction is correct, but the stated basis does not support the assertion of direct lineage.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "unsure",
+          "confidence": 0.0,
+          "reason": "bad json: {\"verdict\":\"reject\",\"confidence\":1.0,1.0,\"reason\":\"The direction FROM (Pháp Loa,",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.93,
+          "reason": "Pháp Loa (1284–1330) precedes Huyền Quang (1254–1334) as his successor, and the cited source explicitly states that Huyền Quang succeeded Pháp Loa as the third patriarch of the Trúc Lâm school, supporting a direct transmission link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "tuzung->lieuquan",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Liễu Quán studied under Tử Dung at Ấn Tông temple and received his seal of approval in 1708, a well-documented direct master-disciple Dharma transmission.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The FROM event appears to be undated and does not clearly precede the TO event which is dated 1667–1742.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The stated basis from historical records confirms that Minh Hoằng Tử Dung was the master who ordained and transmitted the Dharma to Liễu Quán, representing a direct master-disciple transmission link moving forward in time.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "The source states Liễu Quán received dharma transmission and certification directly from Tử Dung in 1699/1708, so the master-to-disciple link runs forward in time and is genuinely direct dharma descent.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    }
+  ]
+}

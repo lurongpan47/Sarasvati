@@ -63,8 +63,15 @@ SYSTEM = (
 
 
 def build_prompt(row: dict[str, Any], events: dict[str, dict]) -> str:
-    a = events.get(row["from"], {})
-    b = events.get(row["to"], {})
+    def _norm(e):  # accept timeline events or lineage nodes
+        if not e: return {}
+        return {"tradition": e.get("tradition") or e.get("school") or e.get("region") or e.get("column","?"),
+                "period_en": e.get("period_en") or f"{e.get('y0')}–{e.get('y1')}",
+                "period_zh": e.get("period_zh") or (e.get("note_zh") or e.get("note") or "")[:40],
+                "title_en": e.get("title_en") or e.get("en","?"),
+                "title_zh": e.get("title_zh") or e.get("zh","?")}
+    a = _norm(events.get(row["from"]))
+    b = _norm(events.get(row["to"]))
     kind_def = {
         "solid": "DIRECT textual descent or translation",
         "dashed": "influence, or conventional scholarly attribution",
@@ -81,7 +88,7 @@ def build_prompt(row: dict[str, Any], events: dict[str, dict]) -> str:
         f"      period    : {b.get('period_en','?')} / {b.get('period_zh','?')}\n"
         f"      title     : {b.get('title_en','?')}\n"
         f"                  {b.get('title_zh','?')}\n\n"
-        f"ASSERTED RELATION : {row.get('rel_en','?')} / {row.get('rel_zh','?')}\n"
+        f"ASSERTED RELATION : {row.get('rel_en') or row.get('kind','?')} / {row.get('rel_zh','')}\n"
         f"ASSERTED STRENGTH : {row.get('kind','?')} = {kind_def}\n"
         f"STATED BASIS      : {row.get('basis','(none)')}\n\n"
         "Check in particular:\n"

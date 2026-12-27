@@ -1,0 +1,8 @@
+{"id": "master", "zh": "印度论师", "en": "Indian masters", "script": "देवनागरी", "colour": "#b7892d", "colour_basis": "warm gold — Indic manuscript palm-leaf tone"}
+{"id": "gilgit", "zh": "吉尔吉特·克什米尔", "en": "Gilgit / Kashmir", "script": "शारदा", "colour": "#4b6584", "colour_basis": "slate blue — Karakoram winter"}
+{"id": "cen-asia", "zh": "中亚诸窟", "en": "Central Asian finds", "script": "ब्राह्मी / गुप्त", "colour": "#c99a5c", "colour_basis": "desert sand — Taklamakan / Bamiyan"}
+{"id": "nepal", "zh": "尼泊尔写本传统", "en": "Nepalese manuscript tradition", "script": "रञ्जना / नेपालाक्षरा", "colour": "#a93226", "colour_basis": "Newar crimson — rañjanā rubric"}
+{"id": "india-find", "zh": "印度境内收藏", "en": "Indian in-country finds", "script": "देवनागरी", "colour": "#7f5500", "colour_basis": "ochre — Jaisalmer sandstone"}
+{"id": "europe-coll", "zh": "欧洲及英属印度收藏", "en": "European & British-Indian collections", "script": "Latin", "colour": "#1e8449", "colour_basis": "university-library green"}
+{"id": "edition", "zh": "现代校勘本", "en": "Modern critical editions", "script": "देवनागरी / IAST", "colour": "#1f4e79", "colour_basis": "scholarly navy"}
+{"id": "digital", "zh": "数字文本项目", "en": "Digital corpora", "script": "UTF-8", "colour": "#5b2c6f", "colour_basis": "indigo — born-digital"}
