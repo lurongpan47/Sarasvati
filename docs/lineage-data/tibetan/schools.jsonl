@@ -1,0 +1,13 @@
+{"id": "source", "zh": "源头·印度等地", "bo": "ཁུངས།", "colour": "#6b5330"}
+{"id": "nyingma", "zh": "宁玛", "bo": "རྙིང་མ།", "colour": "#a93226", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "kadam", "zh": "噶当", "bo": "བཀའ་གདམས།", "colour": "#2f7d5c", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "sakya", "zh": "萨迦", "bo": "ས་སྐྱ།", "colour": "#5b4a9e", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "kagyu", "zh": "噶举", "bo": "བཀའ་བརྒྱུད།", "colour": "#2e5e9e", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "shangpa", "zh": "香巴噶举", "bo": "ཤངས་པ་བཀའ་བརྒྱུད།", "colour": "#2c7bb6", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "zhije", "zh": "息结与觉宇", "bo": "ཞི་བྱེད་དང་གཅོད།", "colour": "#9a3f6f", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "jonang", "zh": "觉囊", "bo": "ཇོ་ནང་།", "colour": "#a8691c", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "orgyen", "zh": "邬金念修", "bo": "ཨོ་རྒྱན་བསྙེན་སྒྲུབ།", "colour": "#b5532a", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "zhalu", "zh": "夏鲁（布顿）", "bo": "ཞྭ་ལུ། བུ་ལུགས།", "colour": "#6f6a1f", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "bodong", "zh": "博东", "bo": "བོ་དོང་།", "colour": "#7a4b2a", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "geluk", "zh": "格鲁", "bo": "དགེ་ལུགས།", "colour": "#8a6a1e", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
+{"id": "bon", "zh": "雍仲苯教（附）", "bo": "གཡུང་དྲུང་བོན།", "colour": "#2f5d62", "colour_basis": "sampled from PDF header band, pdftoppm -r40 page 1"}
