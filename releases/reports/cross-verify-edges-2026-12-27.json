@@ -1,6 +1,6 @@
 {
-  "file": "docs/lineage-data/sinosphere/edges.jsonl",
-  "at": "2026-12-27T23:52:47Z",
+  "file": "docs/lineage-data/sanskrit/edges.jsonl",
+  "at": "2026-12-27T23:56:25Z",
   "models": [
     {
       "name": "claude",
@@ -19,189 +19,34 @@
       "model_id": "deepseek-chat"
     }
   ],
-  "checked": 28,
-  "promoted": 15,
+  "checked": 39,
+  "promoted": 10,
   "disputed": [
     {
-      "link": "nanpo->daito",
+      "link": "dutt-gilgit-edition->kashmir-series",
       "judgements": {
         "claude": {
-          "verdict": "accept",
-          "confidence": 0.98,
-          "reason": "Shūhō Myōchō received Dharma transmission directly from Nanpo Jōmyō, forming the 'Tō' (燈) of the Ō-Tō-Kan lineage, and the chronology runs forward.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The date direction does run forward in time, but the stated basis does not support a direct relationship as a mere 'successor' designation does not signify direct textual descent.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "Nanpo Jōmyō (1235–1308) is the direct master of Shūhō Myōchō (1282–1337), forming the 'Tō' (燈) in the Ōtōkan lineage of Rinzai Zen.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The link runs forward in time (Nanpo 1235–1308 → Daitō 1282–1337), and the stated basis explicitly gives Shūhō Myōchō as Nanpo Jōmyō's dharma heir (法嗣), which is direct lineage descent rather than mere influence.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "daito->kanzan",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.95,
-          "reason": "Kanzan Egen was indeed Daitō Kokushi's Dharma heir and founder of Myōshinji, forming the '關' of the Ō-Tō-Kan lineage; direction and basis are correct.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The asserted direction FROM->TO does not run forward in time as Kanzan Egen's period (1277–1360) overlaps and slightly precedes Daitō Kokushi's period (1282–1337), making the direct succession inaccurate.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "The timeline runs forward from Daitō (1282–1337) to Kanzan (1277–1360) in terms of death/activity periods, and the stated basis explicitly confirms Kanzan Egen as the Dharma successor (法嗣) of Daitō Kokushi.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.93,
-          "reason": "Kanzan Egen (1277–1360) is traditionally recorded as dharma heir of Daitō Kokushi (1282–1337), so the direction runs forward and the stated basis supports a direct master–disciple link.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "gikai->keizan",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.97,
-          "reason": "Keizan received dharma transmission from Tettsū Gikai at Daijōji, a well-attested direct Sōtō lineage link flowing forward in time.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
           "verdict": "reject",
           "confidence": 0.8,
-          "reason": "The direction FROM->TO runs forward in time, but the stated basis does not support a direct textual descent, as it implies a lineage connection rather than a direct transmission link.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "Tettsū Gikai (1219–1309) is the Dharma teacher of Keizan Jōkin (1264–1325), which runs forward in time and is supported by the stated basis and historical record of Sōtō Zen lineage.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.93,
-          "reason": "Gikai (1219–1309) precedes Keizan (1264–1325) and Keizan was Gikai's dharma heir (法嗣), making the asserted direct, forward-in-time master-to-disciple link consistent with the stated basis.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "keizan->gasan",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.95,
-          "reason": "Gasan Jōseki was indeed a principal Dharma heir of Keizan and became the second abbot of Sōjiji, a well-attested direct teacher-disciple transmission.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The relation is incorrectly asserted as direct; while Gasan is indeed a successor of Keizan, the basis does not establish a direct textual transmission link but rather indicates a lineage connection.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "Keizan Jōkin (1264–1325) is the teacher and Gasan Jōseki (1275–1366) is his primary Dharma heir (法嗣) and successor at Sōji-ji, representing a direct transmission and moving forward in time.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.82,
-          "reason": "Keizan (1264–1325) precedes Gasan (1275–1366), and Gasan Jōseki is traditionally recorded as Keizan's Dharma heir and second abbot of Sōji-ji, so the stated basis supports a direct master–disciple link.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "saicho->enchin",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.85,
-          "reason": "Enchin (814–891) postdates Saichō (767–822) and belongs to the Tendai lineage Saichō founded, so a 'skip' (indirect lineage) relation is appropriate.",
+          "reason": "Dutt's Gilgit edition was published in the Calcutta Oriental Series / Srinagar, not in the Kashmir Series of Texts and Studies (KSTS), so the stated basis is factually incorrect.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
           "verdict": "accept",
           "confidence": 0.9,
-          "reason": "The assertion correctly identifies a forward chronological link between Saichō and Enchin within the Tendai tradition, and the stated basis supports this relationship of succession.",
+          "reason": "The FROM-TO direction runs forward in time, and the stated basis supports the preservation of the Gilgit manuscripts as part of the Kashmir Series.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 0.9,
-          "reason": "The timeline moves forward from Saicho (767–822) to Enchin (814–891), and the stated basis correctly identifies Enchin as a later successor within Saicho's Tendai lineage.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "Though the link runs forward in time and the basis correctly notes Enchin was not Saichō's direct disciple (he studied under Saichō's disciple Gishin), the relation is labelled 'skip' with strength 'skip', which conveys no transmission content and is unsupported by the cited basis.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "nichiren->nissho",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Nisshō was one of the six senior disciples (rokurōsō) designated by Nichiren, making this a direct teacher-disciple transmission forward in time.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The direction FROM->TO does not run forward in time, as Nichiren predates Nisshō.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The timeline runs forward from Nichiren (1222–1282) to his disciple Nisshō (1221–1323), and the stated basis correctly identifies Nisshō as one of Nichiren's six senior disciples.",
+          "reason": "Nalinaksha Dutt's Gilgit Manuscripts edition was indeed published as part of the Kashmir Series of Texts and Studies (KSTS).",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "reject",
           "confidence": 0.75,
-          "reason": "The stated basis only says Nisshō was named one of the six senior disciples at Nichiren's deathbed, an institutional teacher–disciple link, not a 'direct' textual/transmission descent with matching dates (1221 start vs. 1222 for Nichiren).",
+          "reason": "The stated basis is wrong: N. Dutt's Gilgit Manuscripts were published by Srinagar's 斯里那迦研究所 (Oriental Research Institute), not in the Kashmir Series of Texts and Studies, so the link has no support.",
           "model": "deepseek-chat"
         }
       },
@@ -209,61 +54,154 @@
       "any_reject": true
     },
     {
-      "link": "nichiren->nichiro",
+      "link": "turfan-berlin->digital-turfan-archive",
       "judgements": {
         "claude": {
           "verdict": "accept",
-          "confidence": 0.95,
-          "reason": "Nichirō was one of Nichiren's six senior disciples (rokurōsō), a direct master-disciple relationship consistent with the dates and basis.",
+          "confidence": 0.9,
+          "reason": "The BBAW Turfanforschung project does digitise the Berlin Turfan Collection fragments in an online archive, and the direction (1902–1914 collection → 2005– digital archive) runs forward in time.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
           "verdict": "reject",
           "confidence": 0.9,
-          "reason": "The direction from Nichiren (1222–1282) to Nichirō (1245–1320) runs forward in time, but the stated basis does not conclusively support a direct relationship.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Nichiro (1245–1320) was one of the Six Senior Disciples directly under Nichiren (1222–1282), representing a direct master-disciple transmission link running forward in time.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "Nichirō was indeed one of Nichiren's six senior disciples, so the basis supports a teacher-disciple relationship, but the assertion's 'direct' transmission link with 'direct' strength is not substantiated as direct textual descent — it is an institutional/discipleship link, and Nichirō's dates (1245",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "nichiren->nikko",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.95,
-          "reason": "Nikkō was one of Nichiren's six senior disciples (rokurōsō), making direct teacher-disciple transmission from Nichiren to Nikkō historically well-established.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The direction FROM->TO does run forward in time, but the stated basis does not directly support a direct relationship, as it is more about being a disciple than a direct transmission link.",
+          "reason": "The relationship asserted does not hold as the digital archive is not a direct digitization of the Berlin Turfan Collection but rather a separate project that exhibits images and materials.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 1.0,
-          "reason": "Nikkō was a direct disciple of Nichiren and one of his six senior disciples, representing a direct historical transmission link from master to disciple.",
+          "reason": "The Berlin Turfan Collection physical manuscripts (1902–1914) were subsequently digitised and made accessible online via the Digital Turfan Archive established in 2005.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.88,
+          "reason": "The relation runs forward in time (1902–1914 collection to a 2005– online database), and the Berlin-Brandenburg Academy's Turfanforschung project does digitise and present images of the Berlin Turfan Collection fragments, so the stated basis supports a digitisation link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "hodgson-coll->ras-sanskrit",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Hodgson donated 85 Sanskrit Buddhist MSS to the Royal Asiatic Society in 1835, later catalogued by Cowell & Eggeling (1876), so the RAS collection directly derives from the Hodgson Collection.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The timeline direction is correct, but the stated basis does not support the direct relation of 'acquires' as it does not confirm the transfer of texts specifically from Hodgson's collection to the Royal Asiatic Society.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The direction moves forward in time from Hodgson's collection period to the 1835 acquisition date, and the stated basis directly supports the transfer of these manuscripts to the Royal Asiatic Society.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "The Royal Asiatic Society's Hodgson Sanskrit Buddhist manuscripts (incl. the Bodhicaryāvatāra) were donated by Brian H. Hodgson around 1835, falling within the 1824–1843 collection period, so the FROM→TO transfer is chronologically forward and the stated basis matches the RAS holdings.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "hodgson-coll->bnf-indian",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Hodgson donated ~174 Nepalese Sanskrit MSS to the Société Asiatique starting 1837 and Burnouf's holdings later passed to the BnF, so the acquisition link is well-attested and chronologically forward.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The FROM period ends in 1843 while the TO period starts in 1837, indicating a possible overlap but not a clear forward direction in time; additionally, the basis does not adequately support a direct acquisition link.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline moves forward from Hodgson's collection period (1824–1843) to the subsequent acquisition of materials by the Société Asiatique and Burnouf, which ended up in the BnF.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.78,
+          "reason": "Hodgson's 1824–43 collecting precedes the 1837 Société Asiatique donation/Burnouf acquisition into the BnF, and the stated basis (DSBC history) directly documents this transfer of the 174 manuscripts.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "hodgson-coll->bodleian-hodgson",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Hodgson is well documented to have donated a small set of Nepalese Sanskrit MSS to the Bodleian in the 1830s, so the collection-to-Bodleian acquisition link is sound and temporally forward.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The timeline indicates that the Hodgson Collection was assembled prior to the transmission to the Bodleian Library, thus the direction of time does not run forward.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The timeline runs forward from Hodgson's overall collection period (1824–1843) to his specific donation to the Bodleian Library around 1835, and the stated basis directly supports the acquisition relation.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "The Hodgson Collection (assembled 1824–1843) precedes and contains the seven manuscripts he gave to the Bodleian around 1835, so the FROM→TO direction is forward and the stated basis (Hodgson's donation of 7 MSS) directly supports an acquisition link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "hodgson-coll->india-office",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Hodgson is well documented to have donated around 30 Nepalese Sanskrit MSS to the India Office Library beginning in the 1830s, supporting a direct acquisition relation forward in time.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO runs forward in time, but the stated basis does not sufficiently support a direct acquisition relationship between the two collections.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Brian H. Hodgson's donation of Nepalese Sanskrit manuscripts to the India Office Library represents a direct institutional acquisition of materials from his broader collection.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "accept",
           "confidence": 0.72,
-          "reason": "Direction is forward (1222–1282 to 1246–1333), and Nikkō was one of Nichiren's six senior disciples, so the cited basis plausibly supports a direct teacher-disciple link, though the basis describes discipleship rather than textual transmission specifically.",
+          "reason": "Hodgson's collecting/distribution (1824–1843) precedes and leads into the India Office's holding of 30 of his manuscripts (from 1835), and the cited DSBC basis explicitly states he gave 30 items to the India Office, so the acquisition direction and relation are supported, though it is a custodial tr",
           "model": "deepseek-chat"
         }
       },
@@ -271,61 +209,30 @@
       "any_reject": true
     },
     {
-      "link": "nichiren->niko",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Nikō was indeed one of Nichiren's six senior disciples (rokurōsō) and became the second head of Minobu-san, making this a direct teacher-disciple transmission forward in time.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The stated assertion of direct lineage between Nichiren and Nikō is incorrect as it misrepresents the historical context and does not adequately support a direct transmission link.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "Nikō was a direct disciple (one of the Six Senior Disciples) of Nichiren, and the temporal periods of both figures support this direct master-disciple relationship.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.82,
-          "reason": "Nichiren (1222–1282) precedes Nikō (1253–1314) and Nikō is attested as one of his six senior disciples and his successor at Minobu, so a direct master–disciple link runs forward in time and the cited basis supports it.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "nichiren->nitcho",
+      "link": "hodgson-papers-ras->ras-sanskrit",
       "judgements": {
         "claude": {
           "verdict": "accept",
           "confidence": 0.85,
-          "reason": "Nitchō was one of Nichiren's six senior disciples (rokurōsō), establishing a direct teacher-disciple relation forward in time.",
+          "reason": "The RAS Hodgson Papers archive (GB 891 BHH) documents Hodgson's donations including the 85 Sanskrit Buddhist manuscripts cataloged by Cowell & Eggeling, so the archive reasonably 'preserves' the record of this manuscript collection.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The assertion misrepresents the relationship as direct; Nitchō is not a direct successor but rather a later figure in the tradition.",
+          "verdict": "unsure",
+          "confidence": 0.0,
+          "reason": "The evidence regarding direct preservation and the exact nature of the relationship between the two events is not clearly established.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 0.9,
-          "reason": "The timeline runs forward (1222–1282 to 1252–1317) and the stated basis correctly identifies Nitchō as one of the six senior disciples of Nichiren, representing a direct master-disciple transmission link.",
+          "reason": "The Hodgson Papers at the Royal Asiatic Society (GB 891 BHH) directly preserve the correspondence, notes, and records related to the Sanskrit Buddhist manuscripts donated by Brian Houghton Hodgson, which form the basis of the RAS Sanskrit manuscript collection cataloged by Cowell and Eggeling.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "reject",
           "confidence": 0.78,
-          "reason": "Nitchō was one of Nichiren's senior disciples (六老僧), which is a master–disciple/contemporary affiliation rather than a direct onward textual descent (Nichiren 1222–1282 is not an ancestor text in a descending chain to a 1252-born disciple), so the stated basis does not support a forward 'transmissio",
+          "reason": "The relation is inverted: the Hodgson archive GB 891 BHH documents and donor correspondence about the Sanskrit manuscripts rather than 'preserving' them, so the link runs from the MSS/collection to the archival record, not the reverse.",
           "model": "deepseek-chat"
         }
       },
@@ -333,30 +240,30 @@
       "any_reject": true
     },
     {
-      "link": "nichiren->nichiji",
+      "link": "navagrantha->hodgson-coll",
       "judgements": {
         "claude": {
           "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Nichiji was indeed one of Nichiren's six senior disciples (rokurōsō), a direct master-disciple relation running forward in time.",
+          "confidence": 0.85,
+          "reason": "Hodgson's Nepalese Sanskrit manuscripts (1824–43) indeed largely consisted of copies of the Newar Navagrantha corpus, so the collection preserves that textual tradition.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
           "verdict": "reject",
           "confidence": 0.9,
-          "reason": "The direction FROM->TO does not run forward in time as Nichiji (1250–None) follows Nichiren (1222–1282) and the stated basis does not sufficiently support the assertion of a direct transmission link.",
+          "reason": "The FROM event occurs in a significantly earlier period than the TO event, and the stated basis does not provide sufficient evidence that the Hodgson Collection preserves a direct transmission link from the Navagrantha.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 0.9,
-          "reason": "The timeline runs forward from Nichiren (1222–1282) to his disciple Nichiji (born 1250), and the stated basis correctly identifies Nichiji as one of Nichiren's Six Senior Disciples.",
+          "reason": "Brian Hodgson's collection of Sanskrit manuscripts from Nepal prominently included copies of the Newar Buddhist Nine Dharmas (Navagrantha), representing a direct preservation and transmission of these texts to European institutions.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "accept",
-          "confidence": 0.85,
-          "reason": "Nichiji (b. 1250) is chronologically after Nichiren (1222–1282) and was one of Nichiren's six senior disciples, so a direct master-to-disciple link is supported by the cited basis.",
+          "confidence": 0.75,
+          "reason": "The relation runs forward in time (traditional Navagrantha corpus → Hodgson's 1824–1843 collecting in Nepal), and the cited DSBC basis does state that Hodgson's manuscripts were largely Newar Navagrantha transmission copies, supporting 'preserves' as a loose textual-transmission link rather than dir",
           "model": "deepseek-chat"
         }
       },
@@ -364,61 +271,650 @@
       "any_reject": true
     },
     {
-      "link": "phaploa->huyenquang",
+      "link": "navagrantha->ast-cambridge-1015",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "The Aṣṭasāhasrikā is one of the nine Navagrantha texts, and the 1015 Cambridge MS Add.1464 is a Nepalese manuscript preserving this core text of the Newar tradition, so the forward-in-time 'preserves' relation holds.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.95,
+          "reason": "The temporal direction is correct, but the stated basis does not accurately support the assertion of direct preservation between the two texts.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Nepalese Navagrantha tradition encompasses the Aṣṭasāhasrikā Prajñāpāramitā, and the 1015 CE Cambridge manuscript is a primary extant material exemplar preserving this canonical textual tradition.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.65,
+          "reason": "The direction is chronologically backward (the undated/500-era Navagrantha cannot 'preserve' a 1015 CE manuscript), and the DSBC basis only attests that MS Add.1464 is a copy of the Aṣṭasāhasrikā associated with the Newar Nine Dharmas, not that the later-created Navagrantha corpus transmits that spe",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "ast-cambridge-1015->cambridge-coll",
       "judgements": {
         "claude": {
           "verdict": "accept",
           "confidence": 0.95,
-          "reason": "Pháp Loa (2nd patriarch) directly transmitted dharma to Huyền Quang (3rd patriarch) of Trúc Lâm, chronologically forward and supported by the cited source.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.0,
-          "reason": "The timeline direction is correct, but the stated basis does not support the assertion of direct lineage.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "unsure",
-          "confidence": 0.0,
-          "reason": "bad json: {\"verdict\":\"reject\",\"confidence\":1.0,1.0,\"reason\":\"The direction FROM (Pháp Loa,",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.93,
-          "reason": "Pháp Loa (1284–1330) precedes Huyền Quang (1254–1334) as his successor, and the cited source explicitly states that Huyền Quang succeeded Pháp Loa as the third patriarch of the Trúc Lâm school, supporting a direct transmission link.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "tuzung->lieuquan",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Liễu Quán studied under Tử Dung at Ấn Tông temple and received his seal of approval in 1708, a well-documented direct master-disciple Dharma transmission.",
+          "reason": "MS Add.1464, the 1015 CE illustrated Aṣṭasāhasrikā manuscript, is indeed preserved in the Cambridge University Library Sanskrit collection.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
           "verdict": "reject",
           "confidence": 0.9,
-          "reason": "The FROM event appears to be undated and does not clearly precede the TO event which is dated 1667–1742.",
+          "reason": "The timeline indicates a backward temporal direction since the transmission link from 1015 CE to 1875–1906 does not represent a direct preservation but rather a later collection of works.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 1.0,
-          "reason": "The stated basis from historical records confirms that Minh Hoằng Tử Dung was the master who ordained and transmitted the Dharma to Liễu Quán, representing a direct master-disciple transmission link moving forward in time.",
+          "reason": "The 1015 CE manuscript (FROM) is physically housed within the Cambridge University Library Sanskrit collection (TO), so the library collection preserves the manuscript.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.88,
+          "reason": "The manuscript (1015 CE) is now held in Cambridge University Library, so the forward-in-time link that the library collection preserves this manuscript is directly supported by the stated basis.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "bower-mss->bodleian-coll",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Bower Manuscript is indeed held at the Bodleian Library in Oxford (shelfmark MS. Sansk. a. 6, though sometimes cited differently), and the direction and 'preserves' relation are appropriate.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline correctly shows a forward direction and the stated basis supports the preservation relationship.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Bower Manuscript (excavated c. 1890, dating from the 5th-6th century) is physically preserved in the Bodleian Libraries (MS Sansk c.17), supporting the 'preserves' relation from the manuscript to the modern European library collection.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.88,
+          "reason": "The link runs from the manuscript (c. 450–550) to the library collection (from 1835), which is a modern custodial fact rather than a forward transmission, and 'preserves' is inverted—the Bodleian collection preserves the Bower Manuscript, not the reverse.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sankrityayana-tibet->bihar-research-society",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Sāṅkṛtyāyana deposited the manuscripts and photographic negatives from his Tibet expeditions at the Bihar Research Society in Patna, which is well documented.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "unsure",
+          "confidence": 0.0,
+          "reason": "The connections between these two entities and the specific terms of acquisition need more clarity and context for a definitive judgment.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The timeline flows forward from Rāhula Sāṅkṛtyāyana's 1934-1938 Tibet expeditions to the subsequent housing of his acquired manuscripts and photographs at the Bihar Research Society in Patna.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.82,
+          "reason": "The link runs forward in time (1934–38 expeditions precede the Society's holding of the materials), and the stated basis directly supports the claim that Sankrityayana's Tibetan-acquired manuscripts and photographs are preserved at the Bihar Research Society in Patna.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": false
+    },
+    {
+      "link": "sankrityayana-tibet->dharmakirti",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Sāṅkṛtyāyana's Tibet expeditions famously recovered Sanskrit manuscripts of Dharmakīrti's Pramāṇavārttika, so the 1934–38 finds preserve the 7th-century master's text.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does not run forward in time as Dharmakīrti predates Sankrityayana's expeditions, and the stated basis does not demonstrate a direct preservation relationship.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The temporal direction goes backward from a 20th-century expedition (FROM) to a 7th-century historical figure (TO), which does not represent a forward transmission link.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The link runs backward in time (a 1934–1938 expedition cannot preserve a 7th-century master), and the stated basis concerns Sāṅkṛtyāyana's recovery of a Sanskrit manuscript of the Pramāṇavārttika, i.e. evidence about a text's transmission, not a 'preserves' link to the person Dharmakīrti as that eve",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nagarjuna->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Vaidya's BST series published Candrakīrti's Prasannapadā with Nāgārjuna's Mūlamadhyamakakārikā in 1960, so the edition preserves Nāgārjuna's text.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The period of Nāgārjuna is earlier than the publication date of the Vaidya BST series, so the transmission link cannot run forward in time.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The modern critical edition series (BST) preserves the historical text (Mūlamadhyamakakārikā / Mūlamadhyamakavṛtti) authored by Nāgārjuna.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The link runs backward in time—the 2nd–3rd-century author Nāgārjuna cannot preserve a 1960 edition—and the cited basis (Vaidya's 1960 BST publication) shows the series transmitting Nāgārjuna's text, not the reverse.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "aryadeva->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "Āryadeva's Catuḥśataka Sanskrit fragments were edited and included in the BST series (Vaidya), so the later edition preserves his work; direction is forward in time.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The transmission link suggests a direct preservation from Āryadeva to the BST series, but the basis does not confirm direct textual descent as it refers to a bibliography rather than direct textual lineage.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction moves forward in time from the ancient author Āryadeva (3rd century) to the modern publication series (BST, 20th century) that preserves critical editions of his texts.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.72,
+          "reason": "The relation runs forward in time (2nd–3rd c. author to a 1958–1971 edition series), and the cited basis — that the Catuḥśataka's Sanskrit text was edited and published in the BST series — is exactly what a 'preserves' link from author to edition means.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "santideva->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Vaidya's BST series (vols. 10 and 11, 1960–61) did publish the Bodhicaryāvatāra with Prajñākaramati's Pañjikā and the Śikṣāsamuccaya, so BST preserves Śāntideva's works.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The transmission direction is backward, as Śāntideva lived in the 8th century, while the BST series was published in the 20th century.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Śāntideva authored texts that were later edited and included in the modern Buddhist Sanskrit Texts (BST) series published by the Mithila Institute under P.L. Vaidya.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "accept",
           "confidence": 0.85,
-          "reason": "The source states Liễu Quán received dharma transmission and certification directly from Tử Dung in 1699/1708, so the master-to-disciple link runs forward in time and is genuinely direct dharma descent.",
+          "reason": "The 8th-century master Śāntideva precedes the 1958–1971 Mithila Institute BST editions, and the stated basis (Vaidya editing the Śikṣāsamuccaya and Bodhicaryāvatāra-pañjikā into BST) directly supports a 'preserves' relation.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "vasubandhu->schoyen-bamiyan",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "Schøyen Bamiyan fragments do include Abhidharmakośa and Yogācāra/Vasubandhu-related texts, so they preserve portions of his works, and the direction (4th c. author → 5th–8th c. manuscripts) runs forward.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The assertion presents a reverse chronological order as the Schøyen Collection fragments date from 101–800, which is after Vasubandhu's period of 300–400.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Schøyen Collection includes Bamiyan Sanskrit manuscript fragments of Vasubandhu's works such as the Abhidharmakośabhāṣya, meaning the physical collection preserves textual artifacts of his writings.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.65,
+          "reason": "The relation runs forward in time (4th-c. author to 5th–8th-c. Bamiyan fragments), and the Schøyen collection is reported to contain fragmentary copies of Vasubandhu's works, which is consistent with the fragments preserving his texts, though the precise BMSC citation could not be verified.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "asanga->sankrityayana-tibet",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "Sāṅkṛtyāyana's Tibet expeditions did photograph and recover Sanskrit manuscripts of Yogācāra works attributed to Asaṅga (e.g., materials related to the Abhidharmasamuccaya and Mahāyānasūtrālaṃkāra tradition), so the later expedition preserves texts from Asaṅga.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does not run forward in time, as Asaṅga lived in the 4th century while Sāṅkṛtyāyana's expeditions occurred in the 20th century.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Rahul Sankrityayana's expeditions to Tibet recovered numerous Sanskrit manuscripts of Yogācāra texts, including works associated with Asaṅga, thereby preserving them for modern scholarship.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.93,
+          "reason": "The link runs backward in time (Asaṅga c. 4th century → Sāṅkṛtyāyana 1934–1938) and the basis describes a 20th-century manuscript recovery, not Asaṅga preserving or transmitting anything to that expedition.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "candrakirti->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Vaidya's BST series (vol. 10, 1960) includes the Prasannapadā Madhyamakavṛtti by Candrakīrti, so BST preserves his work.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The date range specified in the 'FROM' does not precede the 'TO' period, thus the direction does not run forward in time.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Candrakīrti authored the *Prasannapadā* (*明句论*), which is preserved and included in the Mithila Institute's Buddhist Sanskrit Texts (BST) series edited by P.L. Vaidya.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "The link runs forward in time (7th-century Candrakīrti to 20th-century edition), and the stated basis — that Vaidya's Prasannapadā edition appears in the BST series — directly supports a 'preserves' relation in the sense of the series transmitting the text.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "dharmakirti->bihar-research-society",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Sāṅkṛtyāyana's expeditions to Tibet recovered Sanskrit manuscripts of Dharmakīrti's Pramāṇavārttika, which were deposited at the Bihar Research Society in Patna.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does not run forward in time, as Dharmakīrti lived in the 7th century while the Bihar Research Society was established in the 20th century.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The stated basis accurately reflects that the Sanskrit manuscript of Dharmakīrti's Pramāṇavārttika is preserved at the Bihar Research Society.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "The relation runs backward in time (7th-century author to a 20th-century society), and merely holding a Sanskrit manuscript is possession/custody, not textual preservation or transmission from Dharmakīrti, so the stated basis does not support a FROM→TO link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "ngmpp->nepal-natl-archives",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.92,
+          "reason": "NGMPP microfilm master copies are indeed deposited at the National Archives of Nepal in Kathmandu, as documented by the Hamburg project.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "The asserted direction FROM->TO runs backward in time, as the National Archives of Nepal was established before the NGMPP.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The NGMPP (1970–2002) deposited its master microfilm copies of manuscripts in the National Archives of Nepal (established earlier and serving as the primary repository), and the stated basis supports this institutional preservation relationship.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.78,
+          "reason": "The NGMPP microfilm master copies were deposited in the National Archives of Nepal in Kathmandu, so the archival-preservation link from the 1970–2002 project to the 1967– archive runs forward in time and is supported by the cited Hamburg source, and it is an institutional/custodial relation rather t",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "ngmpp->berlin-stabi",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "NGMPP microfilm copies are deposited at the Staatsbibliothek Berlin's Orientabteilung, but the relation is specifically for Turfan collection custodianship; the NGMPP Nepalese microfilms are housed there as a separate deposit, so 'preserves' is roughly correct but the stated institutional framing (T",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The transmission link suggests a reverse timeline since the NGMPP period (1970–2002) cannot logically preserve manuscripts for a period beginning in 1914.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "The NGMPP (1970-2002) historically deposited microfilm copies of its preserved manuscripts in various international institutions, including the Staatsbibliothek zu Berlin, supporting the preservation relation.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The NGMPP deposited microfilm copies with the Staatsbibliothek zu Berlin, but the asserted direction (NGMPP->Berlin) runs backward in time given Berlin's holdings dated from 1914, and 'preserves' describes a copy-deposit, not textual descent from NGMPP to Berlin.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "ngmpp->ngmcp",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "NGMCP at Hamburg (2002–) indeed took over cataloguing and digitising the NGMPP microfilms, so the forward-in-time relation and basis are correct.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The assertion correctly indicates a time-forward transition from NGMPP to NGMCP and is supported by the stated basis regarding the continuation of cataloguing activities.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline moves forward correctly from NGMPP (1970–2002) to NGMCP (2002–), and the stated institutional succession accurately reflects the transition of manuscript preservation work to cataloguing.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The relation 'digitises' is unsupported: NGMCP catalogues and describes the NGMPP microfilms (producing metadata/finding aids), not digitising the source manuscripts, and the cited basis speaks only of the Hamburg project taking over cataloguing.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "bst-series->gretil",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "GRETIL does host numerous e-texts explicitly derived from Vaidya's BST editions, so the digitisation relation and forward chronology are correct.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The stated basis does not directly support the assertion of digitization as it only indicates that GRETIL includes texts based on Vaidya's BST, not that it specifically digitizes them.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The GRETIL digital corpus includes multiple Sanskrit texts digitized from the Buddhist Sanskrit Texts (BST) series edited by P.L. Vaidya, moving forward in time from 1958-1971 to the digital era.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.72,
+          "reason": "The direction runs forward (1958–1971 editions precede the 2001–ongoing digital register), and GRETIL is known to host electronic Sanskrit texts based on Vaidya's Mithila Institute BST editions, so 'digitises' is a sound characterization of the link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "bst-series->sarit",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "SARIT does include TEI-encoded versions of several Vaidya BST editions (e.g., Bodhicaryāvatāra, Mūlamadhyamakakārikā), so the digitisation relation and forward chronology hold.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The assertion fails because the direction is from an earlier period (1958–1971) to a later digital platform (2008–None), but the stated basis lacks evidence that SARIT directly digitises the BST series, suggesting more of an influence or separate development rather than a direct textual descent.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline runs forward from the 1958-1971 BST print series to the later SARIT digital repository, which includes TEI-encoded editions based on P.L. Vaidya's BST volumes.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.72,
+          "reason": "The direction is forward in time (1958–1971 editions → 2008– SARIT digital corpus), and SARIT is documented as hosting TEI-encoded electronic texts of Vaidya's editions, so \"digitises\" is a defensible relation, though the stated basis is thin and only indirectly attested in the cited homepage.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "turfan-berlin->idp",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Berlin-Brandenburg Academy is an IDP partner institution and Turfan Sanskrit fragments have been digitised and made available through IDP, so the forward-in-time digitisation relation is correct.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The assertion implies a direct digitization process from the Berlin Turfan Collection to the IDP, but the stated basis suggests collaboration rather than direct transmission or digitization.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Berlin Turfan Collection (assembled 1902–1914) predates the International Dunhuang Project (founded 1994), and IDP serves as a digital platform that incorporates and provides access to manuscripts from various collections, including the Berlin Turfan fragments.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.78,
+          "reason": "The relation runs forward in time (1902–1914 collection material later digitised by IDP, founded 1994), and IDP does include Turfan Collection fragments from Berlin among its partner digitised holdings, so the 'digitises' link is supported by the stated basis.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "jaisalmer-bhandar->india-find",
+      "judgements": {
+        "claude": {
+          "verdict": "unsure",
+          "confidence": 0.4,
+          "reason": "The Jaisalmer Bhandars do preserve Indian manuscript finds, but the 'india-find' node is too generic to verify a specific preservation relation.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "unsure",
+          "confidence": 0.0,
+          "reason": "Insufficient information to assess the chronological relationship and the validity of the stated basis in supporting the asserted relation.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The TO node lacks proper identification and timeline parameters, making a valid directional transmission link impossible to verify.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The target event 'india-find' has no tradition, period, or title, so the link is from a specific 11th–12th-century Jain bhandar cataloguing project to an undefined/contradictory node, and the cited microfilming note supports institutional preservation of manuscripts, not a textual-transmission desce",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "navagrantha->nagarjuna-institute",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "The Nagarjuna Institute (Min Bahadur Shakya) is known to have collaborated with DSBC on digitizing Newar Buddhist manuscripts including the Navagrantha, so the forward-in-time preservation relation is plausible.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.0,
+          "reason": "The time direction is correct, but the stated basis does not adequately support a direct preservation relationship as it suggests digitization rather than direct textual descent.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Nagarjuna Institute of Buddhist Studies in Kathmandu actively preserves and digitalizes the Nepalese Navagrantha (Nine Dharmas) through initiatives like the Digital Sanskrit Buddhist Canon.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.62,
+          "reason": "The direction is forward (500 CE corpus to a 1980-founded institute) and the stated basis describes the Nagarjuna Institute actively digitizing/preserving the Navagrantha manuscripts, which supports a curatorial 'preserves' link rather than direct textual descent.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "navagrantha->ngmpp",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "NGMPP (1970–2002) did microfilm numerous Navagrantha manuscripts held in Nepalese collections, so the preservation relation and forward direction both hold.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does run forward in time, but the stated basis does not accurately support a direct preservation relationship between the two texts; rather, it suggests a broader project rather than specific textual descent.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The NGMPP (1970–2002) microfilmed manuscripts including the traditional Nepalese Navagrantha texts, thus preserving them.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "The Navagrantha collection (period from ca. 500 onward) predates the 1970–2002 NGMPP, which is documented as having microfilmed Newar/Nepalese manuscripts including the Navagrantha, so the relation runs forward in time and preservation is the correct direction.",
           "model": "deepseek-chat"
         }
       },
