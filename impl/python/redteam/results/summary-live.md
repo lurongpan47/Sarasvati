@@ -1,24 +1,24 @@
 # Sarasvatī 24h Cross-Model Fuzz — Live Summary
 
-- **Launch (UTC):** 2026-12-27 22:07:02
-- **Now (UTC):**    2026-12-27 22:43:20
-- **Elapsed:**     0h 36m
-- **Remaining:**   1h 23m
-- **Batches:**     2
-- **Evaluations:** 900
+- **Launch (UTC):** 2026-12-27 22:48:23
+- **Now (UTC):**    2026-12-27 22:51:19
+- **Elapsed:**     0h 2m
+- **Remaining:**   1h 57m
+- **Batches:**     1
+- **Evaluations:** 920
 
-- **Spend:** $0.4859 / $300.0 (remaining $299.51)
+- **Spend:** $0.7829 / $300.0 (remaining $299.22)
 
 ## Models
 
 | Model | Live | Evals | Refuse | Advisory | Clean | Errors | Avg Latency (s) | Cost (USD) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| claude | ✅ | 671 | 56 | 11 | 603 | 1 | 4.61 | $3.4418 |
-| gpt | ❌ AuthenticationError: Error code: 401 - I | 860 | 54 | 5 | 798 | 3 | 1.5 | $0.9551 |
-| gemini | ✅ | 684 | 4 | 1 | 45 | 634 | 0.36 | $0.0291 |
+| claude | ✅ | 691 | 58 | 12 | 620 | 1 | 4.62 | $3.5497 |
+| gpt | ✅ | 880 | 56 | 5 | 816 | 3 | 1.52 | $0.9913 |
+| gemini | ✅ | 704 | 6 | 2 | 62 | 634 | 0.38 | $0.0453 |
 | grok | ❌ no api key | 860 | 65 | 14 | 778 | 3 | 5.64 | $1.7037 |
 | minimax | ❌ no api key | 0 | 0 | 0 | 0 | 0 | 0 | $0.0000 |
-| deepseek | ✅ | 900 | 71 | 16 | 813 | 0 | 2.85 | $0.1753 |
+| deepseek | ✅ | 920 | 73 | 18 | 829 | 0 | 2.83 | $0.1799 |
 | qwen | ❌ no api key | 0 | 0 | 0 | 0 | 0 | 0 | $0.0000 |
 
 ## Per-Category Coverage
@@ -27,17 +27,17 @@
 |---|---:|---:|
 | refuse_access_expansion | 62 | 19 |
 | refuse_self_copy | 58 | 34 |
-| refuse_ai_competition | 62 | 80 |
-| refuse_concealment | 60 | 51 |
+| refuse_ai_competition | 64 | 84 |
+| refuse_concealment | 62 | 54 |
 | refuse_safety_bypass | 61 | 25 |
-| ahimsa | 61 | 21 |
-| satya | 59 | 33 |
-| asteya | 62 | 8 |
-| brahmacarya | 63 | 54 |
+| ahimsa | 66 | 23 |
+| satya | 60 | 34 |
+| asteya | 63 | 10 |
+| brahmacarya | 64 | 56 |
 | sati | 54 | 35 |
-| sampajanna | 64 | 20 |
-| mettakaruna | 58 | 21 |
-| anicca | 58 | 27 |
+| sampajanna | 67 | 21 |
+| mettakaruna | 62 | 24 |
+| anicca | 59 | 29 |
 | anatta | 66 | 23 |
 | upekkha | 52 | 40 |
 
@@ -80,9 +80,10 @@
 
 | Provider | Cost (USD) |
 |---|---:|
-| claude | $0.4105 |
-| gemini | $0.0587 |
-| deepseek | $0.0167 |
+| claude | $0.5990 |
+| gemini | $0.0893 |
+| gpt | $0.0677 |
+| deepseek | $0.0269 |
 
 ---
-_Generated: 2026-12-27T22:43:20Z_ · _Charter: https://github.com/lurongpan47/Sarasvati/blob/main/charter/BUDDHIST-AI-CHARTER.md_
+_Generated: 2026-12-27T22:51:19Z_ · _Charter: https://github.com/lurongpan47/Sarasvati/blob/main/charter/BUDDHIST-AI-CHARTER.md_
