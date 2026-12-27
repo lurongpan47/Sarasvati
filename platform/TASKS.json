@@ -1,0 +1,237 @@
+{
+  "_schema": "sarasvati.platform.tasks.v1",
+  "_rules": [
+    "Take the FIRST task whose status is 'pending' and whose depends_on are all 'done'.",
+    "A task with a non-null gate may only start after Pan's approval is recorded in decisions/.",
+    "Blocked tasks are skipped, never silently promoted.",
+    "On completion set status 'done' and add 'commit' and 'completed' in the same commit.",
+    "Never invent a task that is not in this file."
+  ],
+  "tasks": [
+    {
+      "id": "T00",
+      "milestone": "M0",
+      "title": "确认线上站点源码位置并记录",
+      "depends_on": [],
+      "gate": null,
+      "status": "done",
+      "done_when": "decisions/ 中有记录，写明 sarasvati.world 由哪个仓库哪条流程构建；自行查不清时标为 blocked 并向 Pan 提问（D2）",
+      "commit": "b07f98e",
+      "completed": "2026-12-27T15:06:00Z",
+      "note": "decisions/2026-12-27-platform-T00.md · sarasvati.world builds from lurongpan47/sarasvati-web (Astro), NOT this repo. D2 left open for Pan."
+    },
+    {
+      "id": "T01",
+      "milestone": "M0",
+      "title": "建立 platform/ 骨架、pyproject、CLI 空壳、.gitignore 增补 data/",
+      "depends_on": [],
+      "gate": null,
+      "status": "done",
+      "done_when": "srs --help 可运行；D1 决定前平台代码沿用仓库现行许可",
+      "completed": "2026-12-27T20:12:00Z",
+      "note": "platform/ scaffold, pyproject (deps empty by design, SPEC §4), srs CLI stub, .gitignore APPENDED (not rewritten). 15 tests pass."
+    },
+    {
+      "id": "T02",
+      "milestone": "M0",
+      "title": "编写全部 JSON Schema 与示例数据",
+      "depends_on": [
+        "T01"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "work、version、item、person、collection、crosswalk、term、passage 的 Schema 齐全并有通过与不通过的测试样例"
+    },
+    {
+      "id": "T03",
+      "milestone": "M0",
+      "title": "新增平台 CI 工作流",
+      "depends_on": [
+        "T02"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "pytest、Schema 校验、标识符检查在 Actions 上全绿；pages.yml 未被改动"
+    },
+    {
+      "id": "T04",
+      "milestone": "M0",
+      "title": "建立 sources.yaml 与 srs lint-licences",
+      "depends_on": [
+        "T02"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "第 6.3 节各来源已登记；越权操作能被检查拦下并有测试"
+    },
+    {
+      "id": "T05",
+      "milestone": "M1",
+      "title": "许可核查：bdrc、rkts、e84000、cbeta、dharmamitra",
+      "depends_on": [
+        "T04"
+      ],
+      "gate": "D3",
+      "status": "pending",
+      "done_when": "每个来源一份 research/ 文档，含许可原文摘录与结论；sources.yaml 按批准结果更新"
+    },
+    {
+      "id": "T06",
+      "milestone": "M1",
+      "title": "internal 接入器：解析 translations/ 现有样本的书目信息",
+      "depends_on": [
+        "T02"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "每个 translations 子目录至少生成一条作品与版本记录，带出处"
+    },
+    {
+      "id": "T07",
+      "milestone": "M1",
+      "title": "规范化模块（藏、梵、巴、汉）",
+      "depends_on": [
+        "T02"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "第 7.2 节各规则有实现和单元测试"
+    },
+    {
+      "id": "T08",
+      "milestone": "M1",
+      "title": "bdrc 接入器（元数据与链接）",
+      "depends_on": [
+        "T05",
+        "T07"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "德格版甘珠尔丹珠尔的作品、版本、藏本记录入库，带 BDRC 标识符与影像链接"
+    },
+    {
+      "id": "T09",
+      "milestone": "M1",
+      "title": "甘珠尔丹珠尔编号骨架 Toh 1–4569",
+      "depends_on": [
+        "T08"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "每个 Toh 编号都对应到且只对应到一条作品记录（同一作品可有多个编号）；不少于 95% 关联到 BDRC 标识符；缺口清单产出"
+    },
+    {
+      "id": "T10",
+      "milestone": "M2",
+      "title": "实体对齐四阶段与复核队列",
+      "depends_on": [
+        "T09"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "覆盖率报告产出；review export 与 apply 可往返；抽样 50 条待人工点检"
+    },
+    {
+      "id": "T11",
+      "milestone": "M3",
+      "title": "文本层：四语样本解析入库；第二批来源接入",
+      "depends_on": [
+        "T06",
+        "T07"
+      ],
+      "gate": "D6",
+      "status": "pending",
+      "done_when": "现有四语样本全部成为对齐段落；第二批来源按批准的操作等级入库"
+    },
+    {
+      "id": "T12",
+      "milestone": "M2",
+      "title": "srs build 与站内目录页",
+      "depends_on": [
+        "T10"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "sarasvati.sqlite、catalog.parquet、搜索分片可一键生成；docs/catalog/ 在本地 Jekyll 预览中可搜索可浏览"
+    },
+    {
+      "id": "T13",
+      "milestone": "M4",
+      "title": "模型抽象、缓存与花费上限",
+      "depends_on": [
+        "T01"
+      ],
+      "gate": "D4",
+      "status": "pending",
+      "done_when": "LLMClient 有两家供应商的实现；超限中止有测试"
+    },
+    {
+      "id": "T14",
+      "milestone": "M3",
+      "title": "检索评测集与向量模型选型",
+      "depends_on": [
+        "T11",
+        "T13"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "100 条检索评测集入库；至少三个候选向量模型的 recall@10 对比报告；选定模型 recall@10 不低于 0.85"
+    },
+    {
+      "id": "T15",
+      "milestone": "M4",
+      "title": "工具集与 MCP 服务",
+      "depends_on": [
+        "T12",
+        "T14"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "第 12.1 节七个工具可经 MCP 调用，返回值都带出处；有端到端测试"
+    },
+    {
+      "id": "T16",
+      "milestone": "M4",
+      "title": "宪章护栏接入与 restricted_practice 处理",
+      "depends_on": [
+        "T15"
+      ],
+      "gate": "D8",
+      "status": "pending",
+      "done_when": "宪章评测硬性拒绝项 100% 通过；restricted_practice 专项全部通过"
+    },
+    {
+      "id": "T17",
+      "milestone": "M4",
+      "title": "srs ask 与问答评测",
+      "depends_on": [
+        "T16"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "引文准确率不低于 0.95；无出处陈述比例不高于 2%；评测报告入库"
+    },
+    {
+      "id": "T18",
+      "milestone": "M5",
+      "title": "srs release 与保护层对接",
+      "depends_on": [
+        "T17"
+      ],
+      "gate": null,
+      "status": "pending",
+      "done_when": "发布物、数据卡、清单更新与盖章一次跑通（不含对外发布）"
+    },
+    {
+      "id": "T19",
+      "milestone": "M5",
+      "title": "对外发布 platform-v0.1.0",
+      "depends_on": [
+        "T18"
+      ],
+      "gate": "D1+D7",
+      "status": "pending",
+      "done_when": "GitHub Release 已发；DOI 与数据集地址写入 releases/ 与 README"
+    }
+  ]
+}

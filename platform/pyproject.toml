@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sarasvati-platform"
+version = "0.0.1"
+description = "Sarasvatī platform: union catalogue, text layer, alignment and retrieval over the eight-branch Buddhist canon archive."
+readme = "README.md"
+requires-python = ">=3.11"
+# SPEC D1 is unresolved (repo LICENSE says CC BY-SA 4.0 for all output; the site
+# footer says docs CC BY 4.0 / code MIT). TASKS.json T01 done_when says: until D1
+# is decided, platform code follows the repository's current licence. Do not
+# "fix" this to MIT before Pan rules on D1.
+license = { text = "CC-BY-SA-4.0" }
+authors = [
+    { name = "Sarasvatī Project", email = "sarasvati.canon@proton.me" },
+]
+keywords = ["buddhism", "canon", "catalogue", "tibetan", "sanskrit", "pali", "philology"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
+
+# Kept empty on purpose. SPEC §4 lists candidate dependencies but also says
+# "安装前核实各包的当前版本与许可" — verify version and licence before adding.
+# Each dependency gets added by the task that actually needs it, with the
+# verification recorded. T01 only needs the standard library.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+srs = "sarasvati_platform.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/lurongpan47/Sarasvati"
+Spec = "https://github.com/lurongpan47/Sarasvati/blob/main/platform/SPEC.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sarasvati_platform"]

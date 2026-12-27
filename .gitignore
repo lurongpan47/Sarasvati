@@ -49,3 +49,12 @@ translations/jonang-catalog/pages_tib/
 translations/jonang-catalog/pages_tib_test/
 translations/jonang-catalog/pages_zh_test/
 translations/jonang-catalog/translate.stdout.log
+
+# Platform derived data (SPEC §4): raw snapshots, text layer, embeddings and
+# build products are regenerable from the JSONL fact source in catalog/ and
+# are distributed with releases, not committed.
+platform/data/
+data/raw/
+data/text/
+data/embeddings/
+data/build/
