@@ -1,6 +1,6 @@
 {
-  "file": "docs/lineage-data/sanskrit/edges.jsonl",
-  "at": "2026-12-28T01:53:45Z",
+  "file": "docs/lineage-data/silkroad/edges.jsonl",
+  "at": "2026-12-28T01:56:55Z",
   "models": [
     {
       "name": "claude",
@@ -19,96 +19,34 @@
       "model_id": "deepseek-chat"
     }
   ],
-  "checked": 29,
-  "promoted": 9,
+  "checked": 33,
+  "promoted": 7,
   "disputed": [
     {
-      "link": "dutt-gilgit-edition->kashmir-series",
+      "link": "sr001->sr003",
       "judgements": {
         "claude": {
           "verdict": "accept",
-          "confidence": 0.85,
-          "reason": "Dutt's Gilgit Manuscripts edition was indeed published as volumes in the Kashmir Series of Texts and Studies, so the KSTS corpus preserves/carries Dutt's edition.",
+          "confidence": 0.7,
+          "reason": "An Shigao's Luoyang translation activity (c. 148–180) did precede and influence later translators like Kang Senghui working in Jianye, so a general influence link in this direction is defensible.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
-          "verdict": "unsure",
-          "confidence": 0.0,
-          "reason": "Without specific knowledge of the provenance details and textual relationships of the Dutt and Kashmir Series publications, I cannot confidently assess if the direction and basis of the asserted relation are accurate.",
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The influence relation correctly flows from An Shigao to Kang Senghui, and the stated basis supports this influence through the continuation of translation projects.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 0.9,
-          "reason": "Nalinaksha Dutt's critical edition of the Gilgit Manuscripts was published as part of the Kashmir Series of Texts and Studies (KSTS), so the series preserves or encompasses this publication.",
+          "reason": "An Shigao's foundational translation work in Luoyang chronologically and historically influenced the later development of southern translation traditions carried on by figures like Kang Senghui in Jianye.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.87,
-          "reason": "Dutt's Gilgit Manuscripts volumes were published in the Kashmir Series of Texts and Studies, so the edition belongs to that series corpus, and 'preserves' (corpus carries the work) with FROM = the edition, TO = the series is the correct direction; the TSADRA bibliography basis supports the membershi",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": false
-    },
-    {
-      "link": "hodgson-coll->bodleian-hodgson",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Hodgson did donate Sanskrit MSS to the Bodleian, so the Bodleian collection acquired items from the Hodgson collection, matching the direction and relation kind.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The direction of the relation 'acquires' is incorrect as the Bodleian Library obtained items from the Hodgson Collection, not the other way around.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "Brian Houghton Hodgson donated seven Sanskrit manuscripts from his collection to the Bodleian Library in Oxford, perfectly matching the 'acquires' relation from the Hodgson Collection to the Bodleian holdings.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.75,
-          "reason": "The Bodleian's seven Hodgson manuscripts are indeed items donated by Brian Houghton Hodgson to the Bodleian, so the later European collection (bodleian-hodgson) acquiring items from the Nepalese Hodgson Collection (hodgson-coll) is the correct direction and the stated basis supports it.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "hodgson-papers-ras->ras-sanskrit",
-      "judgements": {
-        "claude": {
           "verdict": "reject",
           "confidence": 0.7,
-          "reason": "The Hodgson Papers (GB 891 BHH) are an archival collection of correspondence and notes that document the donation of Sanskrit MSS to the RAS, but they do not themselves 'preserve' the Sanskrit Buddhist manuscript corpus; the relation is better described as 'documents' or 'acquires', not 'preserves'.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The direction of provenance from Hodgson Papers to Royal Asiatic Society Sanskrit Buddhist MSS and the stated basis regarding the preservation of manuscripts support the assertion.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The Hodgson Papers at the Royal Asiatic Society (GB 891 BHH) document and preserve the context of the Hodgson Sanskrit Buddhist manuscript collection held by the same institution.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The Hodgson Papers (GB 891 BHH) are correspondence, notes and donation records, so they document the acquisition of the Sanskrit manuscripts rather than preserving their textual content; the correct relation is 'acquires', not 'preserves'.",
+          "reason": "The stated basis describes Kang Senghui continuing a translation project in Jianye, but nothing in the record establishes a specific influence or transmission link from An Shigao (active 148–180 in Luoyang) to Kang Senghui (d. 280 in Wu), so the basis does not support the asserted FROM->TO relation.",
           "model": "deepseek-chat"
         }
       },
@@ -116,30 +54,30 @@
       "any_reject": true
     },
     {
-      "link": "navagrantha->hodgson-coll",
+      "link": "sr004->sr024",
       "judgements": {
         "claude": {
-          "verdict": "accept",
-          "confidence": 0.85,
-          "reason": "Hodgson's Nepalese Sanskrit manuscripts famously include copies of the Navagrantha Newar Buddhist canon, so the collection preserves that corpus.",
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "Dharmarakṣa (d. 310) cannot transmit to a Tang-era bureau (645–774); the 286 CE Zheng Fahua Jing basis does not support a link to the Tang Chang'an translation bureau.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
           "verdict": "reject",
           "confidence": 0.9,
-          "reason": "The asserted relation 'preserves' incorrectly implies that the Hodgson Collection maintains the Nine Dharmas text when it actually acquires manuscripts.",
+          "reason": "The stated basis concerns an earlier event in the timeline that does not directly support the translation relationship asserted between Dharmarakṣa and the Tang translation bureau.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
-          "verdict": "accept",
+          "verdict": "reject",
           "confidence": 1.0,
-          "reason": "The Hodgson Collection preserved the Nepalese Navagrantha texts, as B.H. Hodgson acquired these manuscripts in Nepal between 1824 and 1843.",
+          "reason": "The TO node is the Tang dynasty state translation bureau (645–774 CE), which is chronologically anachronistic for Dharmarakṣa who translated texts in the 3rd century (e.g., 286 CE).",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "reject",
-          "confidence": 0.68,
-          "reason": "The 'preserves' relation is inverted: the Navagrantha is the abstract nine-text corpus transmitted in Newar manuscripts, which the Hodgson collection manuscripts instantiate and preserve, so the manuscripts should point to the corpus, not vice versa; and calling the corpus'preserves' the collection ",
+          "confidence": 0.93,
+          "reason": "The basis (Dharmarakṣa's 286 CE Zheng Fahua Jing at Chang'an) concerns a Western Jin translation and cannot support a translation link into the Tang-era state translation bureau of 645–774, a body founded centuries after his death.",
           "model": "deepseek-chat"
         }
       },
@@ -147,340 +85,30 @@
       "any_reject": true
     },
     {
-      "link": "navagrantha->ast-cambridge-1015",
+      "link": "sr018->sr006",
       "judgements": {
         "claude": {
-          "verdict": "accept",
-          "confidence": 0.75,
-          "reason": "The Navagrantha corpus tradition does include the Aṣṭasāhasrikā Prajñāpāramitā, and the 1015 CE Cambridge MS Add.1464 is a Nepalese witness of that corpus, so 'preserves' from corpus to manuscript is directionally and categorically appropriate.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The asserted relation 'preserves' does not align correctly with the provenance of the two manuscripts, as the earlier manuscript cannot preserve a later one.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The Navagrantha (Nine Dharmas) is a well-known corpus of Mahāyāna texts in Nepal, and the 1015 CE Cambridge manuscript of the Aṣṭasāhasrikā Prajñāpāramitā is a key exemplar preserved within that tradition.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.72,
-          "reason": "The 1015 CE Add.1464 Aṣṭasāhasrikā is a Nepalese (Newar) manuscript of a work belonging to the Nine Dharmas (Navagrantha) corpus, so corpus-preserves-work is the correct direction and kind, and the DSBC note supports it.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "ast-cambridge-1015->cambridge-coll",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "MS Add.1464 is indeed held in the Cambridge University Library Sanskrit collection, so the collection preserves this manuscript.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The FROM->TO direction is incorrect as the manuscript would be preserved by the collection rather than the collection preserving the manuscript.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "The Aṣṭasāhasrikā Prajñāpāramitā manuscript (MS Add.1464, dated 1015 CE) is indeed preserved within the Sanskrit collection at Cambridge University Library, making the 'preserves' relation and direction accurate based on the stated basis.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.85,
-          "reason": "The Sanskrit manuscript MS Add.1464 is held in the Cambridge University Library Sanskrit collection, so \"preserves\" correctly runs from the individual manuscript to the holding collection, and the stated basis (its present location in Cambridge) directly supports that link.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "bower-mss->bodleian-coll",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The Bower Manuscript is indeed held at the Bodleian Library (MS. Sansk. d. 14, with related shelfmarks), so the Bodleian preserves the corpus.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The Bower Manuscript does not preserve the Bodleian collection as it is a manuscript obtained by the Bodleian, making the relation direction incorrect.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "The Bower Manuscript is indeed preserved within the Bodleian Libraries (MS Sansk c.17), making the preservation link and direction correct.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.86,
-          "reason": "The Bower Manuscript (MS Sansk c.17) is indeed held in the Bodleian Libraries' South Asian manuscript collection, so the 'preserves' link from the manuscript to its holding collection is correctly directed and supported by the stated catalogue basis.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "sankrityayana-tibet->dharmakirti",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Sāṅkṛtyāyana's Tibet expeditions famously recovered Sanskrit manuscripts of Dharmakīrti's Pramāṇavārttika, so the corpus preserves his work.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.0,
-          "reason": "The asserted relation 'preserves' is incorrect as it implies a directionality that does not align with the timeline and context between Sāṅkṛtyāyana's expeditions and Dharmakīrti's works.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "Rāhula Sāṅkṛtyāyana's expeditions to Tibet recovered Sanskrit manuscripts of Dharmakīrti's works (such as the Pramāṇavārttika), thereby preserving texts authored by him.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.88,
-          "reason": "The direction is correct: Sāṅkṛtyāyana's expeditions obtained Sanskrit manuscripts from Tibet and thus the collection preserves the Dharmakīrtian corpus (famously the Pramāṇavārttika/Svārthānumāna material), so 'preserves' is the right kind and the stated basis supports it.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "nagarjuna->bst-series",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Vaidya's BST series (Mithila Institute, 1960) published Nāgārjuna's Mūlamadhyamakakārikā with Candrakīrti's Prasannapadā, so the BST corpus does preserve Nāgārjuna's work.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The direction of the relation is incorrect as the Buddhist Sanskrit Texts series is an edition/collection and does not preserve the original work of Nāgārjuna directly.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "P.L. Vaidya's edition of the Mūlamadhyamakakārikā with *Prasannapadā* in the Buddhist Sanskrit Texts (BST) series preserves the work of Nāgārjuna.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.88,
-          "reason": "The BST series does not 'preserve' Nāgārjuna as a person-source of provenance; Vaidya's 1960 BST volume is an edition of the Prasannapadā/Catuḥśataka materials, so the link should be an edition relationship from the BST edition to the work (Madhyamaka texts), not a preservation link from the author ",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "aryadeva->bst-series",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.75,
-          "reason": "The BST series (Mithila Institute) did publish an edition of Āryadeva's Catuḥśataka, so the corpus preserves his work.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.85,
-          "reason": "The direction of the relationship is incorrect as the BST series does not preserve or carry the works of Āryadeva, but rather likely indexes or references his works.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "The Buddhist Sanskrit Texts (BST) series published Āryadeva's Catuḥśataka (四百论), meaning the corpus preserves his work.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The relation is mis-directed: a series cannot \"preserve\" an author figure — the BST volume preserves Āryadeva's 四百论, not Āryadeva himself, and the series is the carrier not the preserved corpus.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "santideva->bst-series",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Vaidya edited Śāntideva's Bodhicaryāvatāra (with Prajñākaramati's Pañjikā) and Śikṣāsamuccaya in the BST series (Mithila), so the BST corpus does preserve Śāntideva's works.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The direction of the relation seems incorrect as the BST series is an edition that preserves the works rather than the other way around, and the stated basis does not support the claim of preservation.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Śāntideva authored works such as the Bodhisattvaryāvatāra and Śikṣāsamuccaya, which were edited by P.L. Vaidya and published in the Buddhist Sanskrit Texts (BST) series, thereby preserving them in modern academic print editions.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The relation 'preserves' runs from a corpus/edition to the work it carries, so BST (having published Vaidya's editions of the Bodhicaryāvatārapañjikā and Śikṣāsamuccaya) should be the source and Śāntideva the target; moreover Śāntideva as an 8th-century author cannot 'preserve' a 20th-century editio",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "asanga->sankrityayana-tibet",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.8,
-          "reason": "Sāṅkṛtyāyana's Tibet expeditions recovered Sanskrit manuscripts of Yogācāra works attributed to Asaṅga (e.g., from Ngor, Shalu), so the expedition corpus preserves Asaṅga's works.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The asserted relation 'preserves' indicates that the TO entity carries forward the textual heritage from the FROM entity, but the stated basis does not explicitly support this form of preservation.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "Rāhula Sāṅkṛtyāyana's expeditions to Tibet preserved and brought back manuscripts of works authored by Asaṅga, such as Yogācāra treatises.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.85,
-          "reason": "Asaṅga (4th c.) cannot be the source of manuscripts Sāṅkṛtyāyana collected in Tibet in 1934–1938; the link should run from the manuscript/corpus to the expeditions (acquires), not 'preserves' from the author.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "candrakirti->bst-series",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.92,
-          "reason": "Candrakīrti's Prasannapadā (Mūlamadhyamakavṛtti) was indeed edited by P.L. Vaidya and published in the Mithila BST series, so the BST corpus preserves his work.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The direction FROM->TO is correct for a preservation relation, and the stated basis supports the assertion that Candrakīrti's work is preserved in the BST series.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "Candrakirti authored the Prasannapada (明句论), which is preserved and edited in the Buddhist Sanskrit Texts (BST) series published by the Mithila Institute, supported by the stated basis.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "reject",
-          "confidence": 0.86,
-          "reason": "Candrakīrti is a 7th-century author, not a corpus, so a 'preserves' link from him to an edition series is mis-directed; and although Vaidya's Prasannapadā edition is indeed in the Buddhist Sanskrit Texts series, that supports an author-of-work / edited-in relation, not the stated 'preserves' asserti",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "dharmakirti->bihar-research-society",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.8,
-          "reason": "Rāhula Sāṅkṛtyāyana's Tibet expeditions brought Sanskrit manuscripts of Dharmakīrti's Pramāṇavārttika to the Bihar Research Society / K.P. Jayaswal Institute in Patna, so the institution does preserve his work.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
           "verdict": "unsure",
-          "confidence": 0.5,
-          "reason": "The relationship type 'preserves' is plausible but requires specific corroboration regarding the manuscript referenced in the stated basis; my information may not contain adequate details on this specific textual transmission.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "The Bihar Research Society in Patna holds the Sanskrit manuscript of Dharmakīrti's Pramāṇavārttika (《量释》梵本), making 'preserves' the correct relationship from the author/corpus to the repository.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.75,
-          "reason": "Dharmakīrti is the author of the Pramāṇavārttika (量释), and the stated basis reports its Sanskrit manuscript at the Bihar Research Society, so 'preserves' from author to holding corpus is the right direction and kind, though the relation is really the manuscript's preservation rather than the person'",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": false
-    },
-    {
-      "link": "ngmpp->berlin-stabi",
-      "judgements": {
-        "claude": {
-          "verdict": "reject",
-          "confidence": 0.7,
-          "reason": "NGMPP microfilm copies were deposited at the Staatsbibliothek zu Berlin, so the correct relation is 'acquires' (Berlin received copies) rather than 'preserves'; also the direction/kind mismatch — NGMPP itself preserves the corpus, Berlin holds acquired copies.",
+          "confidence": 0.4,
+          "reason": "While Kumārajīva was indeed educated in Kucha and transported to Chang'an, linking him specifically to the Kizil Caves site as the source of his learning is not directly attested; the basis supports Kucha generally but not Kizil specifically.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The direction of the relationship is appropriate as the NGMPP preserves the manuscripts and the basis mentioned indicates that copies were sent to the Berlin Staatsbibliothek, supporting the asserted relation.",
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The direction of the transport relation is incorrect; Kumārajīva moved from Kucha to Chang'an, not the other way around.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 0.9,
-          "reason": "The NGMPP microfilmed and preserved manuscripts in Nepal, and copies of these microfilms/collections were deposited at institutions such as the Staatsbibliothek zu Berlin, making 'preserves' an appropriate relation for the corpus carried or held there.",
+          "reason": "The stated basis accurately reflects Kumārajīva's historical movement from Kucha to China, which aligns with the 'transport' relation moving texts or persons from the Kucha source to the recipient.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "reject",
-          "confidence": 0.72,
-          "reason": "The stated basis (negatives/copies supplied to the Berlin Staatsbibliothek by NGMPP) supports an 'acquires' or deposit link, not 'preserves', which as defined here means the corpus carries the work; and the direction FROM=NGMPP TO=Berlin is also backwards for a preservation relation since Berlin wou",
+          "confidence": 0.65,
+          "reason": "The stated basis describes a biography of Kumārajīva (Kucha → Liangzhou → Chang'an), not transport of any textual witnesses from the Kizil Caves, so the FROM→TO direction and the 'transport' link are not supported as a manuscript/text-transmission relation.",
           "model": "deepseek-chat"
         }
       },
@@ -488,61 +116,30 @@
       "any_reject": true
     },
     {
-      "link": "ngmpp->ngmcp",
+      "link": "sr006->sr024",
       "judgements": {
         "claude": {
           "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "NGMCP succeeded NGMPP as a cataloguing project; the correct relation is 'catalogues' (and digitises microfilms), but the label 'digitises' alone is imprecise and the basis only supports cataloguing succession.",
+          "confidence": 0.85,
+          "reason": "The basis describes Kumārajīva's own early-5th-century translation bureau, not a transmission to the Tang state translation bureau (645–774); the relation as stated conflates two distinct institutions separated by over two centuries.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The stated basis indicates that NGMCP took over cataloging after NGMPP, supporting the assertion that NGMCP digitizes the collection acquired from the NGMPP.",
-          "model": "gpt-4o-mini"
-        },
-        "gemini": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The relation 'digitises' and direction FROM NGMPP TO NGMCP does not accurately reflect an archival continuation project where NGMCP catalogued and digitized manuscripts following NGMPP's preservation work.",
-          "model": "gemini-2.5-flash"
-        },
-        "deepseek": {
           "verdict": "accept",
           "confidence": 0.85,
-          "reason": "NGMCP (founded 2002 at Hamburg) did take over and continue the NGMPP microfilm holdings with cataloguing and digitisation, so a FROM->TO 'digitises' link from the earlier NGMPP to the later NGMCP is directionally correct and supported by the cited Hamburg project page.",
-          "model": "deepseek-chat"
-        }
-      },
-      "unanimous_accept": false,
-      "any_reject": true
-    },
-    {
-      "link": "turfan-berlin->idp",
-      "judgements": {
-        "claude": {
-          "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The Berlin Turfan Collection is a partner institution in IDP, which digitises and shares its Sanskrit fragments online.",
-          "model": "claude-opus-4-7"
-        },
-        "gpt": {
-          "verdict": "reject",
-          "confidence": 0.9,
-          "reason": "The direction of the relationship is incorrect, as the IDP is a recipient of digitized material rather than the entity that digitizes the Berlin Turfan Collection.",
+          "reason": "The direction is correct as Kumārajīva's work influenced later translations, and the basis supports the relation of translation.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
-          "verdict": "accept",
-          "confidence": 1.0,
-          "reason": "The International Dunhuang Programme (IDP) digitises and provides online access to manuscript fragments from the Berlin Turfan Collection, matching the specified relation and direction.",
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The TO node refers specifically to the Tang dynasty state translation bureau (645–774, associated with Xuanzang and others), whereas Kumārajīva's bureau operated during the Later Qin in the early 5th century, making this chronological and institutional linkage incorrect.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
-          "verdict": "accept",
-          "confidence": 0.68,
-          "reason": "Direction is correct (the Berlin Turfan Collection supplies its Sanskrit fragments to IDP, a digital project, for digitisation), and the stated IDP-partner basis supports 'digitises' as the relation kind.",
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "Kumārajīva's 401–413 bureau predates the Tang state translation bureau (645–774) by over two centuries, and the stated basis describes his own translations rather than any translation link from his bureau to the later Tang bureau.",
           "model": "deepseek-chat"
         }
       },
@@ -550,30 +147,30 @@
       "any_reject": true
     },
     {
-      "link": "jaisalmer-bhandar->india-find",
+      "link": "sr009->sr024",
       "judgements": {
         "claude": {
           "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The TO node 'india-find' is a generic placeholder (not a work or corpus), so 'preserves' has no meaningful target; the Jaisalmer Bhandar preserves specific Jain/Buddhist manuscripts, not 'india-find'.",
+          "confidence": 0.85,
+          "reason": "Śikṣānanda's 80-fascicle Huayan translation was done at Luoyang (Dabian'kongsi/Foshouji Monastery), not at the Chang'an bureau, so the stated basis does not support a translation link to Chang'an.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
-          "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The direction of the relation 'preserves' is incorrect as it suggests a flow of preservation that may not align with the provenance implied by the sources.",
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction of the relation is correct as it tracks the origin of the translation work by Śikṣānanda to the Chang'an translation bureau, and the stated basis supports the claim that he played a significant role in translation efforts.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 1.0,
-          "reason": "The Jaisalmer Jain Bhandars (FROM) preserve the texts, supported by the cataloging and microfilming efforts of Muni Puṇyavijaya and Muni Jambūvijaya (stated basis).",
+          "reason": "Śikṣānanda operated within the Chang'an state translation bureau ecosystem (specifically associated with the Luoyang/Chang'an translation activities during Empress Wu's reign), and the stated basis correctly documents his role in producing T279.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "reject",
           "confidence": 0.78,
-          "reason": "The target id 'india-find' is not a node in nodes.jsonl, so no 'preserves' link to it can be validly supported by the cited Puṇyavijaya/Jambūvijaya Jaisalmer microfilming basis.",
+          "reason": "The stated basis places Śikṣānanda's work at the Luoyang bureau (695–699), not the Chang'an state translation bureau, so the FROM->TO link is mis-directed and the cited evidence does not support a Śikṣānanda→Chang'an translation relation.",
           "model": "deepseek-chat"
         }
       },
@@ -581,30 +178,30 @@
       "any_reject": true
     },
     {
-      "link": "navagrantha->nagarjuna-institute",
+      "link": "sr021->sr008",
       "judgements": {
         "claude": {
           "verdict": "accept",
-          "confidence": 0.75,
-          "reason": "The Nagarjuna Institute in Kathmandu is known to collaborate on preserving/digitising Navagrantha manuscripts, so the corpus→institution 'preserves' direction is appropriate, though 'digitises' might be more precise.",
+          "confidence": 0.85,
+          "reason": "Xuanzang did stop in Khotan on his return journey c. 644, making it a legitimate transport/transit node for his manuscript corpus heading to Chang'an.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
           "verdict": "accept",
-          "confidence": 0.85,
-          "reason": "The direction FROM->TO appropriately indicates that the Nagarjuna Institute is preserving the Nine Dharmas manuscript through digitization, supported by the stated basis.",
+          "confidence": 0.9,
+          "reason": "The FROM->TO direction is correct for a transport relation, and the stated basis supports that Xuanzang traveled through Khotan on his return journey.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 0.9,
-          "reason": "The Nagarjuna Institute in Kathmandu holds and preserves manuscript collections related to the Nepalese Navagrantha, supported by digitization and preservation efforts (such as the Digital Sanskrit Buddhist Canon project).",
+          "reason": "The direction from Khotan to Xuanzang represents the movement of texts and materials via transport as Xuanzang returned through Khotan with scriptures and relics, which is well supported by the historical basis.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "reject",
-          "confidence": 0.8,
-          "reason": "The basis describes the Nagarjuna Institute only digitising the Nine Dharmas manuscripts, which supports a 'digitises' link (NIBS as project), not 'preserves' from the Nepalese Navagrantha corpus to NIBS, and the direction is inverted for a digitisation relation.",
+          "confidence": 0.85,
+          "reason": "The relation 'transport' should run from the place Xuanzang obtained manuscripts to the place they were carried; Xuanzang's route through Khotan (c. 644) means Khotan was a waypoint/source of texts on his journey back to Chang'an, so a link Khotan→Xuanzang as the destination reverses or at best conf",
           "model": "deepseek-chat"
         }
       },
@@ -612,30 +209,619 @@
       "any_reject": true
     },
     {
-      "link": "navagrantha->ngmpp",
+      "link": "sr015->sr045",
       "judgements": {
         "claude": {
-          "verdict": "accept",
-          "confidence": 0.85,
-          "reason": "NGMPP microfilmed major Nepalese manuscript collections including Navagrantha texts, so the later project preserves (via microfilm) the earlier corpus, matching the relation direction and kind.",
+          "verdict": "unsure",
+          "confidence": 0.6,
+          "reason": "Śubhakarasiṃha did translate T848 with Yixing around 724, but the translation is traditionally associated with Ximingsi/Da Fuxiansi in Luoyang rather than Daxingshan-si, so the venue link is questionable.",
           "model": "claude-opus-4-7"
         },
         "gpt": {
           "verdict": "accept",
-          "confidence": 0.9,
-          "reason": "The direction of preservation from the Nepalese Navagrantha to the NGMPP aligns with the stated basis indicating the preservation of the manuscript.",
+          "confidence": 0.8,
+          "reason": "The direction from Śubhakarasiṃha's translation activity to the Daxingshan Temple is appropriate for the translation assertion, and the stated basis supports this relation.",
           "model": "gpt-4o-mini"
         },
         "gemini": {
           "verdict": "accept",
           "confidence": 1.0,
-          "reason": "The NGMPP microfilmed and preserved manuscripts of the Nepalese Navagrantha, making 'preserves' the correct relation from the corpus/tradition to the preservation project.",
+          "reason": "Śubhakarasiṃha (FROM) translated texts at Daxingshan Temple in Chang'an (TO), matching the translation/transport relation and supported by the historical record of the translation of the Mahāvairocana-sūtra.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.75,
+          "reason": "The stated basis (Śubhakarasiṃha translating T848 with Yixing at Chang'an) does not establish a translation link to Daxingshan Temple — the Mahāvairocana-sūtra was rendered at 華嚴寺/大福先寺, not Daxingshan, and the record is mis-assimilated to the esoteric centre, while the translator's translation relat",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr037->sr045",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Jñānagupta did lead Sui translation work at Daxingshan, producing numerous texts including the Fo Benxing Ji Jing, so the translator→institution translation link is correctly directed and supported.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction is correct as Jñānagupta is attributed with translations that would be preserved or disseminated at Daxingshan Temple, and the stated basis supports this translation relationship.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "unsure",
+          "confidence": 0.0,
+          "reason": "bad json: {\"verdict\":\"accept\",\"confidence\":1.0,label:\"The stated basis correctly supports ",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "Jñānagupta was active in Chang'an under the Northern Zhou and Sui (at Daxingshan-si from c. 582, where he is credited with a body of translations), so the directional relation is correct, but the stated basis says he 'directed' at Daxingshan and cites the Fo Benxing ji jing (佛本行集經), which is the his",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr038->sr037",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.7,
+          "reason": "Narendrayaśas was active in translation bureaus (Northern Qi at Ye, then Sui at Chang'an) before and alongside Jñānagupta, plausibly influencing the later translator's work in the same institutional corridor.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The stated basis implies that Narendrayaśas influenced Jñānagupta, but the chronological order indicates Jñānagupta came later, undermining the claim of direct influence.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "The direction from Narendrayaśas to Jñānagupta correctly reflects their chronological and geographical sequence in the Northern Qi and Sui translation bureaus along the Gandhāra-Chang'an corridor.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "unsure",
+          "confidence": 0.45,
+          "reason": "While the stated basis (Narendrayaśas working in the Northern Qi/Sui translation bureaus shortly before Jñānagupta) is factually accurate, it establishes only that they were contemporaries on the same route, not a documented direction of 'influence', so the link's soundness is a contested, underdete",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr020->sr035",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "The basis describes Berlin expeditions collecting fragments (an 'acquires' relation by a collection), not a transport of text from Bezeklik/Qocho to the Tocharian corpus; the FROM->TO direction and 'transport' label do not fit.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "unsure",
+          "confidence": 0.0,
+          "reason": "The specific details regarding the direction of transport and the stated basis for the relationship are unclear from the available information.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Berlin Turfan expeditions transported Buddhist manuscript fragments from Qocho/Turfan (the findspots) into the institutional collections associated with the Tocharian corpus.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.75,
+          "reason": "The Berlin Turfan expeditions acquired Tocharian fragments from sites including Turfan and Kucha, so the direction should run from the Tocharian fragments corpus (sr035) to the Qocho/Turfan collection (sr020) as an 'acquires' link; a 'transport' link from Qocho/Turfan to the Tocharian corpus is mis-",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr020->sr031",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Maitrisimit manuscripts (Berlin fragments and the Hami/Sängim copies) were indeed recovered from Turfan-oasis sites including Bezeklik, so the transport from the Qocho/Turfan locus to the textual work is appropriate.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The relation of transport from the Turfan site to the Maitrisimit nom bitig is supported by the recovery of copies from the same region, aligning with the asserted direction and kind.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Maitrisimit nom bitig manuscripts were physically transported/recovered from Qocho/Turfan sites (FROM) to their current preservation locations such as Berlin (TO), perfectly matching the transport relation.",
           "model": "gemini-2.5-flash"
         },
         "deepseek": {
           "verdict": "reject",
           "confidence": 0.72,
-          "reason": "The direction is inverted: the Navagrantha corpus is what is preserved, and the NGMPP (1970–2002) microfilmed manuscripts of it, so the relation should run from NGMPP to the Navagrantha, not the reverse.",
+          "reason": "The stated basis concerns recovery/collection of manuscripts (a 'preserves' or 'acquires' link such as Qocho/Turfan site → manuscript corpus), not 'transport' of the text into Old Uyghur, and the relation is doubly mis-kinded and mis-directed (the work is attested at Turfan/Hami rather than transpor",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr032->sr035",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The Berlin Turfan Collection is the destination of the transport, not the source; the direction should be from the Tocharian fragments (sr035) to Berlin (sr032), so FROM→TO is reversed.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction of transport from the source (Tocharian fragments) to the collection (Berlin Turfan Collection) is correct, and the basis supports the assertion of transport as it describes the removal of items to Berlin.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The German Turfan expeditions transported Tocharian manuscript fragments from the Xinjiang region to Berlin, making the transport relation direction and basis fully accurate.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The direction is inverted: the German Turfan expeditions physically removed Tocharian fragments from Kucha/Shorchuq/Turfan to Berlin, so the transport link runs from the Tocharian fragment corpus (sr035) to the Berlin Turfan Collection (sr032), not the reverse.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr017->sr029",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.95,
+          "reason": "The 868 CE Diamond Sūtra (Or.8210) was indeed among the Cave 17 manuscripts acquired by Stein in 1907, so the 'find' relation from the cave to this item is correct.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.95,
+          "reason": "The assertion incorrectly ties the Diamond Sūtra to the Cave 17 cache, as it was not found in that specific location.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The 868 CE Diamond Sūtra was indeed discovered inside the Dunhuang Library Cave (Cave 17) and subsequently acquired by Aurel Stein.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The relation runs backward: the Diamond Sūtra (868 CE) was produced long before the Cache was sealed (~1002), but the scroll was *discovered within* the cache; a 'find' relation from the later sealed cache to the earlier item inverts the actual discovery/containment direction and temporal order.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr017->sr030",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Khotanese Suvarṇabhāsottamasūtra manuscripts were indeed recovered from Dunhuang Cave 17 and dispersed to collections via Stein, Pelliot, and others, supporting a 'find' relation.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "The timeline from Khotan to Dunhuang Cave 17 runs forward, and the stated basis supports the direct connection of textual materials.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Khotanese Suvarṇabhāsottamasūtra manuscripts were found inside the Dunhuang Library Cave (Cave 17), making the spatial-archaeological 'find' relation accurate and chronologically consistent.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The 'find' relation is directed backwards: the Khotanese manuscripts were found in Cave 17, so the discovery event (Cave 17) should point to or be linked with the manuscripts as items found in it, not the reverse; the stated basis supports that the manuscripts are contents of the Cave 17 find, not t",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr017->sr040",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.92,
+          "reason": "Cave 17 did contain numerous Tibetan-period (787–848) manuscripts including Chan and Prajñāpāramitā texts, so the 'find' relation from the cave to those manuscripts is correct.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The FROM-to-TO direction runs backward in time, and the stated basis does not support a direct transmission link, as there is no evidence that Cave 17 specifically held manuscripts from the Tibetan-occupation period.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction of the transmission runs backward in time, from the container (Cave 17, sealed around 1002 CE) to the contents (Tibetan Empire era manuscripts from 787–848 CE).",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.86,
+          "reason": "The Cave 17 find (sealed c. early 11th c.) does contain, and thereby physically preserves, Tibetan-era (787–848) Tibetan Buddhist manuscripts, so the stated basis supports a 'find' relation and the direction runs forward in time.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr017->sr043",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Sogdian Buddhist fragments including Diamond Sutra and Fo Benxing portions were indeed found in Cave 17, making this a valid find relation.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.0,
+          "reason": "The transmission link is incorrectly stated as it suggests a direct relationship where the evidence does not support direct descent, but rather influence and preservation contexts.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The discovery of Sogdian Buddhist fragments (TO) within Dunhuang Cave 17 (FROM) is chronologically consistent and supported by the archaeological context of the cave's contents.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "A find relation is a containment/provenance link, not a forward-in-time transmission, and the Sogdian fragments are dated 700–1000 while the cave's closure is ~1002 with no chronological ordering implied; moreover the stated basis (Chinese archetypes) concerns textual derivation, not the find link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr022->sr034",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "Direction is backwards: Khara-Khoto is a findspot/collection that preserves/yielded the Tangut Canon, so the 'print' production event flows from the Canon (sr034) to the deposit (sr022), not the reverse.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO is valid for a provenance link, and the stated basis supports the relation indicating that items from Khara-Khoto were printed and preserved in the Tangut Buddhist Canon.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Khara-Khoto finds (FROM) yielded extensive printings of the Tangut Buddhist Canon (TO), making 'print' a valid transmission/production link supported by the Kozlov stūpa discoveries.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Khara-Khoto is the find-site whose excavated printed woodblock volumes constitute the Tangut Buddhist Canon corpus, so a site-to-corpus 'print' link is correctly directed and supported by the Kozlov 1908 stūpa find.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "source->sr026",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The British Library Gāndhārī scrolls are indeed 1st c. BCE–1st c. CE Dharmaguptaka birch-bark manuscripts representing a 'find' node receiving texts from the Indic source.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The transmission link correctly shows a chronological progression from early Indian texts to the Gāndhārī birch-bark scrolls, which indeed support continuity in Buddhist textual transmission.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The source represents the conceptual origin of Buddhist texts in India, and the target represents the subsequent transmission and discovery of these texts in Gandhāra (British Library scrolls), aligning chronologically and textually.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The link runs from an undated structural node to the specific manuscript find, but the stated basis (the scrolls' content and 1st c. BCE–1st c. CE dating) describes provenance and age, not a transmission relation, and the relation label 'find' is not supported by that basis nor a forward text-transm",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "source->sr027",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "The Bajaur Collection is a genuine Gāndhārī manuscript find dated roughly 1st–2nd c. CE containing early Mahāyāna-adjacent material, reasonably linked as an archaeological witness to textual transmission from India.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO does not indicate a temporal flow as the material from Bajaur represents a later period of textual preservation rather than direct textual descent from the Indian source.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The movement of Buddhist texts originating in India to the broader Gandhāra region (represented by the Bajaur scrolls) represents a historically sound transmission and archaeological find relationship.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.7,
+          "reason": "The relation runs forward from the timeless India textual-source node to the much later Bajaur scrolls, and the stated basis (Bajaur's early Gāndhārī Mahāyāna material) is consistent with a 'find' rather than a direct-descent claim.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "source->sr028",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "The Schøyen/Senior/Split Gāndhārī manuscript caches are indeed textual finds originating from Indic (Gandhāran) sources, so the find-relation from an India source-node forward to these 1st–3rd c. manuscripts is chronologically and substantively sound.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The direction FROM->TO does not run forward in time because the source is marked as 'None–None' while the destination is assigned a specific period of '1–300', indicating a timeline conflict.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The timeline proceeds logically from the Indian textual source to the later discovery of Gāndhārī manuscripts originating from Afghanistan.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "The link runs forward (Indian origin of texts to the later Afghan-derived Schøyen/Senior Gāndhārī manuscript finds of the 1st–3rd centuries CE/20th-century emergence), and the stated basis matches the record's description of these caches' contents and contested provenance, consistent with a 'find' (",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "source->sr039",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Niya Kharoṣṭhī documents indeed attest Gāndhārī Prakrit usage in 3rd-4th c. Kroraina, representing transmission from Indian linguistic/textual sphere to the Tarim Basin.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The stated basis about the Gāndhārī Prakrit does not support the directed relation from India to the Niya documents, as it lacks evidence of direct textual descent.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The movement of Gāndhārī texts and linguistic tradition from India to the Niya oasis (Kroraina) represents the geographical transmission of textual culture along the Silk Road.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The relation 'find' is mis-directed: the Niya documents attest Gandhari usage in Shanshan but were excavated there, so they do not constitute an India-sourced transmission link, and the stated basis only establishes the administrative lingua franca, not any textual descent from the 'India — source o",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr023->sr008",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Xuanzang did visit Bāmiyān c. 630 and described it in the Da Tang Xiyu Ji, so the site influenced his record; direction and 'influence' label are appropriate.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The influence relation is appropriately directed from the Bāmiyān complex to Xuanzang, as his writings reflect insights gained from his experiences at the site.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Xuanzang (TO) was influenced by/encountered the Bamiyan Buddhist complex (FROM) during his travels, recording it in the Da Tang Xiyu Ji as stated.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The record is a chronological inversion: Xuanzang's Da Tang Xiyu Ji (7th c.) describes Bāmiyān, so the textual link runs from Xuanzang's text to the site as a witness, not from the 500–800 Bāmiyān complex as an influence on Xuanzang (who died 664, well before the stated date range); the stated basis",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr023->sr008",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Xuanzang did visit Bāmiyān c. 630 and described it in the Da Tang Xiyu Ji, so the site influenced his record; direction and 'influence' label are appropriate.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The influence relation is appropriately directed from the Bāmiyān complex to Xuanzang, as his writings reflect insights gained from his experiences at the site.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Xuanzang (TO) was influenced by/encountered the Bamiyan Buddhist complex (FROM) during his travels, recording it in the Da Tang Xiyu Ji as stated.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The record is a chronological inversion: Xuanzang's Da Tang Xiyu Ji (7th c.) describes Bāmiyān, so the textual link runs from Xuanzang's text to the site as a witness, not from the 500–800 Bāmiyān complex as an influence on Xuanzang (who died 664, well before the stated date range); the stated basis",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr041->sr001",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.7,
+          "reason": "The legendary 67 CE mission is indeed retrospectively framed in Chinese Buddhist historiography as prefiguring/legitimizing later translation activity including An Shigao's, so an 'influence' link from the legendary precedent to the later figure is directionally and categorically defensible.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The assertion incorrectly describes a chronological influence as a direct link, and the basis of apologetic dating does not support the influence claim.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The legendary arrival of Kasyapa Matanga and Dharmaratna is traditionally framed in Chinese Buddhist historiography as the precursor to the later translation efforts of figures like An Shigao, supporting an influence/prefigurement relation.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The legendary 67 CE arrival of Kāśyapa Mātaṅga and Dharmaratna is not a documented source of influence on An Shigao, and no Chinese source frames it as the prefigurement of his 148 project; the 'influence' direction is an unsupported retrojection, and the entry itself concedes the basis is apologeti",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr011->sr024",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The Tang state translation bureau (645+) postdates Buddhabhadra (d. 429) by over two centuries, and the stated basis about his collaboration with Kumārajīva has no bearing on a translation link to the Tang bureau.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The stated basis does not support a direct translation relation as it describes a movement of Buddhabhadra rather than an act of translation by the Chang'an state translation bureau.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "reject",
+          "confidence": 1.0,
+          "reason": "Buddhabhadra (359–429) lived during the Eastern Jin/Liu Song dynasties and could not have participated in a Tang dynasty state translation bureau (645–774) established more than two centuries later.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.97,
+          "reason": "Buddhabhadra (late 4th–early 5th c.) predates the Tang state translation bureau (645–774) by centuries, so there is no translation or transmission link from him to that institution, and the stated basis (his brief collaboration with Kumārajīva in Chang'an) concerns an earlier, different Chang'an per",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sr034->sr044",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The stated basis describes sr044's role for modern decipherment of sr034, not a 12th-century influence from the Canon on the glossary; the direction and framing don't fit an 'influence' relation.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The stated basis incorrectly implies that the glossary (sr044) primary influences the canon (sr034), rather than the other way around.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The stated basis describes a modern or retrospective decipherment tool rather than a historical provenance or textual-transmission link where the glossary directly influenced the creation or transmission of the Tangut Buddhist Canon.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.75,
+          "reason": "The relation is mis-directed: 《番汉合时掌中珠》 (1190–1200) was a lexical reference work that later scholars used to decipher Tangut, so the dependence runs from the glossary to the canon's modern reading, not from the canon to the glossary — and 'influence' does not fit a scholarly decipherment aid.",
           "model": "deepseek-chat"
         }
       },
