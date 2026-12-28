@@ -1,0 +1,58 @@
+{"from":"council_3rd_pataliputra","to":"mission_mahinda","kind":"ordination","basis":"目犍連子帝須於第三次結集後派遣九大傳教使，摩哂陀率團赴楞伽（Tāmbapaṇṇi）","status":"machine"}
+{"from":"mission_mahinda","to":"mahavihara_anuradhapura","kind":"ordination","basis":"摩哂陀為天愛帝須王及錫蘭人受戒，國王獻Mahāmeghavana御苑建大寺為僧團根本道場","status":"machine"}
+{"from":"person_mahinda","to":"mission_mahinda","kind":"reform","basis":"摩哂陀為B.C.247傳法使團領袖","status":"machine"}
+{"from":"mahavihara_anuradhapura","to":"council_4th_aluvihara","kind":"text","basis":"大寺比丘因飢荒兵燹為恐口傳三藏湮沒，公元前29年於Aluvihāra洞書寫巴利三藏於貝葉","status":"machine"}
+{"from":"person_buddhaghosa","to":"mahavihara_anuradhapura","kind":"text","basis":"5世紀Buddhaghosa於Mahāvihāra撰Visuddhimagga並譯僧伽羅語註疏為巴利文四部尼柯耶與律藏註","status":"machine"}
+{"from":"thaton_mon_theravada","to":"pagan_sangha","kind":"ordination","basis":"Shin Arahan自孟族直通入上緬蒲甘；1057 Anawrahta征服直通、擄孟僧與三藏回蒲甘","status":"machine"}
+{"from":"person_shin_arahan","to":"pagan_sangha","kind":"reform","basis":"Shin Arahan於1056年會見Anawrahta王，被任為蒲甘王朝Thathanabaing，推動以上座部取代Ari教派","status":"machine"}
+{"from":"pagan_sangha","to":"mahavihara_anuradhapura","kind":"ordination","basis":"Vijayabāhu I於1070-71年遣使緬甸Anawrahta請僧，緬僧攜律藏抵錫蘭復戒","status":"machine"}
+{"from":"person_vijayabahu_i","to":"mahavihara_anuradhapura","kind":"reform","basis":"Vijayabāhu I組織1070年後復戒行動","status":"machine"}
+{"from":"mahavihara_anuradhapura","to":"pagan_sangha","kind":"ordination","basis":"Chapaṭa於Mahāvihāra受戒並於約1181年返蒲甘另立Sīhaḷa-sangha改革派，與舊緬僧團拒絕共同布薩","status":"machine"}
+{"from":"person_chapata","to":"pagan_sangha","kind":"reform","basis":"Chapaṭa與Sivali、Tamalinda、Ananda、Rahula同返蒲甘建立Sinhalese Order","status":"machine"}
+{"from":"abhayagiri_vihara","to":"mahavihara_anuradhapura","kind":"reform","basis":"1165 Parākramabāhu I統一僧團，廢Abhayagiri分派併歸大寺律","status":"machine"}
+{"from":"jetavana_vihara_lanka","to":"mahavihara_anuradhapura","kind":"reform","basis":"1165 Parākramabāhu I統一僧團，廢Jetavana分派併歸大寺律","status":"machine"}
+{"from":"person_parakramabahu_i","to":"mahavihara_anuradhapura","kind":"reform","basis":"1165年於Polonnaruwa召集僧團大會，主導三派統一","status":"machine"}
+{"from":"person_kassapa_udumbaragiri","to":"mahavihara_anuradhapura","kind":"reform","basis":"Parākramabāhu I延請Dimbulagala的Mahā Kassapa長老為首制定katikāvata並清律","status":"machine"}
+{"from":"udumbaragiri_dimbulagala","to":"mahavihara_anuradhapura","kind":"reform","basis":"Dimbulagala阿蘭若派提供1165年僧團清律之道德與律學權威","status":"machine"}
+{"from":"mahavihara_anuradhapura","to":"sukhothai_sihala","kind":"ordination","basis":"Sumana與Anomadassi約1331於Martaban受Mahāvihāra系僧團重受戒後返素可泰","status":"machine"}
+{"from":"person_sumana_thera","to":"sukhothai_sihala","kind":"ordination","basis":"Sumana為素可泰Sīhala傳承主要弘傳者","status":"machine"}
+{"from":"sukhothai_sihala","to":"lanna_sihala","kind":"ordination","basis":"Küna王約1369年請Sumana自素可泰入清邁，建Wat Suan Dok並奠定蘭納Sīhala-vaṃsa","status":"machine"}
+{"from":"person_sumana_thera","to":"lanna_sihala","kind":"ordination","basis":"Sumana攜佛舍利入清邁，蘭納錫蘭系僧團之奠基者","status":"machine"}
+{"from":"cambodian_sangha","to":"lan_xang_sangha","kind":"ordination","basis":"1353年Fa Ngum自高棉（吳哥）請Mahāsāmana／Mahāpāsamāna率使團赴瀾滄建僧團","status":"machine"}
+{"from":"mahavihara_anuradhapura","to":"pegu_kalyani_sima","kind":"ordination","basis":"1476年Dhammaceti遣孟僧赴錫蘭，於Kalyāṇī河船上戒壇由大寺系長老重受戒","status":"machine"}
+{"from":"person_dhammaceti","to":"pegu_kalyani_sima","kind":"reform","basis":"Dhammaceti建Kalyāṇī戒壇、強制僧團重受戒並立碑","status":"machine"}
+{"from":"pegu_kalyani_sima","to":"pagan_sangha","kind":"reform","basis":"Kalyāṇī戒壇重整為下緬／全緬日後上座部律學標準","status":"machine"}
+{"from":"maha_nikaya_thai","to":"siam_nikaya","kind":"ordination","basis":"1753年Kirti Śrī Rājasiṁha王邀Upāli長老率暹羅（Ayutthaya大宗派）僧團至康提Malwathu大寺重建upasampadā","status":"machine"}
+{"from":"person_weliwita_saranankara","to":"siam_nikaya","kind":"reform","basis":"Weliwita Saraṇaṅkara為錫蘭復戒運動發起者，升為全蘭Saṅgharāja","status":"machine"}
+{"from":"siam_nikaya","to":"amarapura_nikaya","kind":"reform","basis":"Siam Nikāya限Govigama高種姓之限制迫使其他種姓沙彌團赴緬求戒","status":"machine"}
+{"from":"thudhamma_gaing","to":"amarapura_nikaya","kind":"ordination","basis":"Welitara Ñāṇavimalatissa率沙彌團於1800-01年於Konbaung王朝都城Amarapura受戒","status":"machine"}
+{"from":"person_welitara_nyanavimala","to":"amarapura_nikaya","kind":"reform","basis":"1802-03返錫並於Balapitiya／Welitara正式建立Amarapura Nikāya","status":"machine"}
+{"from":"thudhamma_gaing","to":"ramanna_nikaya","kind":"ordination","basis":"Ambagahawatta 1860赴曼德勒Ratanapunna寺於Sangharaja Neyyadhamma Munivara處受戒，1862返錫","status":"machine"}
+{"from":"person_ambagahawatta","to":"ramanna_nikaya","kind":"reform","basis":"1864年6月12日Mahamodara水上戒壇首次upasampadā為Rāmañña Nikāya正式成立之日","status":"machine"}
+{"from":"amarapura_nikaya","to":"amarapura_ramanna_nikaya","kind":"reform","basis":"2019年8月Amarapura Nikāya正式與Rāmañña Nikāya合併","status":"machine"}
+{"from":"ramanna_nikaya","to":"amarapura_ramanna_nikaya","kind":"reform","basis":"2019年8月兩派正式合併為單一宗派","status":"machine"}
+{"from":"person_bodawpaya","to":"thudhamma_gaing","kind":"reform","basis":"1783年前後裁決披袍爭議、建立Thudhamma Council","status":"machine"}
+{"from":"thudhamma_gaing","to":"shwegyin_nikaya","kind":"reform","basis":"Shwegyin Sayadaw U Jagara因不滿Thudhamma律弛，1860-61年另立瑞箕派","status":"machine"}
+{"from":"person_u_jagara","to":"shwegyin_nikaya","kind":"reform","basis":"U Jagara為Shwegyin Nikāya創始人","status":"machine"}
+{"from":"person_mongkut","to":"dhammayuttika_thai","kind":"reform","basis":"Mongkut於1833發起Dhammayuttika改革，依孟族嚴律傳承重受戒","status":"machine"}
+{"from":"dhammayuttika_thai","to":"thommayut_cambodia","kind":"ordination","basis":"1855年由曾赴暹羅Mongkut處學法之Maha Pan引入柬埔寨","status":"machine"}
+{"from":"person_maha_pan","to":"thommayut_cambodia","kind":"ordination","basis":"Maha Pan為首任Sangharāja，Norodom王建Wat Botum為本部","status":"machine"}
+{"from":"dhammayuttika_thai","to":"thammayut_laos","kind":"ordination","basis":"19世紀中後期由曼谷訓練比丘自暹羅經南寮（Champassak／Pakse）傳入","status":"machine"}
+{"from":"sangha_act_1902","to":"maha_nikaya_thai","kind":"reform","basis":"1902年僧伽法正式確立Mahā Nikāya為傳統多數派之法定名稱","status":"machine"}
+{"from":"sangha_act_1902","to":"dhammayuttika_thai","kind":"reform","basis":"1902年僧伽法正式認可Dhammayuttika為二宗之一","status":"machine"}
+{"from":"dhammayuttika_thai","to":"thai_forest_tradition","kind":"ordination","basis":"Ajahn Sao與Ajahn Mun皆於Thammayut受戒，森林傳統之制度根柢為Thammayut","status":"machine"}
+{"from":"person_ajahn_mun","to":"thai_forest_tradition","kind":"reform","basis":"Ajahn Mun與Ajahn Sao並列為泰國森林傳統實質奠基者，確立頭陀行與系統內觀","status":"machine"}
+{"from":"thai_forest_tradition","to":"ajahn_chah_lineage","kind":"ordination","basis":"Ajahn Chah曾短期親近Ajahn Mun，承其森林禪修方法","status":"machine"}
+{"from":"maha_nikaya_thai","to":"ajahn_chah_lineage","kind":"ordination","basis":"Ajahn Chah雖承森林禪修，制度上始終屬Mahā Nikāya","status":"machine"}
+{"from":"person_ajahn_chah","to":"ajahn_chah_lineage","kind":"reform","basis":"1954年Ajahn Chah建Wat Nong Pah Pong為此支系祖庭","status":"machine"}
+{"from":"ajahn_chah_lineage","to":"western_forest_sangha","kind":"ordination","basis":"1977年Ajahn Chah訪英，Ajahn Sumedho奉命留英於English Sangha Trust開創","status":"machine"}
+{"from":"person_ajahn_sumedho","to":"western_forest_sangha","kind":"reform","basis":"Sumedho為西方森林僧團首任祖師，1984建Amaravati","status":"machine"}
+{"from":"person_mingun_jetavan","to":"person_mahasi_sayadaw","kind":"ordination","basis":"1930年代初Mahāsī於薩爾溫江口塔通受學於Mingun Jetavan Sayadaw，承其念處系統","status":"machine"}
+{"from":"person_mahasi_sayadaw","to":"mahasi_sasana_yeiktha","kind":"reform","basis":"1947年Mahāsī應吳努總理邀入仰光主持Mahāsī Sāsana Yeiktha，推動在家內觀系統化","status":"machine"}
+{"from":"person_chuon_nath","to":"mohanikay_cambodia","kind":"reform","basis":"Chuon Nath為Mohanikay派僧王，20世紀推動Mohanikay教育／語文／巴利經典現代化","status":"machine"}
+{"from":"thudhamma_gaing","to":"council_5th_mandalay","kind":"council","basis":"Mindon王於1868-71年護持曼德勒第五次結集，由Thudhamma系長老約2400僧誦校巴利三藏並刻於Kuthodaw石碑","status":"machine"}
+{"from":"thudhamma_gaing","to":"council_6th_yangon","kind":"council","basis":"1954-56第六次結集由緬甸政府吳努護持，約2500緬僧為主體誦校巴利三藏","status":"machine"}
+{"from":"siam_nikaya","to":"council_6th_yangon","kind":"council","basis":"第六次結集參與國包含錫蘭、泰、柬、寮、越、印、尼泊爾各上座部代表","status":"machine"}
+{"from":"amarapura_nikaya","to":"council_6th_yangon","kind":"council","basis":"錫蘭各宗派（含Amarapura）派代表參加1954-56第六次結集","status":"machine"}
+{"from":"mohanikay_cambodia","to":"council_6th_yangon","kind":"council","basis":"柬埔寨上座部代表參與1954-56第六次結集","status":"machine"}
+{"from":"mahavihara_anuradhapura","to":"bhikkhuni_revival","kind":"reform","basis":"錫蘭傳統Theravāda比丘尼於約11世紀斷絕，1996-1998間於Sarnath／Dambulla／Bodh Gaya以Theravāda比丘加東亞比丘尼之二部僧重建","status":"machine"}
