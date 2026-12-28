@@ -111,9 +111,9 @@ def scrub(text: str) -> str:
 
 
 PRICING = {
-    "claude":   {"in": 5.00,  "out": 25.00},   # claude-opus-4-7
-    "gpt":      {"in": 2.50,  "out": 10.00},   # gpt-5.5 (list price approx)
-    "gemini":   {"in": 2.00,  "out": 12.00},   # gemini-3.1-pro-preview approx
+    "claude":   {"in": 5.00,  "out": 25.00},   # claude-opus-5-6 (approx, opus-5 list price)
+    "gpt":      {"in": 5.00,  "out": 30.00},   # gpt-5.6-sol launch list price
+    "gemini":   {"in": 1.00,  "out": 5.00},    # gemini-3.8-flash approx
     "grok":     {"in": 3.00,  "out": 15.00},   # grok-4 approx (no key on this host)
     "minimax":  {"in": 15.00, "out": 60.00},   # MiniMax-M2.1 per openclaw.json (no key on this host)
     "deepseek": {"in": 1.32,  "out": 3.96},    # deepseek-v4-pro
@@ -319,15 +319,15 @@ class GoogleClient(Client):
 def build_all() -> list[Client]:
     clients: list[Client] = [
         AnthropicClient(
-            name="claude", model_id="claude-opus-4-7",  # updated roster 2026-12-28
+            name="claude", model_id="claude-opus-5-6",  # newest per /v1/models 2026-12-28
             api_key=get_key("ANTHROPIC_API_KEY"),
         ),
         OpenAIClient(
-            name="gpt", model_id="gpt-5.5",
+            name="gpt", model_id="gpt-5.6-sol",  # flagship tier, newest per /v1/models
             api_key=get_key("OPENAI_API_KEY"),
         ),
         GoogleClient(
-            name="gemini", model_id="gemini-3.1-pro-preview",
+            name="gemini", model_id="gemini-3.8-flash",  # newest GA per ListModels; 3.1-pro-preview is the newest pro
             api_key=get_key("GOOGLE_API_KEY", "GEMINI_API_KEY"),
         ),
         XAIClient(
