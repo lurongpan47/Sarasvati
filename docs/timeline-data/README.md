@@ -5,7 +5,7 @@ Structured extraction of the **World Buddhist Canon Transmission Timeline** (八
 ## Files
 
 - `traditions.jsonl` — 8 traditions/branches
-- `events.jsonl` — 99 canonical-transmission milestones
+- `events.jsonl` — 100 canonical-transmission milestones
 - `events.csv` — same, comma-separated
 
 ## Schema
@@ -39,7 +39,7 @@ Structured extraction of the **World Buddhist Canon Transmission Timeline** (八
 | silkroad         | 6      |
 | chinese          | 13     |
 | sinosphere       | 9      |
-| tibetan          | 14     |
+| tibetan          | 15     |
 | (multi-branch)   | 11     |
 
 *(counts approximate; see `events.jsonl` for canonical source)*
@@ -60,6 +60,10 @@ CC BY-SA 4.0 (same as project). Attribution: "Sarasvatī project, timeline data 
 - Extend by adding rows; PRs welcome
 
 ## Revision history
+
+### revision v12 · 2026-12-28
+
+Additive: `evt_100` appended from the weekly evidence proposal `proposals/timeline-2026-W53.md`, written directly under Pan's 2026-09-21 auto-approve instruction. Row: Buddhist Digital Resource Center (BDRC) publicly launches **Yigdzin 1** — open-source vision-first Tibetan OCR model (Apache-2.0; 810M params derived from `PaddleOCR-VL-1.6`; `BDRC/tibetan-ocr` on Hugging Face) — via blog announcement on 2026-10-16 and a webinar hosted by CTO Élie Roux on 2026-10-28 (`tibetan`). First open model to simultaneously read dbu can + dbu med across modern print, woodblock pecha, and manuscript sources; median page CER ≈ 1.4% on a 1,070-page held-out benchmark; being applied at archive scale to BDRC's ~25M scanned pages. Developed by Élie Roux + Eric Werner + Sebastian Nehrdich, building on Dharmaduta + Asian Legacy Library + UC Berkeley + Palri Parkhang. Funded by the Khyentse Foundation under the "BDRC Etext Corpus" grant (initiative announced on the BDRC blog 2026-02-28; grant executed from December 2025). Sources (6 independent): BDRC launch blog 2026-10-16 + BDRC initiative blog 2026-02-28 + Hugging Face model card `BDRC/tibetan-ocr` + Hugging Face dataset `BDRC/tibetan-ocr-benchmark` + GitHub `buda-base/tibetan-ocr-app` + live inference endpoint ocr.bdrc.io. Transmission framing: this is a same-class event to evt_099's TibSchol HTR release but at corpus-production scale rather than research-grade — TibSchol unlocked two specific pre-15th-c. scholastic hands; Yigdzin 1 unlocks the general Tibetan pecha layout at BDRC archive scale, and directly feeds the Khyentse-funded open Buddhist AI dataset initiative. Two candidates considered and deferred: (1) 84000's "80% translated, 50% published" cumulative progress-statement — not a dated single event; 84000 as an institution already covered via evt_079 + evt_083; (2) Gandhari Manuscript Project (Sydney + Islamabad Museum) — ongoing conservation + imaging phase without a specific 2026 publication milestone. No revisions, no deletions. **Total after v12:** 100 events (was 99). Data-only until the canonical PDF / preview image is redrawn. Reversible by `git revert`.
 
 ### revision v11 · 2026-12-21
 
