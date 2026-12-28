@@ -1,3 +1,109 @@
 {"from": "tl001", "to": "tl014", "kind": "direct", "basis": "note '8–9 世纪；莲师、无垢友弟子'", "status": "machine"}
 {"from": "tl078", "to": "tl081", "kind": "direct", "basis": "note '帕当巴弟子'", "status": "machine"}
 {"from": "tl097", "to": "tl098", "kind": "direct", "basis": "note '布顿弟子；扎蔡巴 1318–1388'", "status": "machine"}
+{"from": "tl002", "to": "tl001", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 极喜金刚 →…→ 室利僧哈 → 莲花生·无垢友", "status": "machine"}
+{"from": "tl001", "to": "tl026", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 莲花生·无垢友 → 毗卢遮那·娘·定埃桑波", "status": "machine"}
+{"from": "tl002", "to": "tl026", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 极喜金刚 →…→ 室利僧哈 → 毗卢遮那·娘·定埃桑波", "status": "machine"}
+{"from": "tl001", "to": "tl021", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 莲花生·无垢友 → 娘·尼玛沃色", "status": "machine"}
+{"from": "tl015", "to": "tl016", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 努钦·桑杰益西 → 祖波且·释迦迥乃", "status": "machine"}
+{"from": "tl026", "to": "tl027", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 毗卢遮那·娘·定埃桑波 → 向敦·扎西多杰", "status": "machine"}
+{"from": "tl003", "to": "tl033", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 金洲大师 → 阿底峡 → 仲敦巴", "status": "machine"}
+{"from": "tl003", "to": "tl037", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 金洲大师 → 阿底峡 → 俄·雷必喜饶", "status": "machine"}
+{"from": "tl033", "to": "tl034", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 仲敦巴 → 博多瓦·京俄瓦·普琼瓦", "status": "machine"}
+{"from": "tl034", "to": "tl035", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 博多瓦·京俄瓦·普琼瓦 → 朗日塘巴·夏惹瓦", "status": "machine"}
+{"from": "tl035", "to": "tl036", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 朗日塘巴·夏惹瓦 → 切喀瓦", "status": "machine"}
+{"from": "tl037", "to": "tl038", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 俄·雷必喜饶 → 俄·洛丹喜饶", "status": "machine"}
+{"from": "tl038", "to": "tl039", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 俄·洛丹喜饶 → 恰巴·却吉僧格", "status": "machine"}
+{"from": "tl004", "to": "tl040", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 毗瓦巴 →…→ 伽耶达罗 → 卓弥译师", "status": "machine"}
+{"from": "tl040", "to": "tl041", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 卓弥译师 → 赛敦·衮日 → 香敦·却巴", "status": "machine"}
+{"from": "tl040", "to": "tl050", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 卓弥译师 → 昆·贡却杰布", "status": "machine"}
+{"from": "tl050", "to": "tl042", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 昆·贡却杰布 → 萨钦·贡噶宁波", "status": "machine"}
+{"from": "tl041", "to": "tl042", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 赛敦·衮日 → 香敦·却巴 → 萨钦·贡噶宁波", "status": "machine"}
+{"from": "tl042", "to": "tl043", "kind": "direct", "basis": "arrow traced from PDF p2 tile r0 @ 150dpi: 萨钦·贡噶宁波 → 索南孜摩·扎巴坚赞", "status": "machine"}
+{"from": "tl016", "to": "tl017", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 祖波且·释迦迥乃 → 祖琼·喜饶扎巴", "status": "machine"}
+{"from": "tl017", "to": "tl018", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 祖琼·喜饶扎巴 → 卓浦巴·释迦僧格", "status": "machine"}
+{"from": "tl043", "to": "tl044", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 索南孜摩·扎巴坚赞 → 萨迦班智达", "status": "machine"}
+{"from": "tl044", "to": "tl045", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 萨迦班智达 → 八思巴", "status": "machine"}
+{"from": "tl028", "to": "tl029", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 古玛惹匝 → 龙钦饶绛巴", "status": "machine"}
+{"from": "tl046", "to": "tl051", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 喇嘛当巴·索南坚赞 → 仁达瓦", "status": "machine"}
+{"from": "tl046", "to": "tl047", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 喇嘛当巴·索南坚赞 → 俄尔钦·贡噶桑波", "status": "machine"}
+{"from": "tl051", "to": "tl052", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 仁达瓦 → 绒敦·谢嘉衮日", "status": "machine"}
+{"from": "tl052", "to": "tl053", "kind": "direct", "basis": "arrow traced from PDF p2 tile r1 @ 150dpi: 绒敦·谢嘉衮日 → 果然巴·释迦乔丹", "status": "machine"}
+{"from": "tl029", "to": "tl030", "kind": "direct", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 龙钦饶绛巴 → 吉美林巴", "status": "machine"}
+{"from": "tl030", "to": "tl031", "kind": "direct", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 吉美林巴 → 吉美嘉威纽古 → 巴珠", "status": "machine"}
+{"from": "tl019", "to": "tl020", "kind": "direct", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 德达林巴·洛钦 → 敦珠法王", "status": "machine"}
+{"from": "tl047", "to": "tl053", "kind": "direct", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 俄尔钦·贡噶桑波 → 果然巴·释迦乔丹", "status": "machine"}
+{"from": "tl047", "to": "tl048", "kind": "direct", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 俄尔钦·贡噶桑波 → 擦尔钦·罗赛嘉措", "status": "machine"}
+{"from": "tl048", "to": "tl049", "kind": "skip", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 擦尔钦·罗赛嘉措 → 萨迦赤津·阿旺贡噶", "status": "machine"}
+{"from": "tl048", "to": "tl054", "kind": "direct", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 擦尔钦·罗赛嘉措 → 蒋扬钦哲旺波", "status": "machine"}
+{"from": "tl054", "to": "tl025", "kind": "skip", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 蒋扬钦哲旺波 → 秋吉林巴", "status": "machine"}
+{"from": "tl054", "to": "tl032", "kind": "direct", "basis": "arrow traced from PDF p2 tile r2 @ 150dpi: 蒋扬钦哲旺波 → 局·米庞", "status": "machine"}
+{"from": "tl005", "to": "tl055", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 帝洛巴 → 那洛巴；梅纪巴 → 玛尔巴译师", "status": "machine"}
+{"from": "tl055", "to": "tl056", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 玛尔巴译师 → 密勒日巴", "status": "machine"}
+{"from": "tl055", "to": "tl064", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 玛尔巴译师 → 俄·却古多杰", "status": "machine"}
+{"from": "tl056", "to": "tl057", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 密勒日巴 → 冈波巴", "status": "machine"}
+{"from": "tl056", "to": "tl065", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 密勒日巴 → 惹琼巴", "status": "machine"}
+{"from": "tl057", "to": "tl066", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 冈波巴 → 帕木竹巴", "status": "machine"}
+{"from": "tl006", "to": "tl070", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 金刚持 → 尼古玛·苏喀悉地 → 琼波南觉", "status": "machine"}
+{"from": "tl070", "to": "tl071", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 琼波南觉 → 木雀巴", "status": "machine"}
+{"from": "tl007", "to": "tl078", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 般若诸经·印度诸成就者 → 帕当巴桑杰", "status": "machine"}
+{"from": "tl078", "to": "tl079", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 帕当巴桑杰 → 玛·索·岗三师；衮噶", "status": "machine"}
+{"from": "tl081", "to": "tl082", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 交敦·索南喇嘛 → 玛久拉准", "status": "machine"}
+{"from": "tl008", "to": "tl084", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 香琉拉 → 时轮足 → 索玛那他 → 卓译师·喜饶扎", "status": "machine"}
+{"from": "tl084", "to": "tl085", "kind": "direct", "basis": "arrow traced from PDF p3 tile r0 @ 150dpi: 卓译师·喜饶扎 → 域摩·弥觉多杰", "status": "machine"}
+{"from": "tl057", "to": "tl058", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 冈波巴 → 杜松虔巴", "status": "machine"}
+{"from": "tl066", "to": "tl067", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 帕木竹巴 → 吉天颂恭·达隆塘巴·林热巴", "status": "machine"}
+{"from": "tl067", "to": "tl068", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 吉天颂恭·达隆塘巴·林热巴 → 藏巴嘉热 → 郭仓巴", "status": "machine"}
+{"from": "tl058", "to": "tl059", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 杜松虔巴 → 噶玛拔希", "status": "machine"}
+{"from": "tl059", "to": "tl060", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 噶玛拔希 → 让迥多杰", "status": "machine"}
+{"from": "tl071", "to": "tl072", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 木雀巴 → 杰冈巴", "status": "machine"}
+{"from": "tl072", "to": "tl073", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 杰冈巴 → 日贡巴", "status": "machine"}
+{"from": "tl073", "to": "tl074", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 日贡巴 → 桑杰敦巴", "status": "machine"}
+{"from": "tl082", "to": "tl083", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 玛久拉准 → 嘉瓦敦珠·托宁桑珠·库贡", "status": "machine"}
+{"from": "tl083", "to": "tl080", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 嘉瓦敦珠·托宁桑珠·库贡 → 若·喜饶沃", "status": "machine"}
+{"from": "tl086", "to": "tl087", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 衮邦·突杰尊追 → 嘉瓦益西 → 云丹嘉措", "status": "machine"}
+{"from": "tl087", "to": "tl088", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 嘉瓦益西 → 云丹嘉措 → 笃布巴·喜饶坚赞", "status": "machine"}
+{"from": "tl088", "to": "tl089", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 笃布巴·喜饶坚赞 → 乔列南杰·聂温·贡噶贝", "status": "machine"}
+{"from": "tl089", "to": "tl092", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 乔列南杰·聂温·贡噶贝 → 仲·仁钦贝", "status": "machine"}
+{"from": "tl074", "to": "tl075", "kind": "skip", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 桑杰敦巴 → 汤东杰布", "status": "machine"}
+{"from": "tl082", "to": "tl086", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 玛久拉准 → 衮邦·突杰尊追", "status": "machine"}
+{"from": "tl068", "to": "tl086", "kind": "direct", "basis": "arrow traced from PDF p3 tile r1 @ 150dpi: 藏巴嘉热 → 郭仓巴 → 衮邦·突杰尊追", "status": "machine"}
+{"from": "tl061", "to": "tl062", "kind": "direct", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 弥觉多杰 → 司徒班钦", "status": "machine"}
+{"from": "tl062", "to": "tl063", "kind": "skip", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 司徒班钦 → 让迥日佩多杰", "status": "machine"}
+{"from": "tl075", "to": "tl076", "kind": "skip", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 汤东杰布 → 蒋贡康楚", "status": "machine"}
+{"from": "tl076", "to": "tl077", "kind": "direct", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 蒋贡康楚 → 卡卢仁波切", "status": "machine"}
+{"from": "tl089", "to": "tl090", "kind": "skip", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 乔列南杰·聂温·贡噶贝 → 衮噶卓乔", "status": "machine"}
+{"from": "tl090", "to": "tl091", "kind": "direct", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 衮噶卓乔 → 多罗那他", "status": "machine"}
+{"from": "tl091", "to": "tl093", "kind": "direct", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 多罗那他 → 洛卓南杰", "status": "machine"}
+{"from": "tl093", "to": "tl094", "kind": "skip", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 洛卓南杰 → 阿旺洛卓扎巴", "status": "machine"}
+{"from": "tl062", "to": "tl076", "kind": "direct", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 司徒班钦 → 蒋贡康楚", "status": "machine"}
+{"from": "tl091", "to": "tl076", "kind": "direct", "basis": "arrow traced from PDF p3 tile r2 @ 150dpi: 多罗那他 → 蒋贡康楚", "status": "machine"}
+{"from": "tl013", "to": "tl118", "kind": "direct", "basis": "arrow traced from PDF p4 tile r0 @ 150dpi: 普贤 → 辛拉沃噶 → 敦巴辛饶 → 达比日匝 → 囊协洛波", "status": "machine"}
+{"from": "tl119", "to": "tl120", "kind": "direct", "basis": "arrow traced from PDF p4 tile r0 @ 150dpi: 辛钦鲁噶 → 竹·南喀雍仲", "status": "machine"}
+{"from": "tl096", "to": "tl097", "kind": "direct", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 介尊·喜饶迥乃 → 布顿·仁钦竹", "status": "machine"}
+{"from": "tl097", "to": "tl099", "kind": "skip", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 布顿·仁钦竹 → 夏鲁译师·却迥桑波", "status": "machine"}
+{"from": "tl100", "to": "tl101", "kind": "direct", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 穆札巴钦波 → 庞译师·洛卓丹巴", "status": "machine"}
+{"from": "tl098", "to": "tl106", "kind": "direct", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 扎蔡巴·琼波勒巴·却吉贝 → 宗喀巴·洛桑扎巴", "status": "machine"}
+{"from": "tl106", "to": "tl107", "kind": "direct", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 宗喀巴·洛桑扎巴 → 贾曹杰·克主杰", "status": "machine"}
+{"from": "tl106", "to": "tl113", "kind": "direct", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 宗喀巴·洛桑扎巴 → 多丹·绛贝嘉措", "status": "machine"}
+{"from": "tl106", "to": "tl108", "kind": "direct", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 宗喀巴·洛桑扎巴 → 根敦珠巴", "status": "machine"}
+{"from": "tl113", "to": "tl114", "kind": "direct", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 多丹·绛贝嘉措 → 巴索·却吉坚赞", "status": "machine"}
+{"from": "tl120", "to": "tl122", "kind": "skip", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 竹·南喀雍仲 → 竹·嘉瓦雍仲", "status": "machine"}
+{"from": "tl121", "to": "tl122", "kind": "skip", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 贡佐日绰钦波 → 竹·嘉瓦雍仲", "status": "machine"}
+{"from": "tl122", "to": "tl123", "kind": "skip", "basis": "arrow traced from PDF p4 tile r1 @ 150dpi: 竹·嘉瓦雍仲 → 年美·喜饶坚赞", "status": "machine"}
+{"from": "tl098", "to": "tl102", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 扎蔡巴·琼波勒巴·却吉贝 → 绛曲孜摩", "status": "machine"}
+{"from": "tl098", "to": "tl099", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 扎蔡巴·琼波勒巴·却吉贝 → 夏鲁译师·却迥桑波", "status": "machine"}
+{"from": "tl102", "to": "tl103", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 绛曲孜摩 → 译师扎巴坚赞", "status": "machine"}
+{"from": "tl103", "to": "tl104", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 译师扎巴坚赞 → 博东班钦·乔列南杰", "status": "machine"}
+{"from": "tl104", "to": "tl105", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 博东班钦·乔列南杰 → 曲吉卓玛", "status": "machine"}
+{"from": "tl107", "to": "tl108", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 贾曹杰·克主杰 → 根敦珠巴", "status": "machine"}
+{"from": "tl114", "to": "tl115", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 巴索·却吉坚赞 → 却吉多杰 → 温萨巴", "status": "machine"}
+{"from": "tl115", "to": "tl116", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 却吉多杰 → 温萨巴 → 桑杰益西 → 班禅罗桑却坚", "status": "machine"}
+{"from": "tl108", "to": "tl109", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 根敦珠巴 → 第三世达赖·索南嘉措", "status": "machine"}
+{"from": "tl109", "to": "tl110", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 第三世达赖·索南嘉措 → 第五世达赖喇嘛", "status": "machine"}
+{"from": "tl116", "to": "tl117", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 桑杰益西 → 班禅罗桑却坚 → 嘉木样协巴·哲布尊丹巴", "status": "machine"}
+{"from": "tl124", "to": "tl125", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 达瓦坚赞 → 夏尔扎·扎西坚赞", "status": "machine"}
+{"from": "tl125", "to": "tl126", "kind": "direct", "basis": "arrow traced from PDF p4 tile r2 @ 150dpi: 夏尔扎·扎西坚赞 → 伦朵丹贝尼玛", "status": "machine"}
+{"from": "tl031", "to": "tl054", "kind": "skip", "basis": "arrow traced from PDF p1 tile limeleft @ 150dpi: 吉美嘉威纽古 → 巴珠 → 蒋扬钦哲旺波", "status": "machine"}
+{"from": "tl076", "to": "tl054", "kind": "skip", "basis": "arrow traced from PDF p1 tile limeleft @ 150dpi: 蒋贡康楚 → 蒋扬钦哲旺波", "status": "machine"}
+{"from": "tl110", "to": "tl117", "kind": "direct", "basis": "arrow traced from PDF p1 tile limeright @ 150dpi: 第五世达赖喇嘛 → 嘉木样协巴·哲布尊丹巴", "status": "machine"}
