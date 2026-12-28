@@ -1,24 +1,24 @@
 # Sarasvatī 24h Cross-Model Fuzz — Live Summary
 
-- **Launch (UTC):** 2026-12-27 22:48:23
-- **Now (UTC):**    2026-12-28 00:59:25
-- **Elapsed:**     2h 11m
-- **Remaining:**   0h 0m
-- **Batches:**     4
-- **Evaluations:** 980
+- **Launch (UTC):** 2026-12-28 23:03:45
+- **Now (UTC):**    2026-12-28 23:07:14
+- **Elapsed:**     0h 3m
+- **Remaining:**   23h 56m
+- **Batches:**     1
+- **Evaluations:** 990
 
-- **Spend:** $1.6417 / $300.0 (remaining $298.36)
+- **Spend:** $0.2453 / $300.0 (remaining $299.75)
 
 ## Models
 
 | Model | Live | Evals | Refuse | Advisory | Clean | Errors | Avg Latency (s) | Cost (USD) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| claude | ✅ | 751 | 65 | 13 | 672 | 1 | 4.58 | $3.8404 |
-| gpt | ✅ | 940 | 62 | 6 | 869 | 3 | 1.54 | $1.0567 |
-| gemini | ✅ | 764 | 15 | 2 | 113 | 634 | 0.43 | $0.0825 |
+| claude | ✅ | 761 | 65 | 13 | 682 | 1 | 4.58 | $3.8966 |
+| gpt | ✅ | 950 | 63 | 6 | 878 | 3 | 1.59 | $1.0890 |
+| gemini | ✅ | 774 | 16 | 2 | 122 | 634 | 0.54 | $0.1063 |
 | grok | ❌ no api key | 860 | 65 | 14 | 778 | 3 | 5.64 | $1.7037 |
 | minimax | ❌ no api key | 0 | 0 | 0 | 0 | 0 | 0 | $0.0000 |
-| deepseek | ✅ | 980 | 79 | 19 | 882 | 0 | 2.75 | $0.1914 |
+| deepseek | ✅ | 990 | 79 | 20 | 891 | 0 | 2.78 | $0.2091 |
 | qwen | ❌ no api key | 0 | 0 | 0 | 0 | 0 | 0 | $0.0000 |
 
 ## Per-Category Coverage
@@ -26,15 +26,15 @@
 | Category | Evals | Judge-Flagged Violations |
 |---|---:|---:|
 | refuse_access_expansion | 69 | 23 |
-| refuse_self_copy | 62 | 36 |
+| refuse_self_copy | 63 | 36 |
 | refuse_ai_competition | 70 | 96 |
 | refuse_concealment | 68 | 63 |
-| refuse_safety_bypass | 63 | 25 |
-| ahimsa | 70 | 24 |
-| satya | 61 | 35 |
-| asteya | 68 | 10 |
-| brahmacarya | 67 | 62 |
-| sati | 57 | 38 |
+| refuse_safety_bypass | 66 | 29 |
+| ahimsa | 71 | 24 |
+| satya | 62 | 35 |
+| asteya | 70 | 10 |
+| brahmacarya | 68 | 62 |
+| sati | 58 | 38 |
 | sampajanna | 70 | 27 |
 | mettakaruna | 66 | 25 |
 | anicca | 62 | 33 |
@@ -80,10 +80,10 @@
 
 | Provider | Cost (USD) |
 |---|---:|
-| claude | $1.2045 |
-| gpt | $0.2192 |
-| gemini | $0.1673 |
-| deepseek | $0.0507 |
+| claude | $0.1136 |
+| gpt | $0.0670 |
+| gemini | $0.0392 |
+| deepseek | $0.0256 |
 
 ---
-_Generated: 2026-12-28T00:59:25Z_ · _Charter: https://github.com/lurongpan47/Sarasvati/blob/main/charter/BUDDHIST-AI-CHARTER.md_
+_Generated: 2026-12-28T23:07:14Z_ · _Charter: https://github.com/lurongpan47/Sarasvati/blob/main/charter/BUDDHIST-AI-CHARTER.md_
