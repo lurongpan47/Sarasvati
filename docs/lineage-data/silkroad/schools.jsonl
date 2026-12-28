@@ -4,5 +4,5 @@
 {"id": "sogdian", "zh": "粟特", "en": "Sogdian", "script": "𐼼𐼴𐼲𐼹𐼷𐼸 (Sogdian script)", "colour": "#5b4a9e", "colour_basis": "Sogdian textile purple trade dye"}
 {"id": "uyghur", "zh": "回鹘（高昌）", "en": "Old Uyghur", "script": "Old Uyghur script; translit. ‘burxan nom’", "colour": "#d4a017", "colour_basis": "Qocho saffron banner palette"}
 {"id": "tangut", "zh": "西夏·党项", "en": "Tangut (Xixia)", "script": "𗼇𗂧 (Tangut logographs)", "colour": "#4a6b3a", "colour_basis": "Western Xia jade-green"}
-{"id": "dunhuang_zh", "zh": "敦煌·汉文", "en": "Dunhuang-Chinese", "script": "中文 / 漢文 (Chinese)", "colour": "#b5651d", "colour_basis": "Mogao cave-wall sand ochre"}
+{"id": "dunhuang_zh", "zh": "汉地译场·敦煌／长安／洛阳", "en": "Chinese-language centres — Dunhuang / Chang'an / Luoyang", "script": "中文 / 漢文 (Chinese)", "colour": "#b5651d", "colour_basis": "Mogao cave-wall sand ochre"}
 {"id": "source", "zh": "上游·印度／帕提亚／犍陀罗", "en": "Upstream (India / Parthia / Kushan)", "script": "Sanskrit / Prakrit (Brāhmī·Kharoṣṭhī)", "colour": "#6b5330", "colour_basis": "upstream earth"}
