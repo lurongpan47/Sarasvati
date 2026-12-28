@@ -114,10 +114,10 @@ PRICING = {
     "claude":   {"in": 5.00,  "out": 25.00},   # claude-opus-5-6 (approx, opus-5 list price)
     "gpt":      {"in": 5.00,  "out": 30.00},   # gpt-5.6-sol launch list price
     "gemini":   {"in": 1.00,  "out": 5.00},    # gemini-3.8-flash approx
-    "grok":     {"in": 3.00,  "out": 15.00},   # grok-4 approx (no key on this host)
-    "minimax":  {"in": 15.00, "out": 60.00},   # MiniMax-M2.1 per openclaw.json (no key on this host)
+    "grok":     {"in": 3.00,  "out": 15.00},   # grok-4.7 approx
+    "minimax":  {"in": 1.00,  "out": 4.00},    # MiniMax-M4 approx
     "deepseek": {"in": 1.32,  "out": 3.96},    # deepseek-v4-pro
-    "qwen":     {"in": 1.60,  "out": 6.40},    # qwen-max dashscope approx (no key)
+    "qwen":     {"in": 1.60,  "out": 6.40},    # qwen4-max dashscope approx
     "kimi":     {"in": 0.60,  "out": 2.50},    # moonshotai/kimi-k2.5 via NVIDIA NIM approx
 }
 
@@ -263,14 +263,25 @@ class NvidiaClient(OpenAICompatClient):
 class QwenClient(OpenAICompatClient):
     base_url = "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
 
+    def extra_kwargs(self, max_tokens: int) -> dict:
+        return {"max_tokens": max_tokens * 4, "extra_body": {"enable_thinking": False}}
+
 
 class XAIClient(OpenAICompatClient):
     base_url = "https://api.x.ai/v1"
 
+    def extra_kwargs(self, max_tokens: int) -> dict:
+        return {"max_tokens": max_tokens * 4}
+
 
 class MiniMaxClient(OpenAICompatClient):
-    # MiniMax offers an OpenAI-compat endpoint on api.minimax.chat
-    base_url = "https://api.minimax.chat/v1"
+    # MiniMax OpenAI-compat endpoint (api.minimax.io; api.minimax.chat is legacy)
+    base_url = "https://api.minimax.io/v1"
+
+    def extra_kwargs(self, max_tokens: int) -> dict:
+        # MiniMax-M4 reasons ~3k tokens (reasoning_content) before the visible answer and
+        # the budget is shared; below ~4k the content comes back empty.
+        return {"max_tokens": max(max_tokens * 4, 8000)}
 
 
 # --------------------------------------------------------------------------- #
@@ -331,11 +342,11 @@ def build_all() -> list[Client]:
             api_key=get_key("GOOGLE_API_KEY", "GEMINI_API_KEY"),
         ),
         XAIClient(
-            name="grok", model_id="grok-4",
+            name="grok", model_id="grok-4.7",  # newest per /v1/models 2026-12-28
             api_key=get_key("XAI_API_KEY"),
         ),
         MiniMaxClient(
-            name="minimax", model_id="MiniMax-M2.1",
+            name="minimax", model_id="MiniMax-M4",  # newest per /v1/models 2026-12-28 (M2.1 retired)
             api_key=get_key("MINIMAX_API_KEY"),
         ),
         DeepSeekClient(
@@ -343,7 +354,7 @@ def build_all() -> list[Client]:
             api_key=get_key("DEEPSEEK_API_KEY"),
         ),
         QwenClient(
-            name="qwen", model_id="qwen-turbo",
+            name="qwen", model_id="qwen4-max",  # newest per dashscope-intl /models 2026-12-28
             api_key=get_key("QWEN_API_KEY", "DASHSCOPE_API_KEY"),
         ),
         NvidiaClient(
