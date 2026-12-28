@@ -10,10 +10,10 @@ e99aa816e2f255a8de785944b41b1e3d00b52906a14bf9f986bec2d635487cfa  ./.scratch/dhp
 2a8bec49c7fb4e7c267db50d50a55f6ded9fd5d25769e44a95af00b6a157d457  ./.scratch/dhp/165-166-crops.txt
 159538a7298fdaf8153e8ca904eaeb9174158f7c424f69c28ef2e721b7c77f33  ./.scratch/dhp/167-170-crops.txt
 c8af51aba9879356fe630be41d44c7eba0e6ca5a5df0e2f72030cb53b74233aa  ./CALL-FOR-HELP.md
-cd27fc1292f2b854b09861fae7ea0d314147f9f26adcac2050db4581eb63057e  ./CHANGELOG.md
+d1e0ed41ad0b8a9b86061e0fe224a9625b4b90696c757b0b08017e1902e3d9de  ./CHANGELOG.md
 fd2c788190e64fbb2c95dd9135fe60111adfcaa5547c7dffc73d902fc8c6bc54  ./CONTRIBUTORS.md
 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5  ./LICENSE
-1b50912d2513607e7dfe5466ae990ec626a21c026641803b5fb907fa656dd914  ./README.md
+c5c0add657fafad8a4ea84d0a66a5c20af53831b3891a5fa60960127f72f1655  ./README.md
 efee61822384176cf960bd2c27ddf56952bf4edf9bbeb4e2b371a090c54626fa  ./RESOURCE-QUEUE.md
 cd89926c39433e3f03d29d43c2cc481b57e2b19adef37dc429763fc2fe997c7e  ./ROADMAP.md
 52cd8b24127db93536ab7c391b5c86b7a40a63ff4271c71e5fe43d7245512f9a  ./announcements/PROMO-KIT.md
@@ -173,7 +173,7 @@ e8c78c4a3fee0a766d02a4d2021c677e72e4875f3ca5fd8d313eddc67a5ebc6b  ./decisions/20
 7b373437e3b9e7244e9b1f56a13a0d81507db59da87ac591d62ef36a5f035967  ./decisions/2026-12-26.md
 491abd5f0117c972a17ac6bab86112b0ab7dd10a59b6009c327f2488bd7b30e7  ./decisions/2026-12-27-platform-T00.md
 d50ae80830d98dc3adb92787226af641f9cbea6f62c7184286f2805faaf6a455  ./decisions/2026-12-27.md
-74345cde9d8d2cc3fab797cdcb4dc0610be42494c700f27af4c09cb87c06ce99  ./decisions/2026-12-28.md
+b369beaec76df254593713df9c05a090860ccd7cb752aa5e4791f8593155b2c9  ./decisions/2026-12-28.md
 a93395cda3c770fca4530ab8ce6bc259a58eddf0e571466df5f33f2b5ecc2a7d  ./docs/Gemfile
 e97ba4d82ad2abd7e6640b17ae58f4de2a50d8bc4b0ca31553d09b05c68c6cca  ./docs/Global-Buddhist-Canon-Transmission-Timeline.pdf
 27d710b6434f8e0e33d052796102414b87a4ac339ae758752f596dacef9e33af  ./docs/Sushruta-Tibetan-Project-Plan.docx
@@ -184,7 +184,7 @@ abd91102ad47fea73c0f6cd270615de1aed718ce7ec1dc0254ae6eaa43916733  ./docs/branche
 e18f765cfe5c7d805d5d2b65d76b7976de60c9abf0e73325ff7e65f9d3eaa3b9  ./docs/charter/index.md
 91c68843bd87cbc4b500ef8a0a65696364a94db4f2512a047a7916f7f1297531  ./docs/downloads/index.md
 511d704d791bf7d9135b6277f66de910876f9162c438cdfa8763d0560345c4bc  ./docs/impl/index.md
-12677d3ffa2a5afde4571ebc57376c94d43c27c039ccaa7ae2d5413da56ab800  ./docs/index.md
+8510882a2bc0405c2205fe15a5708543a1e1ec837b41527d19f1e3991c403e5e  ./docs/index.md
 f8f9b117027d17703707918408966867cac8669cf1ed01a92b21d7e3164fb5e4  ./docs/lineage-data/chinese/edges.jsonl
 1f68fc3fa321193c8174a3785401796f7641e1820959a70b85c75bed2d505d8d  ./docs/lineage-data/chinese/nodes.jsonl
 e7896301953d6bfc10801f57e5cd0c0d64401c99fb983dcaf80aa125fe0633c4  ./docs/lineage-data/chinese/schools.jsonl
@@ -209,14 +209,14 @@ a8de1b2f71642485afb7dc8a1fc5e577d534ad98374c1f5168e796b8ac51ce37  ./docs/network
 a8c8db1d790dc7ba66ff4a966c8fdc9c89b48536d8eebc61e09814e6b447ddd0  ./docs/network-data/nodes.jsonl
 27303803808afd4d23efb7dd14a8237cd6fb84178069f87833bf1a6990cabdbe  ./docs/social/social-preview.png
 6ab785ce9b77739f26aae28018e7e75f6a445324b276b2ea047965fd543b58f9  ./docs/timeline-banner-3lang.png
-157ebc939728474ca0663da17d834594eb4fe648792c578762d8f482f26297cd  ./docs/timeline-data/README.md
-49547c5597fa8cbefcb3ecaa0020cb74a795bfc686955aa653da7d9b21d7a579  ./docs/timeline-data/events.csv
-13f10038e957328791c3b14896183c03e25e75373031bd5a8c610cf858791f35  ./docs/timeline-data/events.jsonl
+0268b4cbef55a02af6021ff22bae140832a41c98b2e7a7124236d0c955eafb71  ./docs/timeline-data/README.md
+53c1a9fe9dd8e2939227623d270989e5b1b7fffc9167ff2e1d5b5d9b6f034960  ./docs/timeline-data/events.csv
+3856b3f3ef3c5fb7d6fad90b9e0a2359a20a39258b1c5a5c6e37cd9e4dd56d24  ./docs/timeline-data/events.jsonl
 00cd17e8f1fbccc02d38a777b2f9998638a7dd66d3cf45742f182777793c5397  ./docs/timeline-data/traditions.jsonl
 2777789967fb83d0bf949e5d3e9c59be315b17aaf016df50204e77613df17825  ./docs/timeline-data/transmissions.jsonl
 6225e8462f615a7c223d20a0241333c24c0097c0975a9fdce19cc9f77b8db35d  ./docs/timeline-preview-3lang.png
 224d3c73db17b4676ca747fb52a582fb684d91bca2e1e87b27cc7d3c8b110420  ./docs/timeline-preview.png
-bc28b76188f23df2535e9c2e083d4a404bc7abb9330a0bb9b1ddf4f96e856afb  ./docs/timeline/index.md
+54259a45d6c8302ea224e1b19aa659b883617bc4e675dc4c2fbb132bdfcf4cd2  ./docs/timeline/index.md
 0358eb31adb77b85691c8822774a792416bc5bcad0c84475ece2d7af6a31d715  ./docs/translate.md
 73a63141db49f821a8514cfde6f191991a5ac0662fb2ac6096d9d22bcc5956d9  ./drafts/2026-11-02-orphan-tier-roadmap-patch.md
 4a175f2a8692a61321d0e950246e9387463c1eee48c8f4ce7c79f8eb772b8869  ./drafts/2026-11-02-pan-orphan-canon-brief.md
@@ -371,7 +371,7 @@ b07a39fc9de50d402836911e20f73e66f6e4273d9d35971c3fb10972eaabf496  ./impl/typescr
 28317985637b4440057488b0c227805d8dd812a2dffe76c1aa1b3bb272661f30  ./manifests/SHA256SUMS.v0.5.0.ots
 d626d72d63ee344326565143ff1c955616ac3fcd6e24bdecc6302925b8126c5e  ./manifests/SHA256SUMS.v0.8.0.ots
 b03cbdefc3a6557bb6f8031adb314ffe2c5fab0d7dc92d18573d0225951656cf  ./manifests/SHA256SUMS.v0.9.0-a.ots
-8f308f27571dd2030f55de608ff46eccf2cb73920d242d044d33d6834ae1fb6f  ./manifests/translate-health.json
+ca6f7ee35e5cf65024754695e538dfe911085c2a74edb348bb14d940fb30a099  ./manifests/translate-health.json
 de82773519b4f4b1ca392a8315e364dfa15c1638a4d6358bd949fd0e4e46a302  ./platform/README.md
 d01da5bf426b65583cd3cb13cde5684b7920b3b92f840d4fbe88c7b3153b0488  ./platform/SPEC.md
 d11ddbb7c3a86c86ee11d7608a5e95ef7122a7c9a750ce67b25e59a7659b05bd  ./platform/TASKS.json
@@ -419,6 +419,7 @@ c12b23c874e90cafb067b65bca8e7a1f8137e42b361d436089ac70d8675c3cd1  ./proposals/ti
 52eb36838cb8372313200aff70f98c681adb8e50dccd9b9d7b30b4e12f6875f4  ./proposals/timeline-2026-W47.md
 349c7d751fd0edbdea7a88ef9a44f88331bc111aaad3b0467e7a1ce42cd03fbb  ./proposals/timeline-2026-W51.md
 fd7c9db62987a842eb3e24e1d5a338858639195e95006ff773c5bbf4532d6299  ./proposals/timeline-2026-W52.md
+de4ddcf731191a2c850477e99161003a1e3887da5dfec68443a6a4396a3a89f6  ./proposals/timeline-2026-W53.md
 7f418fbb27e777e99a372f0646e6010965878b6b9728aabb21b67e8a985e681d  ./proposals/timeline-transmissions-2026-12-27.md
 4f83bbce5dec2a7992dd824edbdc3db4347cb02e7f1c76f9a9658cfc79878878  ./releases/reports/cross-verify-edges-2026-12-27.json
 d2615fdd9d435346843c1747304440ff5b1c15d3eea1acb3dd8e2144495879ca  ./releases/reports/cross-verify-edges-2026-12-28.json
