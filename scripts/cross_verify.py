@@ -62,9 +62,14 @@ SYSTEM = (
 )
 
 
+PROVENANCE_KINDS = {"acquires", "preserves", "edits", "digitises",
+                    "translation", "transport", "print", "influence", "text"}
+
+
 def build_prompt(row: dict[str, Any], events: dict[str, dict]) -> str:
     def _norm(e):  # accept timeline events or lineage nodes
-        if not e: return {}
+        if not e:
+            return {"tradition": "?", "period_en": "?", "period_zh": "", "title_en": "(id not in nodes.jsonl)", "title_zh": "(未知)"}
         return {"tradition": e.get("tradition") or e.get("school") or e.get("region") or e.get("column","?"),
                 "period_en": e.get("period_en") or f"{e.get('y0')}–{e.get('y1')}",
                 "period_zh": e.get("period_zh") or (e.get("note_zh") or e.get("note") or "")[:40],
@@ -72,6 +77,27 @@ def build_prompt(row: dict[str, Any], events: dict[str, dict]) -> str:
                 "title_zh": e.get("title_zh") or e.get("zh","?")}
     a = _norm(events.get(row["from"]))
     b = _norm(events.get(row["to"]))
+    kind = row.get("kind", "")
+    if kind in PROVENANCE_KINDS:
+        # Provenance / textual-transmission edge. Judge whether the basis
+        # supports an acquire/preserve/edit/digitise/translate relation.
+        # Asking "is this teacher->disciple descent?" is the wrong test here
+        # and produced a 29/39 false-dispute rate on the sanskrit set.
+        return (
+            "A provenance or textual-transmission link in a Buddhist manuscript / "
+            "translation database.\n\n"
+            f"FROM  id={row['from']}  {a['title_zh']} / {a['title_en']}  ({a['tradition']}, {a['period_en']})\n"
+            f"TO    id={row['to']}  {b['title_zh']} / {b['title_en']}  ({b['tradition']}, {b['period_en']})\n\n"
+            f"ASSERTED RELATION : {kind}\n"
+            "  acquires=collection obtained items from source; preserves=corpus carries "
+            "the work; edits=critical edition made from corpus; digitises=digital "
+            "project from edition; translation/transport/print=text moved into a "
+            "language/place/print; text=edition or recension event\n"
+            f"STATED BASIS      : {row.get('basis','(none)')}\n\n"
+            "Check: (1) is FROM->TO the right direction for this relation kind? "
+            "(2) does the stated basis support it? (3) is the kind label right? "
+            "Do NOT judge this as a teacher-disciple lineage; it is not one.\n"
+        )
     kind_def = {
         "solid": "DIRECT textual descent or translation",
         "dashed": "influence, or conventional scholarly attribution",
@@ -158,7 +184,9 @@ def main() -> int:
 
     path = pathlib.Path(args.path).resolve()
     events = {}
-    ev_path = REPO / args.events
+    # lineage datasets keep their nodes beside the edges file
+    sib = path.parent / "nodes.jsonl"
+    ev_path = sib if (sib.exists() and path.name != "events.jsonl") else REPO / args.events
     if ev_path.exists():
         for line in ev_path.read_text(encoding="utf-8").splitlines():
             if line.strip():

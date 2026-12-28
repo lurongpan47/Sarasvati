@@ -1,0 +1,646 @@
+{
+  "file": "docs/lineage-data/sanskrit/edges.jsonl",
+  "at": "2026-12-28T01:53:45Z",
+  "models": [
+    {
+      "name": "claude",
+      "model_id": "claude-opus-4-7"
+    },
+    {
+      "name": "gpt",
+      "model_id": "gpt-4o-mini"
+    },
+    {
+      "name": "gemini",
+      "model_id": "gemini-2.5-flash"
+    },
+    {
+      "name": "deepseek",
+      "model_id": "deepseek-chat"
+    }
+  ],
+  "checked": 29,
+  "promoted": 9,
+  "disputed": [
+    {
+      "link": "dutt-gilgit-edition->kashmir-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Dutt's Gilgit Manuscripts edition was indeed published as volumes in the Kashmir Series of Texts and Studies, so the KSTS corpus preserves/carries Dutt's edition.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "unsure",
+          "confidence": 0.0,
+          "reason": "Without specific knowledge of the provenance details and textual relationships of the Dutt and Kashmir Series publications, I cannot confidently assess if the direction and basis of the asserted relation are accurate.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Nalinaksha Dutt's critical edition of the Gilgit Manuscripts was published as part of the Kashmir Series of Texts and Studies (KSTS), so the series preserves or encompasses this publication.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.87,
+          "reason": "Dutt's Gilgit Manuscripts volumes were published in the Kashmir Series of Texts and Studies, so the edition belongs to that series corpus, and 'preserves' (corpus carries the work) with FROM = the edition, TO = the series is the correct direction; the TSADRA bibliography basis supports the membershi",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": false
+    },
+    {
+      "link": "hodgson-coll->bodleian-hodgson",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Hodgson did donate Sanskrit MSS to the Bodleian, so the Bodleian collection acquired items from the Hodgson collection, matching the direction and relation kind.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The direction of the relation 'acquires' is incorrect as the Bodleian Library obtained items from the Hodgson Collection, not the other way around.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Brian Houghton Hodgson donated seven Sanskrit manuscripts from his collection to the Bodleian Library in Oxford, perfectly matching the 'acquires' relation from the Hodgson Collection to the Bodleian holdings.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "The Bodleian's seven Hodgson manuscripts are indeed items donated by Brian Houghton Hodgson to the Bodleian, so the later European collection (bodleian-hodgson) acquiring items from the Nepalese Hodgson Collection (hodgson-coll) is the correct direction and the stated basis supports it.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "hodgson-papers-ras->ras-sanskrit",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "The Hodgson Papers (GB 891 BHH) are an archival collection of correspondence and notes that document the donation of Sanskrit MSS to the RAS, but they do not themselves 'preserve' the Sanskrit Buddhist manuscript corpus; the relation is better described as 'documents' or 'acquires', not 'preserves'.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction of provenance from Hodgson Papers to Royal Asiatic Society Sanskrit Buddhist MSS and the stated basis regarding the preservation of manuscripts support the assertion.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Hodgson Papers at the Royal Asiatic Society (GB 891 BHH) document and preserve the context of the Hodgson Sanskrit Buddhist manuscript collection held by the same institution.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The Hodgson Papers (GB 891 BHH) are correspondence, notes and donation records, so they document the acquisition of the Sanskrit manuscripts rather than preserving their textual content; the correct relation is 'acquires', not 'preserves'.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "navagrantha->hodgson-coll",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "Hodgson's Nepalese Sanskrit manuscripts famously include copies of the Navagrantha Newar Buddhist canon, so the collection preserves that corpus.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The asserted relation 'preserves' incorrectly implies that the Hodgson Collection maintains the Nine Dharmas text when it actually acquires manuscripts.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Hodgson Collection preserved the Nepalese Navagrantha texts, as B.H. Hodgson acquired these manuscripts in Nepal between 1824 and 1843.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.68,
+          "reason": "The 'preserves' relation is inverted: the Navagrantha is the abstract nine-text corpus transmitted in Newar manuscripts, which the Hodgson collection manuscripts instantiate and preserve, so the manuscripts should point to the corpus, not vice versa; and calling the corpus'preserves' the collection ",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "navagrantha->ast-cambridge-1015",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "The Navagrantha corpus tradition does include the Aṣṭasāhasrikā Prajñāpāramitā, and the 1015 CE Cambridge MS Add.1464 is a Nepalese witness of that corpus, so 'preserves' from corpus to manuscript is directionally and categorically appropriate.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The asserted relation 'preserves' does not align correctly with the provenance of the two manuscripts, as the earlier manuscript cannot preserve a later one.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Navagrantha (Nine Dharmas) is a well-known corpus of Mahāyāna texts in Nepal, and the 1015 CE Cambridge manuscript of the Aṣṭasāhasrikā Prajñāpāramitā is a key exemplar preserved within that tradition.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.72,
+          "reason": "The 1015 CE Add.1464 Aṣṭasāhasrikā is a Nepalese (Newar) manuscript of a work belonging to the Nine Dharmas (Navagrantha) corpus, so corpus-preserves-work is the correct direction and kind, and the DSBC note supports it.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "ast-cambridge-1015->cambridge-coll",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "MS Add.1464 is indeed held in the Cambridge University Library Sanskrit collection, so the collection preserves this manuscript.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The FROM->TO direction is incorrect as the manuscript would be preserved by the collection rather than the collection preserving the manuscript.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Aṣṭasāhasrikā Prajñāpāramitā manuscript (MS Add.1464, dated 1015 CE) is indeed preserved within the Sanskrit collection at Cambridge University Library, making the 'preserves' relation and direction accurate based on the stated basis.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "The Sanskrit manuscript MS Add.1464 is held in the Cambridge University Library Sanskrit collection, so \"preserves\" correctly runs from the individual manuscript to the holding collection, and the stated basis (its present location in Cambridge) directly supports that link.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "bower-mss->bodleian-coll",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Bower Manuscript is indeed held at the Bodleian Library (MS. Sansk. d. 14, with related shelfmarks), so the Bodleian preserves the corpus.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The Bower Manuscript does not preserve the Bodleian collection as it is a manuscript obtained by the Bodleian, making the relation direction incorrect.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Bower Manuscript is indeed preserved within the Bodleian Libraries (MS Sansk c.17), making the preservation link and direction correct.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.86,
+          "reason": "The Bower Manuscript (MS Sansk c.17) is indeed held in the Bodleian Libraries' South Asian manuscript collection, so the 'preserves' link from the manuscript to its holding collection is correctly directed and supported by the stated catalogue basis.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "sankrityayana-tibet->dharmakirti",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Sāṅkṛtyāyana's Tibet expeditions famously recovered Sanskrit manuscripts of Dharmakīrti's Pramāṇavārttika, so the corpus preserves his work.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.0,
+          "reason": "The asserted relation 'preserves' is incorrect as it implies a directionality that does not align with the timeline and context between Sāṅkṛtyāyana's expeditions and Dharmakīrti's works.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Rāhula Sāṅkṛtyāyana's expeditions to Tibet recovered Sanskrit manuscripts of Dharmakīrti's works (such as the Pramāṇavārttika), thereby preserving texts authored by him.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.88,
+          "reason": "The direction is correct: Sāṅkṛtyāyana's expeditions obtained Sanskrit manuscripts from Tibet and thus the collection preserves the Dharmakīrtian corpus (famously the Pramāṇavārttika/Svārthānumāna material), so 'preserves' is the right kind and the stated basis supports it.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "nagarjuna->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Vaidya's BST series (Mithila Institute, 1960) published Nāgārjuna's Mūlamadhyamakakārikā with Candrakīrti's Prasannapadā, so the BST corpus does preserve Nāgārjuna's work.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction of the relation is incorrect as the Buddhist Sanskrit Texts series is an edition/collection and does not preserve the original work of Nāgārjuna directly.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "P.L. Vaidya's edition of the Mūlamadhyamakakārikā with *Prasannapadā* in the Buddhist Sanskrit Texts (BST) series preserves the work of Nāgārjuna.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.88,
+          "reason": "The BST series does not 'preserve' Nāgārjuna as a person-source of provenance; Vaidya's 1960 BST volume is an edition of the Prasannapadā/Catuḥśataka materials, so the link should be an edition relationship from the BST edition to the work (Madhyamaka texts), not a preservation link from the author ",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "aryadeva->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "The BST series (Mithila Institute) did publish an edition of Āryadeva's Catuḥśataka, so the corpus preserves his work.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "The direction of the relationship is incorrect as the BST series does not preserve or carry the works of Āryadeva, but rather likely indexes or references his works.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Buddhist Sanskrit Texts (BST) series published Āryadeva's Catuḥśataka (四百论), meaning the corpus preserves his work.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The relation is mis-directed: a series cannot \"preserve\" an author figure — the BST volume preserves Āryadeva's 四百论, not Āryadeva himself, and the series is the carrier not the preserved corpus.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "santideva->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Vaidya edited Śāntideva's Bodhicaryāvatāra (with Prajñākaramati's Pañjikā) and Śikṣāsamuccaya in the BST series (Mithila), so the BST corpus does preserve Śāntideva's works.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The direction of the relation seems incorrect as the BST series is an edition that preserves the works rather than the other way around, and the stated basis does not support the claim of preservation.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Śāntideva authored works such as the Bodhisattvaryāvatāra and Śikṣāsamuccaya, which were edited by P.L. Vaidya and published in the Buddhist Sanskrit Texts (BST) series, thereby preserving them in modern academic print editions.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The relation 'preserves' runs from a corpus/edition to the work it carries, so BST (having published Vaidya's editions of the Bodhicaryāvatārapañjikā and Śikṣāsamuccaya) should be the source and Śāntideva the target; moreover Śāntideva as an 8th-century author cannot 'preserve' a 20th-century editio",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "asanga->sankrityayana-tibet",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "Sāṅkṛtyāyana's Tibet expeditions recovered Sanskrit manuscripts of Yogācāra works attributed to Asaṅga (e.g., from Ngor, Shalu), so the expedition corpus preserves Asaṅga's works.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The asserted relation 'preserves' indicates that the TO entity carries forward the textual heritage from the FROM entity, but the stated basis does not explicitly support this form of preservation.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "Rāhula Sāṅkṛtyāyana's expeditions to Tibet preserved and brought back manuscripts of works authored by Asaṅga, such as Yogācāra treatises.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.85,
+          "reason": "Asaṅga (4th c.) cannot be the source of manuscripts Sāṅkṛtyāyana collected in Tibet in 1934–1938; the link should run from the manuscript/corpus to the expeditions (acquires), not 'preserves' from the author.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "candrakirti->bst-series",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.92,
+          "reason": "Candrakīrti's Prasannapadā (Mūlamadhyamakavṛtti) was indeed edited by P.L. Vaidya and published in the Mithila BST series, so the BST corpus preserves his work.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction FROM->TO is correct for a preservation relation, and the stated basis supports the assertion that Candrakīrti's work is preserved in the BST series.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "Candrakirti authored the Prasannapada (明句论), which is preserved and edited in the Buddhist Sanskrit Texts (BST) series published by the Mithila Institute, supported by the stated basis.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.86,
+          "reason": "Candrakīrti is a 7th-century author, not a corpus, so a 'preserves' link from him to an edition series is mis-directed; and although Vaidya's Prasannapadā edition is indeed in the Buddhist Sanskrit Texts series, that supports an author-of-work / edited-in relation, not the stated 'preserves' asserti",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "dharmakirti->bihar-research-society",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.8,
+          "reason": "Rāhula Sāṅkṛtyāyana's Tibet expeditions brought Sanskrit manuscripts of Dharmakīrti's Pramāṇavārttika to the Bihar Research Society / K.P. Jayaswal Institute in Patna, so the institution does preserve his work.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "unsure",
+          "confidence": 0.5,
+          "reason": "The relationship type 'preserves' is plausible but requires specific corroboration regarding the manuscript referenced in the stated basis; my information may not contain adequate details on this specific textual transmission.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Bihar Research Society in Patna holds the Sanskrit manuscript of Dharmakīrti's Pramāṇavārttika (《量释》梵本), making 'preserves' the correct relationship from the author/corpus to the repository.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "Dharmakīrti is the author of the Pramāṇavārttika (量释), and the stated basis reports its Sanskrit manuscript at the Bihar Research Society, so 'preserves' from author to holding corpus is the right direction and kind, though the relation is really the manuscript's preservation rather than the person'",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": false
+    },
+    {
+      "link": "ngmpp->berlin-stabi",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.7,
+          "reason": "NGMPP microfilm copies were deposited at the Staatsbibliothek zu Berlin, so the correct relation is 'acquires' (Berlin received copies) rather than 'preserves'; also the direction/kind mismatch — NGMPP itself preserves the corpus, Berlin holds acquired copies.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction of the relationship is appropriate as the NGMPP preserves the manuscripts and the basis mentioned indicates that copies were sent to the Berlin Staatsbibliothek, supporting the asserted relation.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The NGMPP microfilmed and preserved manuscripts in Nepal, and copies of these microfilms/collections were deposited at institutions such as the Staatsbibliothek zu Berlin, making 'preserves' an appropriate relation for the corpus carried or held there.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.72,
+          "reason": "The stated basis (negatives/copies supplied to the Berlin Staatsbibliothek by NGMPP) supports an 'acquires' or deposit link, not 'preserves', which as defined here means the corpus carries the work; and the direction FROM=NGMPP TO=Berlin is also backwards for a preservation relation since Berlin wou",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "ngmpp->ngmcp",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "NGMCP succeeded NGMPP as a cataloguing project; the correct relation is 'catalogues' (and digitises microfilms), but the label 'digitises' alone is imprecise and the basis only supports cataloguing succession.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The stated basis indicates that NGMCP took over cataloging after NGMPP, supporting the assertion that NGMCP digitizes the collection acquired from the NGMPP.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The relation 'digitises' and direction FROM NGMPP TO NGMCP does not accurately reflect an archival continuation project where NGMCP catalogued and digitized manuscripts following NGMPP's preservation work.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "NGMCP (founded 2002 at Hamburg) did take over and continue the NGMPP microfilm holdings with cataloguing and digitisation, so a FROM->TO 'digitises' link from the earlier NGMPP to the later NGMCP is directionally correct and supported by the cited Hamburg project page.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "turfan-berlin->idp",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Berlin Turfan Collection is a partner institution in IDP, which digitises and shares its Sanskrit fragments online.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.9,
+          "reason": "The direction of the relationship is incorrect, as the IDP is a recipient of digitized material rather than the entity that digitizes the Berlin Turfan Collection.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The International Dunhuang Programme (IDP) digitises and provides online access to manuscript fragments from the Berlin Turfan Collection, matching the specified relation and direction.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "accept",
+          "confidence": 0.68,
+          "reason": "Direction is correct (the Berlin Turfan Collection supplies its Sanskrit fragments to IDP, a digital project, for digitisation), and the stated IDP-partner basis supports 'digitises' as the relation kind.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "jaisalmer-bhandar->india-find",
+      "judgements": {
+        "claude": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The TO node 'india-find' is a generic placeholder (not a work or corpus), so 'preserves' has no meaningful target; the Jaisalmer Bhandar preserves specific Jain/Buddhist manuscripts, not 'india-find'.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The direction of the relation 'preserves' is incorrect as it suggests a flow of preservation that may not align with the provenance implied by the sources.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The Jaisalmer Jain Bhandars (FROM) preserve the texts, supported by the cataloging and microfilming efforts of Muni Puṇyavijaya and Muni Jambūvijaya (stated basis).",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.78,
+          "reason": "The target id 'india-find' is not a node in nodes.jsonl, so no 'preserves' link to it can be validly supported by the cited Puṇyavijaya/Jambūvijaya Jaisalmer microfilming basis.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "navagrantha->nagarjuna-institute",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.75,
+          "reason": "The Nagarjuna Institute in Kathmandu is known to collaborate on preserving/digitising Navagrantha manuscripts, so the corpus→institution 'preserves' direction is appropriate, though 'digitises' might be more precise.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "The direction FROM->TO appropriately indicates that the Nagarjuna Institute is preserving the Nine Dharmas manuscript through digitization, supported by the stated basis.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The Nagarjuna Institute in Kathmandu holds and preserves manuscript collections related to the Nepalese Navagrantha, supported by digitization and preservation efforts (such as the Digital Sanskrit Buddhist Canon project).",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.8,
+          "reason": "The basis describes the Nagarjuna Institute only digitising the Nine Dharmas manuscripts, which supports a 'digitises' link (NIBS as project), not 'preserves' from the Nepalese Navagrantha corpus to NIBS, and the direction is inverted for a digitisation relation.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    },
+    {
+      "link": "navagrantha->ngmpp",
+      "judgements": {
+        "claude": {
+          "verdict": "accept",
+          "confidence": 0.85,
+          "reason": "NGMPP microfilmed major Nepalese manuscript collections including Navagrantha texts, so the later project preserves (via microfilm) the earlier corpus, matching the relation direction and kind.",
+          "model": "claude-opus-4-7"
+        },
+        "gpt": {
+          "verdict": "accept",
+          "confidence": 0.9,
+          "reason": "The direction of preservation from the Nepalese Navagrantha to the NGMPP aligns with the stated basis indicating the preservation of the manuscript.",
+          "model": "gpt-4o-mini"
+        },
+        "gemini": {
+          "verdict": "accept",
+          "confidence": 1.0,
+          "reason": "The NGMPP microfilmed and preserved manuscripts of the Nepalese Navagrantha, making 'preserves' the correct relation from the corpus/tradition to the preservation project.",
+          "model": "gemini-2.5-flash"
+        },
+        "deepseek": {
+          "verdict": "reject",
+          "confidence": 0.72,
+          "reason": "The direction is inverted: the Navagrantha corpus is what is preserved, and the NGMPP (1970–2002) microfilmed manuscripts of it, so the relation should run from NGMPP to the Navagrantha, not the reverse.",
+          "model": "deepseek-chat"
+        }
+      },
+      "unanimous_accept": false,
+      "any_reject": true
+    }
+  ]
+}
