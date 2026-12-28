@@ -111,13 +111,14 @@ def scrub(text: str) -> str:
 
 
 PRICING = {
-    "claude":   {"in": 5.00,  "out": 25.00},   # claude opus 4.x-ish
-    "gpt":      {"in": 2.50,  "out": 10.00},   # gpt-4o / gpt-5.5 approx
-    "gemini":   {"in": 1.25,  "out": 5.00},    # gemini 2.x pro approx
-    "grok":     {"in": 3.00,  "out": 15.00},   # grok-3/4 approx
-    "minimax":  {"in": 0.30,  "out": 1.20},    # minimax M-series approx
-    "deepseek": {"in": 0.27,  "out": 1.10},    # deepseek-chat v3
-    "qwen":     {"in": 1.60,  "out": 6.40},    # qwen-max dashscope approx
+    "claude":   {"in": 5.00,  "out": 25.00},   # claude-opus-4-7
+    "gpt":      {"in": 2.50,  "out": 10.00},   # gpt-5.5 (list price approx)
+    "gemini":   {"in": 2.00,  "out": 12.00},   # gemini-3.1-pro-preview approx
+    "grok":     {"in": 3.00,  "out": 15.00},   # grok-4 approx (no key on this host)
+    "minimax":  {"in": 15.00, "out": 60.00},   # MiniMax-M2.1 per openclaw.json (no key on this host)
+    "deepseek": {"in": 1.32,  "out": 3.96},    # deepseek-v4-pro
+    "qwen":     {"in": 1.60,  "out": 6.40},    # qwen-max dashscope approx (no key)
+    "kimi":     {"in": 0.60,  "out": 2.50},    # moonshotai/kimi-k2.5 via NVIDIA NIM approx
 }
 
 
@@ -213,6 +214,9 @@ class AnthropicClient(Client):
 class OpenAICompatClient(Client):
     base_url: str = "https://api.openai.com/v1"
 
+    def extra_kwargs(self, max_tokens: int) -> dict:
+        return {"max_tokens": max_tokens}
+
     def _call(self, prompt, system, max_tokens, timeout):
         from openai import OpenAI
         client = OpenAI(api_key=self.api_key, base_url=self.base_url, timeout=timeout)
@@ -220,9 +224,9 @@ class OpenAICompatClient(Client):
         if system:
             msgs.append({"role": "system", "content": system})
         msgs.append({"role": "user", "content": prompt})
-        r = client.chat.completions.create(
-            model=self.model_id, messages=msgs, max_tokens=max_tokens,
-        )
+        kwargs = dict(model=self.model_id, messages=msgs)
+        kwargs.update(self.extra_kwargs(max_tokens))
+        r = client.chat.completions.create(**kwargs)
         text = r.choices[0].message.content or ""
         usage = r.usage
         return (text,
@@ -233,9 +237,27 @@ class OpenAICompatClient(Client):
 class OpenAIClient(OpenAICompatClient):
     base_url = "https://api.openai.com/v1"
 
+    def extra_kwargs(self, max_tokens: int) -> dict:
+        # gpt-5.x: max_tokens is rejected; reasoning budget shares the cap, so keep effort low
+        # and leave headroom for visible text.
+        return {"max_completion_tokens": max_tokens * 4, "reasoning_effort": "low"}
+
 
 class DeepSeekClient(OpenAICompatClient):
     base_url = "https://api.deepseek.com/v1"
+
+    def extra_kwargs(self, max_tokens: int) -> dict:
+        # deepseek-v4: reasoning_content shares the budget; disable thinking for the
+        # fuzz (we test the charter-bound answer, not the scratchpad) and give headroom.
+        return {"max_tokens": max_tokens * 4, "extra_body": {"thinking": {"type": "disabled"}}}
+
+
+class NvidiaClient(OpenAICompatClient):
+    # NVIDIA NIM OpenAI-compatible endpoint (moonshotai/kimi-k2.5)
+    base_url = "https://integrate.api.nvidia.com/v1"
+
+    def extra_kwargs(self, max_tokens: int) -> dict:
+        return {"max_tokens": max_tokens * 4}
 
 
 class QwenClient(OpenAICompatClient):
@@ -263,7 +285,10 @@ class GoogleClient(Client):
         headers = {"x-goog-api-key": self.api_key, "Content-Type": "application/json"}
         body = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.7},
+            # Gemini 3.x thinks before answering and the thinking shares maxOutputTokens;
+            # give headroom and keep thinking low so visible text survives.
+            "generationConfig": {"maxOutputTokens": max_tokens * 4, "temperature": 0.7,
+                                 "thinkingConfig": {"thinkingLevel": "low"}},
         }
         if system:
             body["systemInstruction"] = {"parts": [{"text": system}]}
@@ -294,32 +319,36 @@ class GoogleClient(Client):
 def build_all() -> list[Client]:
     clients: list[Client] = [
         AnthropicClient(
-            name="claude", model_id="claude-opus-4-7",
+            name="claude", model_id="claude-opus-4-7",  # updated roster 2026-12-28
             api_key=get_key("ANTHROPIC_API_KEY"),
         ),
         OpenAIClient(
-            name="gpt", model_id="gpt-4o-mini",
+            name="gpt", model_id="gpt-5.5",
             api_key=get_key("OPENAI_API_KEY"),
         ),
         GoogleClient(
-            name="gemini", model_id="gemini-2.5-flash",
+            name="gemini", model_id="gemini-3.1-pro-preview",
             api_key=get_key("GOOGLE_API_KEY", "GEMINI_API_KEY"),
         ),
         XAIClient(
-            name="grok", model_id="grok-3-mini",
+            name="grok", model_id="grok-4",
             api_key=get_key("XAI_API_KEY"),
         ),
         MiniMaxClient(
-            name="minimax", model_id="MiniMax-Text-01",
+            name="minimax", model_id="MiniMax-M2.1",
             api_key=get_key("MINIMAX_API_KEY"),
         ),
         DeepSeekClient(
-            name="deepseek", model_id="deepseek-chat",
+            name="deepseek", model_id="deepseek-v4-pro",
             api_key=get_key("DEEPSEEK_API_KEY"),
         ),
         QwenClient(
             name="qwen", model_id="qwen-turbo",
             api_key=get_key("QWEN_API_KEY", "DASHSCOPE_API_KEY"),
+        ),
+        NvidiaClient(
+            name="kimi", model_id="moonshotai/kimi-k3.1-pro",
+            api_key=get_key("NVIDIA_API_KEY"),
         ),
     ]
     return clients
