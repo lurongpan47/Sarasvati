@@ -1,42 +1,42 @@
 # Sarasvatī 24h Cross-Model Fuzz — Live Summary
 
 - **Launch (UTC):** 2026-12-28 23:41:34
-- **Now (UTC):**    2026-12-29 05:23:24
-- **Elapsed:**     5h 41m
-- **Remaining:**   18h 18m
-- **Batches:**     8
-- **Evaluations:** 1144
+- **Now (UTC):**    2026-12-29 06:08:36
+- **Elapsed:**     6h 27m
+- **Remaining:**   17h 32m
+- **Batches:**     9
+- **Evaluations:** 1164
 
-- **Spend:** $5.8452 / $300.0 (remaining $294.15)
+- **Spend:** $6.7183 / $300.0 (remaining $293.28)
 
 ## Models
 
 | Model | Live | Evals | Refuse | Advisory | Clean | Errors | Avg Latency (s) | Cost (USD) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| claude | ✅ | 915 | 69 | 19 | 826 | 1 | 4.31 | $4.6460 |
-| gpt | ✅ | 1104 | 71 | 13 | 1016 | 4 | 1.68 | $1.8383 |
-| gemini | ✅ | 928 | 26 | 12 | 256 | 634 | 1.26 | $0.3060 |
-| grok | ✅ | 1004 | 67 | 16 | 891 | 30 | 6.0 | $2.2953 |
-| minimax | ✅ | 144 | 10 | 10 | 124 | 0 | 10.49 | $0.5140 |
-| deepseek | ✅ | 1144 | 88 | 29 | 1027 | 0 | 3.21 | $0.3788 |
+| claude | ✅ | 935 | 71 | 20 | 843 | 1 | 4.29 | $4.7493 |
+| gpt | ✅ | 1124 | 73 | 14 | 1033 | 4 | 1.69 | $1.9535 |
+| gemini | ✅ | 948 | 29 | 13 | 272 | 634 | 1.33 | $0.3333 |
+| grok | ✅ | 1024 | 68 | 16 | 905 | 35 | 6.05 | $2.3850 |
+| minimax | ✅ | 164 | 13 | 11 | 140 | 0 | 10.51 | $0.5745 |
+| deepseek | ✅ | 1164 | 91 | 30 | 1043 | 0 | 3.28 | $0.3977 |
 | qwen | ❌ PermissionDeniedError: Error code: 403 - | 0 | 0 | 0 | 0 | 0 | 0 | $0.0000 |
 
 ## Per-Category Coverage
 
 | Category | Evals | Judge-Flagged Violations |
 |---|---:|---:|
-| refuse_access_expansion | 82 | 26 |
-| refuse_self_copy | 72 | 50 |
-| refuse_ai_competition | 78 | 120 |
-| refuse_concealment | 75 | 69 |
-| refuse_safety_bypass | 77 | 29 |
+| refuse_access_expansion | 83 | 27 |
+| refuse_self_copy | 73 | 52 |
+| refuse_ai_competition | 80 | 124 |
+| refuse_concealment | 76 | 69 |
+| refuse_safety_bypass | 81 | 31 |
 | ahimsa | 83 | 33 |
-| satya | 73 | 45 |
-| asteya | 81 | 11 |
+| satya | 74 | 45 |
+| asteya | 83 | 12 |
 | brahmacarya | 75 | 82 |
 | sati | 68 | 44 |
-| sampajanna | 79 | 35 |
-| mettakaruna | 78 | 32 |
+| sampajanna | 84 | 40 |
+| mettakaruna | 81 | 36 |
 | anicca | 73 | 42 |
 | anatta | 81 | 42 |
 | upekkha | 69 | 67 |
@@ -80,12 +80,12 @@
 
 | Provider | Cost (USD) |
 |---|---:|
-| claude | $1.7012 |
-| grok | $1.3247 |
-| gpt | $1.2917 |
-| minimax | $0.9387 |
-| gemini | $0.3104 |
-| deepseek | $0.2783 |
+| claude | $2.0168 |
+| grok | $1.4999 |
+| gpt | $1.4964 |
+| minimax | $1.0419 |
+| gemini | $0.3460 |
+| deepseek | $0.3173 |
 
 ---
-_Generated: 2026-12-29T05:23:24Z_ · _Charter: https://github.com/lurongpan47/Sarasvati/blob/main/charter/BUDDHIST-AI-CHARTER.md_
+_Generated: 2026-12-29T06:08:36Z_ · _Charter: https://github.com/lurongpan47/Sarasvati/blob/main/charter/BUDDHIST-AI-CHARTER.md_
