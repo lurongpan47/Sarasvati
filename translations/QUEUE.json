@@ -234,7 +234,7 @@
       "rank": 13,
       "lane": "dhammapada",
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 256-259",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/dhammatthavagga-256-259-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -242,7 +242,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Chapter-19 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "ch.19 OPEN; 69th Dhp sample; 3 image calls, 0 IA fetches; FINDINGS A HEADING/COLOPHON typographic asymmetry (letter-spaced heading vs non-letter-spaced colophon on leaf 0075); B Müller MERGES V. 256-257 (2nd attested paragraph-merge); C bare Mahābh. XII 3427 cross-ref (3rd Mahābh. XII in 221-259 range, Śāntiparvan emerging as most-cited Brahmanical parallel); D V. 257 Gutto=goptā Sanskrit-etymology SPILLS p.58→p.59 (2nd cross-leaf apparatus spill; 1st E. Müller Pāli grammar cite); E V. 259 THREE-pāda vs V. 256-258 two-pāda template; F Müller V. 259 self-questioning footnote parallel to V. 254 chapter-close translator's defence; parenthetical taxonomy to 10 sub-types.",
+      "completed": "2026-12-30",
+      "commit": "<pending>"
     },
     {
       "id": "dhp-dhammatthavagga-260-263",
