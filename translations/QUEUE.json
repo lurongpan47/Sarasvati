@@ -144,7 +144,7 @@
       "rank": 7,
       "lane": "dhammapada",
       "title": "Dhammapada Malavagga (ch. 18) V. 235-238",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/malavagga-235-238-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -152,7 +152,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Chapter-18 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Chapter-18 OPEN event. Added 2026-12-30 01:05 UTC under Pan's 加速完成项目. // DONE 2026-12-30 first-dispatch, 4 image calls, 4 fresh IA fetches ALL successful (closes 233-234 URL-form 404: short-prefix inner-zip form with curl -L is the right form). Findings: (A) PĀLI ch-18 heading `18. Malavagga.` verbatim + HEADING/COLOPHON NAME-CASE ASYMMETRY (heading -a, colophon -o); (B) LATIN ch-18 heading `Cap. 18.` minimalist — `Cap. N.` convention attested across chapters 16, 17, 18; (C) MÜLLER CHAPTER XVIII. / IMPURITY. standard SBE X form; (D) SAMPLES SECOND Fausbøll-plate printer's error V. 236 Latin `fao` for `fac` (confirmed by V. 238 correct `Tu fac tibi insulam`); plus BINARY APPARATUS TYPOLOGY confirmed (MS-variant vs LEXICAL LEMMA); PAIRED-REFRAIN quartet architecture with POSITIVE→NEGATIVE closing-shift V. 236→V. 238. Chinese T210 ch.26 deferred as standing.",
+      "completed": "2026-12-30",
+      "commit": "<pending>"
     },
     {
       "id": "dhp-malavagga-239-242",
