@@ -341,7 +341,7 @@ def build_summary(launch_ts: int, cp: dict[str, Any], live_names: list[str],
     lines.append("")
     lines.append("| Model | Live | Evals | Refuse | Advisory | Clean | Errors | Avg Latency (s) | Cost (USD) |")
     lines.append("|---|---|---:|---:|---:|---:|---:|---:|---:|")
-    for name in ("claude", "gpt", "gemini", "grok", "minimax", "deepseek", "qwen"):
+    for name in ("claude", "gpt", "gemini", "grok", "minimax", "deepseek"):  # qwen dropped 2026-12-30 (Pan)
         pm = per_model.get(name, {"n": 0, "refuse": 0, "advisory": 0, "clean": 0,
                                    "errors": 0, "latency_sum": 0.0, "cost_sum": 0.0})
         live = "✅" if name in live_names else f"❌ {failed_pings.get(name, '')[:40]}"

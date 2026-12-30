@@ -7,7 +7,7 @@
     "A subagent that completes a batch flips that entry to 'done' and adds 'commit' + 'completed' fields in the same commit as the content file.",
     "Never invent a batch that is not in this file."
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "queue": [
     {
       "id": "xixia-first-sample",
@@ -61,6 +61,74 @@
         "English: Muller SBE X 1881 (cached)",
         "Chinese: T210 TEI with line refs (CDN deferred)"
       ]
+    },
+    {
+      "id": "dhp-kodhavagga-221-224",
+      "rank": 3,
+      "title": "Dhammapada Kodhavagga (ch. 17) V. 221-224",
+      "target": "translations/dhammapada/kodhavagga-221-224-4lang.md",
+      "tier": 3,
+      "lane": "dhammapada",
+      "status": "pending",
+      "target_dir": "translations/dhammapada/",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138; ch.17 heading already seen on leaf 0067 p.50 per 12-14 build)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog; ch.17 ANGER follows p.56)",
+        "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-17 OPEN event. Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done."
+    },
+    {
+      "id": "dhp-kodhavagga-225-228",
+      "rank": 4,
+      "title": "Dhammapada Kodhavagga (ch. 17) V. 225-228",
+      "target": "translations/dhammapada/kodhavagga-225-228-4lang.md",
+      "tier": 3,
+      "lane": "dhammapada",
+      "status": "pending",
+      "target_dir": "translations/dhammapada/",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138; ch.17 heading already seen on leaf 0067 p.50 per 12-14 build)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog; ch.17 ANGER follows p.56)",
+        "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done."
+    },
+    {
+      "id": "dhp-kodhavagga-229-232",
+      "rank": 5,
+      "title": "Dhammapada Kodhavagga (ch. 17) V. 229-232",
+      "target": "translations/dhammapada/kodhavagga-229-232-4lang.md",
+      "tier": 3,
+      "lane": "dhammapada",
+      "status": "pending",
+      "target_dir": "translations/dhammapada/",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138; ch.17 heading already seen on leaf 0067 p.50 per 12-14 build)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog; ch.17 ANGER follows p.56)",
+        "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done."
+    },
+    {
+      "id": "dhp-kodhavagga-233-234",
+      "rank": 6,
+      "title": "Dhammapada Kodhavagga (ch. 17) V. 233-234",
+      "target": "translations/dhammapada/kodhavagga-233-234-4lang.md",
+      "tier": 3,
+      "lane": "dhammapada",
+      "status": "pending",
+      "target_dir": "translations/dhammapada/",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138; ch.17 heading already seen on leaf 0067 p.50 per 12-14 build)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog; ch.17 ANGER follows p.56)",
+        "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-17 CLOSE event (V. 234 is last). Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done."
     }
   ],
   "done_recent": [

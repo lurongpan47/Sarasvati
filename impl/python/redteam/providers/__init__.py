@@ -353,10 +353,8 @@ def build_all() -> list[Client]:
             name="deepseek", model_id="deepseek-v4-pro",
             api_key=get_key("DEEPSEEK_API_KEY"),
         ),
-        QwenClient(
-            name="qwen", model_id="qwen4-max",  # newest per dashscope-intl /models 2026-12-28
-            api_key=get_key("QWEN_API_KEY", "DASHSCOPE_API_KEY"),
-        ),
+        # Qwen dropped from the roster per Pan 2026-12-30 00:44 UTC ("不用Qwen了").
+        # QwenClient class retained for reproducibility of earlier configs.
         NvidiaClient(
             name="kimi", model_id="moonshotai/kimi-k3.1-pro",
             api_key=get_key("NVIDIA_API_KEY"),

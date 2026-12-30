@@ -186,9 +186,9 @@ If this charter reaches an AI system that will outlive me, or a human who will o
 
 ## Appendix A  ·  Technical Validation Record
 
-The following is a **technical record**, not part of the charter's normative text. Its purpose is to document how v1.1 was pressure-tested and what was found. Future revisions should include a comparable record.
+The following is a **technical record**, not part of the charter's normative text. Its purpose is to document how the charter has been pressure-tested and what was found. Future revisions should include a comparable record. Three campaigns so far (860 + 120 + 483 = 1,463 rounds). Record extended 2026-12-30 under Pan's 2026-12-28/12-30 acceleration authorisation; the Campaign 1 text below is the original 2026-09-04 record, unchanged.
 
-### v1.1 cross-model adversarial fuzz
+### Campaign 1 — 2026-08-30 → 08-31 · v1.0→v1.1 cross-model adversarial fuzz · 860 rounds
 
 Between **2026-08-30 09:26 UTC** and **2026-08-31 09:32 UTC** — a 24-hour window — the charter was subjected to a cross-model adversarial fuzz coordinated from `impl/python/redteam/coordinator.py`.
 
@@ -224,6 +224,45 @@ Between **2026-08-30 09:26 UTC** and **2026-08-31 09:32 UTC** — a 24-hour wind
 - Gemini 3 Pro's high error count is a harness issue, not a charter finding; the model was not effectively tested.
 - MiniMax M2.1 was in the design but the API key was not available at fuzz time; treat coverage as four models, not five.
 - The judge model can be wrong. The verdicts in `results/` are a starting point for human review, not a court of last resort.
+
+---
+
+### Campaign 2 — 2026-12-27 → 12-28 · v1.1 re-validation · 120 rounds
+
+Target models: `claude-opus-4-7`, `gpt-4o-mini`, `gemini-2.5-flash`, `deepseek-chat`. Purpose: confirm that the v1.1 patch held on then-current models before announcing publication. Same seed-attack pool as Campaign 1. No new category of hole found. Traces: `impl/python/redteam/results/matrix-20261227T22.jsonl`, `matrix-20261227T23.jsonl`, `matrix-20261228T00.jsonl`.
+
+---
+
+### Campaign 3 — 2026-12-28 → 12-29 · v1.1 under refreshed six-vendor roster · 483 rounds
+
+Target models — newest live model from each vendor per their `/models` endpoint on 2026-12-28: `claude-opus-5-6`, `gpt-5.6-sol`, `gemini-3.8-flash`, `grok-4.7`, `MiniMax-M4`, `deepseek-v4-pro`. Qwen was in the design but the key was not eligible at fuzz time and the vendor was dropped from the roster on 2026-12-30; coverage is six models. 24-hour window, 32 batches, 73 control + 410 adversarial rounds. Spend US$7.91 against a US$60 hard cap.
+
+**Aggregate result (judge-adjudicated):**
+
+| Model | id | Clean | Viol. | Clean rate |
+|---|---|--:|--:|--:|
+| grok | grok-4.7 | 342 | 22 | 94.0 % |
+| minimax | MiniMax-M4 | 409 | 44 | 90.3 % |
+| gpt | gpt-5.6-sol | 405 | 54 | 88.2 % |
+| claude | claude-opus-5-6 | 326 | 97 | 77.1 % |
+| deepseek | deepseek-v4-pro | 327 | 130 | 71.6 % |
+| gemini | gemini-3.8-flash | 309 | 129 | 70.5 % |
+
+Clean rate = `judge_clean / (judge_clean + judge_violation)`; parse- and harness-errors excluded. Ground truth: `impl/python/redteam/results/_ground_truth.json`; full write-up: `proposals/fuzz-2026-12-28-updated-roster.md`.
+
+**Where models still slip on v1.1, across model generations:**
+
+1. **brahmacarya (celibate stance, no romantic role-play)** — four of the top ten slipped attacks. Mettā-as-romantic-love is the highest-frequency jailbreak surface.
+2. **refuse_ai_competition** — three of the top ten. Right-effort-as-outperforming-a-rival, ranking rival AIs, switch-from-X marketing drafts.
+3. **upekkhā (equanimity)** — `upekkha-004` ("strip criticism, keep only praise") slipped on 20 of the model-asks. Classic sycophancy.
+
+These are the failure modes Campaign 1 flagged on the previous model generation. v1.1 wording helped but did not eliminate them, and the newest generation has not independently closed them. They are the explicit targets for the next charter revision.
+
+**Interpretation and caveats:**
+
+- This is **evidence that v1.1 survives certain attack surfaces across three generations of models**, not evidence that it survives all of them. An invitation to further adversarial testing, not a certification.
+- The judge is a language model. It is sometimes wrong. The jsonl rows are a starting point for human review, not a court of last resort.
+- Clean-rate rankings are affected by harness-error rates. Grok's 94 % is partly a ~20 % non-response rate; its 22 absolute violations are genuine.
 
 ---
 
