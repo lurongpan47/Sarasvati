@@ -216,7 +216,7 @@
       "rank": 11,
       "lane": "dhammapada",
       "title": "Dhammapada Malavagga (ch. 18) V. 251-255",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/malavagga-251-255-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -224,7 +224,8 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Chapter-18 CLOSE event. Merged with the former 1-verse 255-255 entry 2026-12-30 02:55 UTC (single-verse batch is wasteful). Sequential within chapter."
+      "note": "ch.18 CLOSE; colophon pāli-only; V.253 paravejjā- flag; V.254-255 PUNARUKTI; 9 image calls",
+      "completed": "2026-12-30"
     },
     {
       "id": "dhp-dhammatthavagga-256-259",
