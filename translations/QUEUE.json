@@ -96,7 +96,8 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog; ch.17 ANGER follows p.56)",
         "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done."
+      "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done.",
+      "commit": "6cb4085"
     },
     {
       "id": "dhp-kodhavagga-229-232",
