@@ -88,7 +88,7 @@
       "target": "translations/dhammapada/kodhavagga-225-228-4lang.md",
       "tier": 3,
       "lane": "dhammapada",
-      "status": "pending",
+      "status": "done",
       "target_dir": "translations/dhammapada/",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -97,7 +97,8 @@
         "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
       ],
       "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done.",
-      "commit": "6cb4085"
+      "commit": "6cb4085",
+      "completed": "2026-12-30"
     },
     {
       "id": "dhp-kodhavagga-229-232",
