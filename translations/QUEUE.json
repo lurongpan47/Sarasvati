@@ -225,7 +225,8 @@
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
       "note": "ch.18 CLOSE; colophon pāli-only; V.253 paravejjā- flag; V.254-255 PUNARUKTI; 9 image calls",
-      "completed": "2026-12-30"
+      "completed": "2026-12-30",
+      "commit": "5e1de97"
     },
     {
       "id": "dhp-dhammatthavagga-256-259",
