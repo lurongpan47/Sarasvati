@@ -162,7 +162,7 @@
       "rank": 8,
       "lane": "dhammapada",
       "title": "Dhammapada Malavagga (ch. 18) V. 239-242",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/malavagga-239-242-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -170,7 +170,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "65th Dhp sample. CHAPTER-18 BODY-CONT (post-opener). First-dispatch success. 4 image calls, 0 IA fetches (all leaves cached from 12-30 01:50 chapter-opener build). 5 NEW FINDINGS: (A) chapter-18 structural pivot at V. 239 w/o typographic marker; (B) cross-editor Suttanipāta v. 962 convergence on V. 239 + SAMPLES' FIRST explicit Chinese T784 cross-reference via Beal Catena; (C) V. 240 Pāli 4-short-line metrical anomaly; (D) leaf-0072 plate-blemish inventory now 7 discrete observations incl. V. 240 Latin `modum.`→`modum,` battered-comma + V. 241 `oeconomia` non-ligature; (E) `D h o n a` lexical-defeat lemma as SAMPLES' NEW FOURTH apparatus-entry-type.",
+      "completed": "2026-12-30",
+      "commit": "519e3c325650"
     },
     {
       "id": "dhp-malavagga-243-246",
