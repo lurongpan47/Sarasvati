@@ -208,7 +208,7 @@
       ],
       "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. Built 2026-12-30 ~02:45 UTC by sarasvati-t3-malavagga-247-250-retry subagent (first dispatch died silent; retry succeeded first-dispatch), 4 image calls, 0 IA fetches, 6 findings: V. 246-247 five-precepts cluster CLOSES at V. 247, V. 247 Fausbøll Latin Pāli-loanword preservation (suram/merayum/potus inebriantes), apparatus TYPE-7 MSS.&Editions collective-consensus-against-text on V. 248 (typology now 7 types), aṭṭhakathā-embedded sub-type with Sanskrit-comparative query on V. 249 (Maṁku⸗S.manyu?), V. 249-250 punarukti couplet (chapter 3rd paired-verse structure), SAMPLES FIRST Mahābhārata cross-tradition cross-reference in Dhp footnote (Müller V. 248).",
       "completed": "2026-12-30",
-      "commit": "TBC"
+      "commit": "16342acec4bcf50560d88e33f0e34c1f7a719bb8"
     },
     {
       "id": "dhp-malavagga-251-254",
