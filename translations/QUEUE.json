@@ -131,6 +131,838 @@
         "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
       ],
       "note": "Chapter-17 CLOSE event (V. 234 is last). Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done."
+    },
+    {
+      "id": "dhp-malavagga-235-238",
+      "tier": 3,
+      "rank": 7,
+      "lane": "dhammapada",
+      "title": "Dhammapada Malavagga (ch. 18) V. 235-238",
+      "status": "pending",
+      "target": "translations/dhammapada/malavagga-235-238-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-18 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-malavagga-239-242",
+      "tier": 3,
+      "rank": 8,
+      "lane": "dhammapada",
+      "title": "Dhammapada Malavagga (ch. 18) V. 239-242",
+      "status": "pending",
+      "target": "translations/dhammapada/malavagga-239-242-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-malavagga-243-246",
+      "tier": 3,
+      "rank": 9,
+      "lane": "dhammapada",
+      "title": "Dhammapada Malavagga (ch. 18) V. 243-246",
+      "status": "pending",
+      "target": "translations/dhammapada/malavagga-243-246-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-malavagga-247-250",
+      "tier": 3,
+      "rank": 10,
+      "lane": "dhammapada",
+      "title": "Dhammapada Malavagga (ch. 18) V. 247-250",
+      "status": "pending",
+      "target": "translations/dhammapada/malavagga-247-250-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-malavagga-251-254",
+      "tier": 3,
+      "rank": 11,
+      "lane": "dhammapada",
+      "title": "Dhammapada Malavagga (ch. 18) V. 251-254",
+      "status": "pending",
+      "target": "translations/dhammapada/malavagga-251-254-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-malavagga-255-255",
+      "tier": 3,
+      "rank": 12,
+      "lane": "dhammapada",
+      "title": "Dhammapada Malavagga (ch. 18) V. 255-255",
+      "status": "pending",
+      "target": "translations/dhammapada/malavagga-255-255-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-18 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-dhammatthavagga-256-259",
+      "tier": 3,
+      "rank": 13,
+      "lane": "dhammapada",
+      "title": "Dhammapada Dhammatthavagga (ch. 19) V. 256-259",
+      "status": "pending",
+      "target": "translations/dhammapada/dhammatthavagga-256-259-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-19 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-dhammatthavagga-260-263",
+      "tier": 3,
+      "rank": 14,
+      "lane": "dhammapada",
+      "title": "Dhammapada Dhammatthavagga (ch. 19) V. 260-263",
+      "status": "pending",
+      "target": "translations/dhammapada/dhammatthavagga-260-263-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-dhammatthavagga-264-267",
+      "tier": 3,
+      "rank": 15,
+      "lane": "dhammapada",
+      "title": "Dhammapada Dhammatthavagga (ch. 19) V. 264-267",
+      "status": "pending",
+      "target": "translations/dhammapada/dhammatthavagga-264-267-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-dhammatthavagga-268-271",
+      "tier": 3,
+      "rank": 16,
+      "lane": "dhammapada",
+      "title": "Dhammapada Dhammatthavagga (ch. 19) V. 268-271",
+      "status": "pending",
+      "target": "translations/dhammapada/dhammatthavagga-268-271-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-dhammatthavagga-272-272",
+      "tier": 3,
+      "rank": 17,
+      "lane": "dhammapada",
+      "title": "Dhammapada Dhammatthavagga (ch. 19) V. 272-272",
+      "status": "pending",
+      "target": "translations/dhammapada/dhammatthavagga-272-272-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-19 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-maggavagga-273-276",
+      "tier": 3,
+      "rank": 18,
+      "lane": "dhammapada",
+      "title": "Dhammapada Maggavagga (ch. 20) V. 273-276",
+      "status": "pending",
+      "target": "translations/dhammapada/maggavagga-273-276-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-20 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-maggavagga-277-280",
+      "tier": 3,
+      "rank": 19,
+      "lane": "dhammapada",
+      "title": "Dhammapada Maggavagga (ch. 20) V. 277-280",
+      "status": "pending",
+      "target": "translations/dhammapada/maggavagga-277-280-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-maggavagga-281-284",
+      "tier": 3,
+      "rank": 20,
+      "lane": "dhammapada",
+      "title": "Dhammapada Maggavagga (ch. 20) V. 281-284",
+      "status": "pending",
+      "target": "translations/dhammapada/maggavagga-281-284-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-maggavagga-285-288",
+      "tier": 3,
+      "rank": 21,
+      "lane": "dhammapada",
+      "title": "Dhammapada Maggavagga (ch. 20) V. 285-288",
+      "status": "pending",
+      "target": "translations/dhammapada/maggavagga-285-288-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-maggavagga-289-289",
+      "tier": 3,
+      "rank": 22,
+      "lane": "dhammapada",
+      "title": "Dhammapada Maggavagga (ch. 20) V. 289-289",
+      "status": "pending",
+      "target": "translations/dhammapada/maggavagga-289-289-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-20 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-pakinnakavagga-290-293",
+      "tier": 3,
+      "rank": 23,
+      "lane": "dhammapada",
+      "title": "Dhammapada Pakinnakavagga (ch. 21) V. 290-293",
+      "status": "pending",
+      "target": "translations/dhammapada/pakinnakavagga-290-293-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-21 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-pakinnakavagga-294-297",
+      "tier": 3,
+      "rank": 24,
+      "lane": "dhammapada",
+      "title": "Dhammapada Pakinnakavagga (ch. 21) V. 294-297",
+      "status": "pending",
+      "target": "translations/dhammapada/pakinnakavagga-294-297-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-pakinnakavagga-298-301",
+      "tier": 3,
+      "rank": 25,
+      "lane": "dhammapada",
+      "title": "Dhammapada Pakinnakavagga (ch. 21) V. 298-301",
+      "status": "pending",
+      "target": "translations/dhammapada/pakinnakavagga-298-301-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-pakinnakavagga-302-305",
+      "tier": 3,
+      "rank": 26,
+      "lane": "dhammapada",
+      "title": "Dhammapada Pakinnakavagga (ch. 21) V. 302-305",
+      "status": "pending",
+      "target": "translations/dhammapada/pakinnakavagga-302-305-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-21 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nirayavagga-306-309",
+      "tier": 3,
+      "rank": 27,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nirayavagga (ch. 22) V. 306-309",
+      "status": "pending",
+      "target": "translations/dhammapada/nirayavagga-306-309-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-22 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nirayavagga-310-313",
+      "tier": 3,
+      "rank": 28,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nirayavagga (ch. 22) V. 310-313",
+      "status": "pending",
+      "target": "translations/dhammapada/nirayavagga-310-313-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nirayavagga-314-317",
+      "tier": 3,
+      "rank": 29,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nirayavagga (ch. 22) V. 314-317",
+      "status": "pending",
+      "target": "translations/dhammapada/nirayavagga-314-317-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nirayavagga-318-319",
+      "tier": 3,
+      "rank": 30,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nirayavagga (ch. 22) V. 318-319",
+      "status": "pending",
+      "target": "translations/dhammapada/nirayavagga-318-319-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-22 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nagavagga-320-323",
+      "tier": 3,
+      "rank": 31,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nagavagga (ch. 23) V. 320-323",
+      "status": "pending",
+      "target": "translations/dhammapada/nagavagga-320-323-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-23 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nagavagga-324-327",
+      "tier": 3,
+      "rank": 32,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nagavagga (ch. 23) V. 324-327",
+      "status": "pending",
+      "target": "translations/dhammapada/nagavagga-324-327-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nagavagga-328-331",
+      "tier": 3,
+      "rank": 33,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nagavagga (ch. 23) V. 328-331",
+      "status": "pending",
+      "target": "translations/dhammapada/nagavagga-328-331-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-nagavagga-332-333",
+      "tier": 3,
+      "rank": 34,
+      "lane": "dhammapada",
+      "title": "Dhammapada Nagavagga (ch. 23) V. 332-333",
+      "status": "pending",
+      "target": "translations/dhammapada/nagavagga-332-333-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-23 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-tanhavagga-334-337",
+      "tier": 3,
+      "rank": 35,
+      "lane": "dhammapada",
+      "title": "Dhammapada Tanhavagga (ch. 24) V. 334-337",
+      "status": "pending",
+      "target": "translations/dhammapada/tanhavagga-334-337-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-24 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-tanhavagga-338-341",
+      "tier": 3,
+      "rank": 36,
+      "lane": "dhammapada",
+      "title": "Dhammapada Tanhavagga (ch. 24) V. 338-341",
+      "status": "pending",
+      "target": "translations/dhammapada/tanhavagga-338-341-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-tanhavagga-342-345",
+      "tier": 3,
+      "rank": 37,
+      "lane": "dhammapada",
+      "title": "Dhammapada Tanhavagga (ch. 24) V. 342-345",
+      "status": "pending",
+      "target": "translations/dhammapada/tanhavagga-342-345-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-tanhavagga-346-349",
+      "tier": 3,
+      "rank": 38,
+      "lane": "dhammapada",
+      "title": "Dhammapada Tanhavagga (ch. 24) V. 346-349",
+      "status": "pending",
+      "target": "translations/dhammapada/tanhavagga-346-349-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-tanhavagga-350-353",
+      "tier": 3,
+      "rank": 39,
+      "lane": "dhammapada",
+      "title": "Dhammapada Tanhavagga (ch. 24) V. 350-353",
+      "status": "pending",
+      "target": "translations/dhammapada/tanhavagga-350-353-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-tanhavagga-354-357",
+      "tier": 3,
+      "rank": 40,
+      "lane": "dhammapada",
+      "title": "Dhammapada Tanhavagga (ch. 24) V. 354-357",
+      "status": "pending",
+      "target": "translations/dhammapada/tanhavagga-354-357-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-tanhavagga-358-359",
+      "tier": 3,
+      "rank": 41,
+      "lane": "dhammapada",
+      "title": "Dhammapada Tanhavagga (ch. 24) V. 358-359",
+      "status": "pending",
+      "target": "translations/dhammapada/tanhavagga-358-359-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-24 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-bhikkhuvagga-360-363",
+      "tier": 3,
+      "rank": 42,
+      "lane": "dhammapada",
+      "title": "Dhammapada Bhikkhuvagga (ch. 25) V. 360-363",
+      "status": "pending",
+      "target": "translations/dhammapada/bhikkhuvagga-360-363-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-25 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-bhikkhuvagga-364-367",
+      "tier": 3,
+      "rank": 43,
+      "lane": "dhammapada",
+      "title": "Dhammapada Bhikkhuvagga (ch. 25) V. 364-367",
+      "status": "pending",
+      "target": "translations/dhammapada/bhikkhuvagga-364-367-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-bhikkhuvagga-368-371",
+      "tier": 3,
+      "rank": 44,
+      "lane": "dhammapada",
+      "title": "Dhammapada Bhikkhuvagga (ch. 25) V. 368-371",
+      "status": "pending",
+      "target": "translations/dhammapada/bhikkhuvagga-368-371-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-bhikkhuvagga-372-375",
+      "tier": 3,
+      "rank": 45,
+      "lane": "dhammapada",
+      "title": "Dhammapada Bhikkhuvagga (ch. 25) V. 372-375",
+      "status": "pending",
+      "target": "translations/dhammapada/bhikkhuvagga-372-375-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-bhikkhuvagga-376-379",
+      "tier": 3,
+      "rank": 46,
+      "lane": "dhammapada",
+      "title": "Dhammapada Bhikkhuvagga (ch. 25) V. 376-379",
+      "status": "pending",
+      "target": "translations/dhammapada/bhikkhuvagga-376-379-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-bhikkhuvagga-380-382",
+      "tier": 3,
+      "rank": 47,
+      "lane": "dhammapada",
+      "title": "Dhammapada Bhikkhuvagga (ch. 25) V. 380-382",
+      "status": "pending",
+      "target": "translations/dhammapada/bhikkhuvagga-380-382-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-25 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-383-386",
+      "tier": 3,
+      "rank": 48,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 383-386",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-383-386-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-26 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-387-390",
+      "tier": 3,
+      "rank": 49,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 387-390",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-387-390-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-391-394",
+      "tier": 3,
+      "rank": 50,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 391-394",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-391-394-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-395-398",
+      "tier": 3,
+      "rank": 51,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 395-398",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-395-398-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-399-402",
+      "tier": 3,
+      "rank": 52,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 399-402",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-399-402-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-403-406",
+      "tier": 3,
+      "rank": 53,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 403-406",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-403-406-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-407-410",
+      "tier": 3,
+      "rank": 54,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 407-410",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-407-410-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-411-414",
+      "tier": 3,
+      "rank": 55,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 411-414",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-411-414-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-415-418",
+      "tier": 3,
+      "rank": 56,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 415-418",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-415-418-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-419-422",
+      "tier": 3,
+      "rank": 57,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 419-422",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-419-422-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+    },
+    {
+      "id": "dhp-brahmanavagga-423-423",
+      "tier": 3,
+      "rank": 58,
+      "lane": "dhammapada",
+      "title": "Dhammapada Brahmanavagga (ch. 26) V. 423-423",
+      "status": "pending",
+      "target": "translations/dhammapada/brahmanavagga-423-423-4lang.md",
+      "scratch": ".scratch/dhp/",
+      "sources": [
+        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
+        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
+        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
+      ],
+      "note": "Chapter-26 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
     }
   ],
   "done_recent": [
