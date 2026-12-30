@@ -79,7 +79,7 @@
       ],
       "note": "Chapter-17 OPEN event. Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done. // DONE 2026-12-30 first-dispatch, 4 image calls, Pāli p.50 + Latin p.51 + Müller p.57-58 all attested; Chinese T210 ch.25 deferred as standing. Findings: VERTICAL-DENSE CHAPTER-STRADDLE LEAF (7 verses+colophon+heading on one Pāli leaf); APPARATUS-OVERFLOW ACROSS FACING PAGES (V.223-224 apparatus on Latin foot); CROSS-TRADITION SANSKRIT-PARALLEL CONVERGENCE on V.223 (Fausbøll+Müller both cite Mahābh. XII, 3550); FULL SANSKRIT TEXT inserted into Latin apparatus for V.222 (first in sample corpus).",
       "completed": "2026-12-30",
-      "commit": "<pending>"
+      "commit": "5aa5d7b"
     },
     {
       "id": "dhp-kodhavagga-225-228",
