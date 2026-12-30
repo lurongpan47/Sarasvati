@@ -180,7 +180,7 @@
       "rank": 9,
       "lane": "dhammapada",
       "title": "Dhammapada Malavagga (ch. 18) V. 243-246",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/malavagga-243-246-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -188,7 +188,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. Built 2026-12-30 ~02:30 UTC by sarasvati-t3-malavagga-243-246 subagent, 4 image calls, 2 IA fetches (leaves 0073+0074), 6 findings: V. 243 doctrinal climax + monastic address, V. 246-247 five-precepts cluster cross-editor convergence, new apparatus types 5 (reader-choice dual lemma V. 246) and 6 (external-bibliographic verse-range Kern V. 244-45), cross-leaf macron-only diacritic shift, V. 244-245 shameless-vs-modest quatrain-pair contrast.",
+      "completed": "2026-12-30",
+      "commit": "TBC"
     },
     {
       "id": "dhp-malavagga-247-250",
