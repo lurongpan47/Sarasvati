@@ -252,7 +252,7 @@
       "rank": 14,
       "lane": "dhammapada",
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 260-263",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/dhammatthavagga-260-263-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -260,7 +260,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "ch.19 BODY-CONTINUATION; 70th Dhp sample; 5 image calls, 0 IA fetches; FINDINGS A V. 260-261 WHOLE-ENTRY APPARATUS DISPLACEMENT from Pāli p.58 foot (exhausted by V.253-257) to Latin p.59 foot (new cross-leaf-spill sub-type beyond chapter-19 OPEN FINDING D mechanical mid-sentence spill); B letter-spaced lemma `A h i ṁ s ā, cfr. vv. 270. 300. 225.' on V.261 — THREE-VERSE cross-ref cluster mapping ahiṁsā across Kodhavagga V.225 + Dhp ch.19 V.270 + Pamādavagga V.300; C Müller V.260 `Old-in-vain' COINAGE in single-quotes-with-capital, SBE X typographic signal for cross-lingual coinage mimicking Pāli `moghajiṇṇo'; Latin converges via `frustra senescens'; D V.263 `Cfr. v. 250.' Malavagga cross-ref via shared uprooting-compound `samūhata' + MINI-CROSS-CHAPTER web (ch.18 V.250 ↔ ch.19 V.263); ROOT-UPROOTING TRIPLE compressed to BINARY by both Latin AND English (cross-editor convergent-simplification); E V.262 Latin SPLITS leaves 0076→0078 SKIPPING facing Pāli leaf 0077 (SECOND attested LATIN-SKIPS-FACING-PĀLI event after Malavagga V.246). Cross-editor divergences: V.261 Müller `love' vs Latin `mansuetudo' for `ahiṁsā' (Victorian-Christian emotive vs conservative negative-abstinence); V.263 Latin `respuens' PRESERVES vanta- metaphor while English `freed from' NEUTRALISES (Fausbøll internally inconsistent V.261 vs V.263; Müller internally consistent, both neutralised); V.262 `macchari' Latin `avarus' = retentive avarice vs Müller `greedy' = active grasping; `sādhurūpa' Latin `venustus' aesthetic-form vs Müller `respectable' social-recognition. Pāli-LOANWORD PRESERVATION on `theras' at V.260-261 Latin (joins sankhārā/dhammaṭṭha convention). Fausbøll editorial-decisions: V.260 text preserves LONGER `bhavati' against three-MS-consensus `hoti' (INVERSION of usual shortening-preference); V.261 text preserves UNUSUAL `thaviro' against three-MS-consensus standard `thero'; Burmese MS adds pronoun `so' at both V.260-261 (Burmese-tradition pronoun-supply signature). Latin parenthetical taxonomy extends to ELEVEN sub-types at V.260 (`(quidem)' PARTICLE-SUPPLYING parenthetical added). Leaf 0075 density equals Kodhavagga leaf 0069 RECORD (NINE verses + colophon + heading); leaf 0077 matches (ELEVEN verses + chapter-19 colophon).",
+      "completed": "2026-12-30",
+      "commit": "e47c997"
     },
     {
       "id": "dhp-dhammatthavagga-264-267",
