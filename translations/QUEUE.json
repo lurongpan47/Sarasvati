@@ -211,36 +211,20 @@
       "commit": "16342acec4bcf50560d88e33f0e34c1f7a719bb8"
     },
     {
-      "id": "dhp-malavagga-251-254",
+      "id": "dhp-malavagga-251-255",
       "tier": 3,
       "rank": 11,
       "lane": "dhammapada",
-      "title": "Dhammapada Malavagga (ch. 18) V. 251-254",
+      "title": "Dhammapada Malavagga (ch. 18) V. 251-255",
       "status": "pending",
-      "target": "translations/dhammapada/malavagga-251-254-4lang.md",
+      "target": "translations/dhammapada/malavagga-251-255-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
         "Pali: Fausboll 1900 (IA india.history.resource.112138)",
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
-    },
-    {
-      "id": "dhp-malavagga-255-255",
-      "tier": 3,
-      "rank": 12,
-      "lane": "dhammapada",
-      "title": "Dhammapada Malavagga (ch. 18) V. 255-255",
-      "status": "pending",
-      "target": "translations/dhammapada/malavagga-255-255-4lang.md",
-      "scratch": ".scratch/dhp/",
-      "sources": [
-        "Pali: Fausboll 1900 (IA india.history.resource.112138)",
-        "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
-        "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
-      ],
-      "note": "Chapter-18 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Chapter-18 CLOSE event. Merged with the former 1-verse 255-255 entry 2026-12-30 02:55 UTC (single-verse batch is wasteful). Sequential within chapter."
     },
     {
       "id": "dhp-dhammatthavagga-256-259",
