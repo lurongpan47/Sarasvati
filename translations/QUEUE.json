@@ -107,7 +107,7 @@
       "target": "translations/dhammapada/kodhavagga-229-232-4lang.md",
       "tier": 3,
       "lane": "dhammapada",
-      "status": "pending",
+      "status": "done",
       "target_dir": "translations/dhammapada/",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -115,7 +115,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog; ch.17 ANGER follows p.56)",
         "Chinese: T210 TEI with line refs (ch.25 忿怒品; CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done."
+      "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done. // DONE 2026-12-30 first-dispatch, 3 image calls (all three leaves on disk from 12-30 00:50/01:01 builds). Findings: PARAGRAPH-MERGING CROSS-TRADITION CONVERGENCE on V. 229-230 (Fausbøll Latin run-on + Müller combined `229, 230.` numeral); APPARATUS-CATCHWORD LEAF-SPILL `A n u v i j j a` at foot of p. 52 (first attested apparatus-side leaf-spill in sample corpus); FIFTH chapter-wide EDITORIAL-CONTRACTION SIGNATURE (V. 230 arhati vs MSS unanimous arahati); V. 231 EXPLICIT-CONSENSUS APPARATUS `so MSS. & Editions.`; Müller V. 230 footnote printer's typo `that` for `than`. Chinese T210 ch.25 deferred as standing.",
+      "completed": "2026-12-30",
+      "commit": "PENDING"
     },
     {
       "id": "dhp-kodhavagga-233-234",
