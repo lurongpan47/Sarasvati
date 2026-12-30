@@ -136,7 +136,7 @@
       ],
       "note": "Chapter-17 CLOSE event (V. 234 is last). Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done. // DONE 2026-12-30 first-dispatch, 3 image calls (all 3 target leaves on disk). CHAPTER-17 CLOSE. Findings: Pāli colophon `Kodhavaggo sattarasamo.` pixel-attested verbatim (spelled-out Pāli ordinal, matching chapter-16 `Piyavaggo soḷasamo.` pattern); LATIN-SIDE-NO-COLOPHON ASYMMETRY (Fausbøll Latin p. 53 closes chapter with only ornamental rule); SAMPLES' FIRST Fausbøll-plate PRINTER'S ERROR V. 233 Latin `menfis` for `mentis` (broken-type); 229-232 BUILD PROVENANCE CORRECTION — V. 230/V. 231 apparatus are on Latin p. 53 foot (not Pāli p. 52); apparatus-catchword SPILLS ACROSS parallel-edition fold (closes 229-232 FINDING B partial-attestation); FOUR-STANZA APPARATUS-SILENT chapter-close (V. 232-233-234 all apparatus-silent). Chapter-17 now pixel-complete end-to-end across 4 first-dispatch builds (15 image calls total). Malavagga chapter-18 opener NAMED-NOT-CARRIED (IA 404 on leaves 0071/0072, URL form mis-chosen). Chinese T210 ch.25 deferred as standing.",
       "completed": "2026-12-30",
-      "commit": "PENDING"
+      "commit": "3e77d66"
     },
     {
       "id": "dhp-malavagga-235-238",
