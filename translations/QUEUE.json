@@ -117,7 +117,7 @@
       ],
       "note": "Added 2026-12-30 00:50 UTC under Pan's '其他全速推进' (msg 357). Sequential: do not start this entry until the previous Kodhavagga entry is done. // DONE 2026-12-30 first-dispatch, 3 image calls (all three leaves on disk from 12-30 00:50/01:01 builds). Findings: PARAGRAPH-MERGING CROSS-TRADITION CONVERGENCE on V. 229-230 (Fausbøll Latin run-on + Müller combined `229, 230.` numeral); APPARATUS-CATCHWORD LEAF-SPILL `A n u v i j j a` at foot of p. 52 (first attested apparatus-side leaf-spill in sample corpus); FIFTH chapter-wide EDITORIAL-CONTRACTION SIGNATURE (V. 230 arhati vs MSS unanimous arahati); V. 231 EXPLICIT-CONSENSUS APPARATUS `so MSS. & Editions.`; Müller V. 230 footnote printer's typo `that` for `than`. Chinese T210 ch.25 deferred as standing.",
       "completed": "2026-12-30",
-      "commit": "PENDING"
+      "commit": "b64a873"
     },
     {
       "id": "dhp-kodhavagga-233-234",
