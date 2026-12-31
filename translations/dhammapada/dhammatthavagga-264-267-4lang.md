@@ -4,9 +4,9 @@
 
 ## Sources
 
-- **Pāli (Fausbøll 1900, Luzac)**: Internet Archive `india.history.resource.112138`, leaf `_0079.jp2` (printed p. 62, Pāli side — carries V. 264-267 bodies). Public domain. Cached PNG `.scratch/dhp/112138_0079.png`. Pixel-attested today.
-- **Fausbøll Latin (Fausbøll 1900, Luzac)**: same IA item, leaf `_0080.jp2` and/or `_0078.jp2` depending on Latin pagination (verified by pixel this session). Public domain.
-- **English (Müller SBE X 1881)**: Internet Archive `dhammapadaacoll00mlgoog`, tif `0125` + `0126` (printed p. 65 + p. 66 — carries V. 264+ English bodies). Public domain. Cached PNGs.
+- **Pāli (Fausbøll 1900, Luzac)**: Internet Archive `india.history.resource.112138`, leaf `_0077.jp2` (printed p. 60, Pāli side — carries V. 262-272, closing Dhammaṭṭhavagga with colophon `Dhammaṭṭhavaggo ekūnavīsatimo`; V. 264-267 attested with apparatus). Public domain. Cached PNG `.scratch/dhp/112138_0077.png`. Pixel-attested today (12:30 UTC subagent — initial probe of `_0079` revealed that leaf is p. 62 Maggavagga V. 273-283, not V. 264-267; correct Pāli leaf is `_0077` at p. 60).
+- **Fausbøll Latin (Fausbøll 1900, Luzac)**: same IA item, leaf `_0078.jp2` (printed p. 61, Latin side — continuous Latin prose for V. 263-272; Latin bodies of V. 264-267 attested). Public domain. Cached PNG `.scratch/dhp/112138_0078.png`. Pixel-attested today.
+- **English (Müller SBE X 1881)**: Internet Archive `dhammapadaacoll00mlgoog`, tif `0125` (printed p. 65, running head `THE JUST.` — carries V. 264-267 bodies plus footnotes keyed to V. 265 and V. 266-270). Public domain. Cached PNG `.scratch/dhp/muller_0125.png`. Pixel-attested today.
 - **Chinese (Taishō vol. 4 T210 法句經 chapter 27 奉持品)**: IA `taisho-tripitaka` — PIXEL-FETCH DEFERRED (standing CDN outage since 10-23). CBETA TEI T04n0210.xml ch. 27 奉持品 line references PRESERVED as NAMED-NOT-CARRIED.
 
 ## Licence
@@ -26,10 +26,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 27 奉持品) |
 | --- | --- | --- | --- | --- |
-| **264** | *(stub — pending pixel attestation)* | *(stub)* | *(stub)* | ⟨འགྲོ་ཅད⟩ |
-| **265** | *(stub)* | *(stub)* | *(stub)* | ⟨འགྲོ་ཅད⟩ |
-| **266** | *(stub)* | *(stub)* | *(stub)* | ⟨འགྲོ་ཅད⟩ |
-| **267** | *(stub)* | *(stub)* | *(stub)* | ⟨འགྲོ་ཅད⟩ |
+| **264** | Na muṇḍakena samaṇo abbato¹ alikaṁ bhaṇaṁ / icchālobhasamāpanno samaṇo kiṁ bhavissati, | “Non tonsûrâ samanas (fit homo) intemperans, falsiloquus; cupiditate et appetitu captus samanas num erit?” | Not by tonsure does an undisciplined man who speaks falsehood become a Sama*ṇ*a; can a man be a Sama*ṇ*a who is still held captive by desire and greediness? | ⟨འགྲོ་ཅད⟩ |
+| **265** | Yo ca sameti pāpāni aṇuṁ-thūlāni¹ sabbaso / samitattā hi pāpānaṁ samaṇo ti pavuccati. | “Qui vero mala sedat parva magnaque omni ex parte, a sedatione malorum samanas appellatur.” | He who always quiets the evil, whether small or large, he is called a Sama*ṇ*a (a quiet man), because he has quieted all evil. | ⟨འགྲོ་ཅད⟩ |
+| **266** | Na tena bhikkhu bhavati¹ yāvatā bhikkhate pare, / vissaṁ² dhammaṁ samādāya bhikkhu hoti na tāvatā, | “Non ideo bhikkhus fit (homo), quod apud alios mendicet, tota lege assumpta bhikkhus fit non ideo;” | A man is not a mendicant (Bhikshu) simply because he asks others for alms; he who adopts the whole law is a Bhikshu, not he who only begs. | ⟨འགྲོ་ཅད⟩ |
+| **267** | Yo ’dha puññañ ca pāpañ·ca bāhetvā brahmacaryavā¹ / saṁkhāya loke carati sa ve bhikkhū ti vuccati. | “qui hic, bono maloque alienato, religiosus considerate in mundo vivit, is profecto bhikkhus appellatur.” | He who is above good and evil, who is chaste, who with knowledge passes through the world, he indeed is called a Bhikshu. | ⟨འགྲོ་ཅད⟩ |
 
 ---
 
