@@ -288,7 +288,9 @@
       "rank": 16,
       "lane": "dhammapada",
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 268-271",
-      "status": "pending",
+      "status": "done",
+      "completed": "2026-12-31",
+      "commit": "15d0981",
       "target": "translations/dhammapada/dhammatthavagga-268-271-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -296,7 +298,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Completed 2026-12-31 UTC by CONTINUATION-2 subagent (sarasvati-t3-dhammatthavagga-268-271-cont2). 3 source columns pixel-attested across 3 continuation attempts. Finding: V. 268-271 carry NO apparatus on Fausbøll p. 60 (apparatus block closes mid-V. 267 at page edge); main-text superscripts set bare pending leaf-0078 apparatus continuation. Chapter-19 now attested end-to-end V. 256-271; chapter closes with 272-272 (rank 17)."
     },
     {
       "id": "dhp-dhammatthavagga-272-272",
