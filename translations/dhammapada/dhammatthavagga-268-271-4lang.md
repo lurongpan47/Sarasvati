@@ -26,10 +26,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 27 奉持品) |
 | --- | --- | --- | --- | --- |
-| **268** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
-| **269** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
-| **270** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
-| **271** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
+| **268** | Na monena munī¹ hoti mūḷharūpo² aviddasu, / yo ca tulaṁ va paggayha varam ādāya paṇḍito | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
+| **269** | Pāpāni parivajjeti sa munī¹ tena so muni, / yo munāti ubho loke² munī¹ tenā pavuccati. | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
+| **270** | Na tena ariyo hoti yena pāṇāni hiṁsati, / ahiṁsā sabbapāṇānaṁ ariyo ti pavuccati. | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
+| **271** | Na sīlabbatamattena bāhusaccena vā puna¹ / athavā samādhilābhena viviccasayanena vā | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
 
 ---
 
