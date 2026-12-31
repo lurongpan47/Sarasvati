@@ -10,7 +10,7 @@ e99aa816e2f255a8de785944b41b1e3d00b52906a14bf9f986bec2d635487cfa  ./.scratch/dhp
 2a8bec49c7fb4e7c267db50d50a55f6ded9fd5d25769e44a95af00b6a157d457  ./.scratch/dhp/165-166-crops.txt
 159538a7298fdaf8153e8ca904eaeb9174158f7c424f69c28ef2e721b7c77f33  ./.scratch/dhp/167-170-crops.txt
 c8af51aba9879356fe630be41d44c7eba0e6ca5a5df0e2f72030cb53b74233aa  ./CALL-FOR-HELP.md
-4edd08d1c5dd321ba4cdc0b739f5725cd43dfe0e55fc4c1c3f189274bdcd24b8  ./CHANGELOG.md
+83e013edac54009e305beaba8968a9bd2a7d369aa30319a9475011e7e8f605db  ./CHANGELOG.md
 fd2c788190e64fbb2c95dd9135fe60111adfcaa5547c7dffc73d902fc8c6bc54  ./CONTRIBUTORS.md
 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5  ./LICENSE
 0d332db058d2e3ad9cfe2694d22abcbd3af8990ea8ba5a6c67f7317cb17233b2  ./README.md
@@ -175,7 +175,8 @@ e8c78c4a3fee0a766d02a4d2021c677e72e4875f3ca5fd8d313eddc67a5ebc6b  ./decisions/20
 d50ae80830d98dc3adb92787226af641f9cbea6f62c7184286f2805faaf6a455  ./decisions/2026-12-27.md
 a446a9ecc0863247b12d8625d28a856a1bcb3bca276d65b2a0aba236dc6bd267  ./decisions/2026-12-28.md
 d017ecf5338a6a5c8a958ebd36864f15bc397da0571681b82ee3664ac2bf85bd  ./decisions/2026-12-29.md
-5db287de2f1f58efaf431712054c8702c72d1b77d58c4f4b443121c3f6d3f2cf  ./decisions/2026-12-30.md
+eabe845805f473eee3e2456b7814a28de5f34a837fd4090a3e437e7fb774c67b  ./decisions/2026-12-30.md
+80faeec41c61b2057587e600585fbbdca0f7be820c672aa33150a9549f42ffe1  ./decisions/2026-12-31.md
 a93395cda3c770fca4530ab8ce6bc259a58eddf0e571466df5f33f2b5ecc2a7d  ./docs/Gemfile
 e97ba4d82ad2abd7e6640b17ae58f4de2a50d8bc4b0ca31553d09b05c68c6cca  ./docs/Global-Buddhist-Canon-Transmission-Timeline.pdf
 27d710b6434f8e0e33d052796102414b87a4ac339ae758752f596dacef9e33af  ./docs/Sushruta-Tibetan-Project-Plan.docx
@@ -483,7 +484,7 @@ c16f8cce0db36f1d8d410ead29054f33445485c6a715cd622ddbc8b83f4b16f2  ./scripts/char
 ba1d7177bbac423c6238438681a589d57ba7cd92c00ec38f3028b774e7dc41a5  ./scripts/sync-timeline-to-web.sh
 6860e436faadfb69376f48ae8b7b2814055007a094525514fd7f2dc83602b9b3  ./scripts/timeline_evidence_scan.sh
 ce198376728802eaa00d3afa37035b55f8e9f6fc83d6132420b0b7a640b06db3  ./scripts/translate-health-check.sh
-eb827b1f7117e09fe180fcc638d23471ae8cd97a570595be88397c5a76cf9f0f  ./translations/QUEUE.json
+056fc3c7796f7a16abafb017f35d3c73d9ca679d3e50512636ecffad3c8af197  ./translations/QUEUE.json
 d9fec99d51ab21e313391fb7b8f4d6ebffcc7f4f4d375db6a37f619a88541221  ./translations/abhidharma-vinaya-chinese/README.md
 75423e48c22ec336ce6b0a28319b09a28b31262b65f558c9bd9b3198aa733db9  ./translations/abhidharma-vinaya-chinese/mahavibhasa-t1545/juan1-opening-4lang.md
 5ac1460a86fff3ce3bfe2cfc7a4866ad2ade824c1ad841d1f2dc867026ef42d6  ./translations/ashoka-edicts/calcutta-bairat-rock-inscription-4lang.md
@@ -513,6 +514,9 @@ d3179c0d96484ecf8441d5ee4e9d77969fb333513a6a0f7d3ebebdf09a7a49f3  ./translations
 4a57aff363e116c39ff3b24021026f5520635112d18e5e06945a8a2a7fb16168  ./translations/dhammapada/dandavagga-136-139-4lang.md
 533139d0ce3b2307d7c999dc5148ef62c7da839e8f8aabd4fc5d06df809e2df8  ./translations/dhammapada/dandavagga-140-143-4lang.md
 00179cd24742eb55d7230ef4c9e3834e892c506a46e66562708173ea16dd99c1  ./translations/dhammapada/dhammatthavagga-256-259-4lang.md
+371852beca43dfd789dcdffffb77853e2df068377af28975d8d855ba33c7b4fa  ./translations/dhammapada/dhammatthavagga-260-263-4lang.md
+59168c5480e096c7da33df9641a7a1c4f3f73e9a1c70806d6f03c844f60e3b64  ./translations/dhammapada/dhammatthavagga-264-267-4lang.md
+9a50f0ae2fca84b1788af15792e9b4203812bbe588755810e47f39c0ba2e1365  ./translations/dhammapada/dhammatthavagga-268-271-4lang.md
 eda181d27ffa9d0f06db2b39f038dd678a1a76908e6b7a90874d9ac2ede0e1a9  ./translations/dhammapada/jaravagga-146-149-4lang.md
 7afab0586f624b6bcabad7f3a495b609c8036b9827b0a451c28ee71a73962ab8  ./translations/dhammapada/jaravagga-150-153-4lang.md
 af0e1bc48720ff7a5a22096c1afc785eb8fb5dcb59cc6e93918e3232e98af7fb  ./translations/dhammapada/jaravagga-154-156-4lang.md
