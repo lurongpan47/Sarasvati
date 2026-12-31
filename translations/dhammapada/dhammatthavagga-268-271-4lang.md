@@ -26,10 +26,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 27 奉持品) |
 | --- | --- | --- | --- | --- |
-| **268** | Na monena munī¹ hoti mūḷharūpo² aviddasu, / yo ca tulaṁ va paggayha varam ādāya paṇḍito | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
-| **269** | Pāpāni parivajjeti sa munī¹ tena so muni, / yo munāti ubho loke² munī¹ tenā pavuccati. | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
-| **270** | Na tena ariyo hoti yena pāṇāni hiṁsati, / ahiṁsā sabbapāṇānaṁ ariyo ti pavuccati. | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
-| **271** | Na sīlabbatamattena bāhusaccena vā puna¹ / athavā samādhilābhena viviccasayanena vā | *pending* | *pending* | ⟨འགྲོ་ཅད⟩ |
+| **268** | Na monena munī¹ hoti mūḷharūpo² aviddasu, / yo ca tulaṁ va paggayha varam ādāya paṇḍito | “Non silentio munis (anachoreta) fit stultus, insciens, qui vero, trutina prehensa, meliore parte sumpta, sapiens” | Not by silence does a man become a Muni *(continued at V. 269)* | ⟨འགྲོ་ཅད⟩ |
+| **269** | Pāpāni parivajjeti sa munī¹ tena so muni, / yo munāti ubho loke² munī¹ tenā pavuccati. | “mala evitat, is munis, ideo munis est; qui considerat utrumque in mundo, munis ideo appellatur.” | A man is not a Muni because he observes silence (mona, i. e. mauna), if he is foolish and ignorant; but the wise who, taking the balance, chooses the good and avoids evil, he is a Muni, and is a Muni thereby; he who in this world weighs both sides is called a Muni. *(V. 268–269 jointly numbered by Müller)* | ⟨འགྲོ་ཅད⟩ |
+| **270** | Na tena ariyo hoti yena pāṇāni hiṁsati, / ahiṁsā sabbapāṇānaṁ ariyo ti pavuccati. | “Non ideo ariyas (nobilis) fit (ullus), quod animantia cædat; ob mansuetudinem erga omnia animantia ariyas appellatur.” | A man is not an elect (Ariya) because he injures living creatures; because he has pity on all living creatures, therefore is a man called Ariya. | ⟨འགྲོ་ཅད⟩ |
+| **271** | Na sīlabbatamattena bāhusaccena vā puna¹ / athavā samādhilābhena viviccasayanena vā | “Non virtute et votis susceptis solis vel rursus multorum recordatione vel etiam meditationis lucratione vel lecto secreto adipiscor” *(continued at V. 272)* | Not only by discipline and vows, not only by much learning, not by entering into a trance, not by sleeping alone *(continued at V. 272; Müller numbers V. 271–272 jointly)* | ⟨འགྲོ་ཅད⟩ |
 
 ---
 
