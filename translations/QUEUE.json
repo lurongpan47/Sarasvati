@@ -272,7 +272,7 @@
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 264-267",
       "status": "done",
       "completed": "2026-12-31",
-      "commit": "<pending>",
+      "commit": "0206312",
       "target": "translations/dhammapada/dhammatthavagga-264-267-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
