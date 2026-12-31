@@ -270,7 +270,9 @@
       "rank": 15,
       "lane": "dhammapada",
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 264-267",
-      "status": "partial",
+      "status": "done",
+      "completed": "2026-12-31",
+      "commit": "<pending>",
       "target": "translations/dhammapada/dhammatthavagga-264-267-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -278,7 +280,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. RETRY-3 2026-12-31 09:30 UTC: early-stub checkpoint committed to defeat silent-death-at-giant-final-write (prior three dispatches at 00:30/03:30/06:30 UTC died silent). Partial file target: translations/dhammapada/dhammatthavagga-264-267-4lang.md."
+      "note": "Added 2026-12-30 01:05 UTC. Partial 2026-12-31 09:30 UTC (RETRY-3 stub). CONTINUATION-OF-STUB succeeded 2026-12-31 12:30 UTC subagent: V. 264-267 three source columns pixel-attested from leaves 0077 (Pāli p. 60) and 0078 (Latin p. 61) and muller_0125 (SBE X p. 65). Correct leaves differ from TOOLS.md expectation (0079/0080 are p. 62/63 Maggavagga). 9 findings across 4 verses. Closes 00:30/03:30/06:30 silent-death-at-giant-final-write arc by incremental-commit discipline (4 WIP commits before final)."
     },
     {
       "id": "dhp-dhammatthavagga-268-271",
