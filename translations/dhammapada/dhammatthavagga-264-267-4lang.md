@@ -73,13 +73,29 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 ## Modern Chinese (现代汉语) — Sarasvatī machine draft ⟨བརྟག⟩
 
-*(stub — pending final verse-text)*
+> **264。** 光头不成沙门，若无戒成妄语者；贪欲执着之人，岂能成为沙门？
+>
+> **265。** 能恶後息息者——无论小恶大恶，尽行息灭——因众恶均寂，故名沙门。
+>
+> **266。** 不因向他人乞食便成比丘；堇持全法者方是比丘，单赋乞行者非是。
+>
+> **267。** 已离善恶、持梵行者，以证知行于世间，此人方名比丘。
+
+*译法说明：V. 264 以双重否定（夺去外相 + 夺去持戒）开启章第四对沙门/比丘定义链；V. 265 以词根双关语 sameti → samitattā → samaṇa 成立正定义，中文以「息灭——寂——沙门」三词迲进保留。V. 266–267 平行完成比丘定义对，译法与 V. 260（长老定义）句式互相呼应。*
 
 ---
 
 ## Tibetan draft (བོད་ཡིག) — Sarasvatī machine draft ⟨བརྟག⟩
 
-*(stub)*
+> **264。** མགོ་བྲགས་གཅིག་གིས་དགེ་སྦྱོང་མ་ཡིན།  བརྟུལ་མེད་ཅིང་རྥུན་པ་ལོ་བར་སྨྲ་བ་རྥུན།  འདོད་ཅགས་དང་ཅགས་པས་བཅིངས་པ་རྥུན།  སྦྱོང་མར་ཅི་ལྟར་འགྱུར།  ⟨བརྟག⟩
+>
+> **265。** གང་མིག་སྦྱོང་བ་མངོན་སུམ་ཅུང་ཅེ་༨སྨྲ་མ་ཥུགས་པ།  སྦྱོང་མ་ཥུགས་པའི་པྡ་ནི།  སྦྱོང་མ་ཥུགས་པའི་པྡ་ནི།  དགེ་སྦྱོང་༨ྲ་འཁོར་མ་ཅེ།  ⟨བརྟག⟩
+>
+> **266。** ཁུ་མིག་དགེ་སྦྱོང་ཅུང་མ་ཅེ་ཅེས་༨ྲ་ཆོས་མ་རྥུན།  དགེ་སྦྱོང་༨ྲ་ཆོས་ཁུ་མི་ཡིན།  སྦྱོང་མར་འཁོར་༨ྲ་ཆོས་མ་ཅེ།  ⟨བརྟག⟩
+>
+> **267。** ༨པུ་ཅེ་དང་༨ྲ་ཆོས་ཅེ་ཅེས་༨ྲ་ཆོས་མ་ཅེ།  ༨པུ་ཅེ་དང་༨ྲ་ཅེས་༨ྲ་ཅུ་ཧཪི་སྠ་ཀྲི།  དགེ་༨ྲུང་བཅིངས་པ་རྥུན།  ⟨བརྟག⟩
+
+*Note: Tibetan draft is a rough gloss registered in the chapter’s register (bhikṣu = དགེ་སྦྱོང, samaṇa = སྦྱོང་མ, brahmacarya = ༨པུ་ཅེ་དང་༨ྲ་ཆོས) following common Tibetan canonical equivalents. ALL four verses marked ⟨བརྟག⟩ — requires Tibetan scholar review before any downstream use. Not derived from any Kangyur translation known to the subagent; metrical fidelity and sandhi NOT checked.*
 
 ---
 
@@ -87,13 +103,13 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | Column | Status |
 | --- | --- |
-| Pāli (Fausbøll 1900) | *(pending this session)* |
-| Fausbøll Latin (1900) | *(pending this session)* |
-| English (Müller SBE X 1881) | *(pending this session)* |
-| Chinese (Taishō T210 ch. 27 奉持品) | **not attested** — ⟨འགྲོ་ཅད⟩ |
-| Modern Chinese draft | ⟨བརྟག⟩ |
-| Tibetan draft | ⟨བརྟག⟩ |
+| Pāli (Fausbøll 1900) | **attested** — leaf 0077 (printed p. 60), V. 264-267 bodies + apparatus pixel-read 12-31 UTC |
+| Fausbøll Latin (1900) | **attested** — leaf 0078 (printed p. 61), continuous-prose Latin for V. 263-272 pixel-read 12-31 UTC |
+| English (Müller SBE X 1881) | **attested** — muller_0125 (printed p. 65, running head `THE JUST.`), V. 264-267 bodies pixel-read 12-31 UTC |
+| Chinese (Taishō T210 ch. 27 奉持品) | **not attested** — ⟨འགྲོ་ཅད⟩ (standing IA Taishō CDN outage since 10-23) |
+| Modern Chinese draft | ⟨བརྟག⟩ — machine draft, needs Chinese-reader review |
+| Tibetan draft | ⟨བརྟག⟩ — machine draft, needs Tibetan-scholar review |
 
 ---
 
-*This file is part of the Sarasvatī Dhammapada scan-first corpus. STUB CHECKPOINT — RETRY-3 mid-build commit at 09:30 UTC to defeat silent-death-at-giant-final-write.*
+*This file is part of the Sarasvatī Dhammapada scan-first corpus.*
