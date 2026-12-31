@@ -270,7 +270,7 @@
       "rank": 15,
       "lane": "dhammapada",
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 264-267",
-      "status": "pending",
+      "status": "partial",
       "target": "translations/dhammapada/dhammatthavagga-264-267-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -278,7 +278,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. RETRY-3 2026-12-31 09:30 UTC: early-stub checkpoint committed to defeat silent-death-at-giant-final-write (prior three dispatches at 00:30/03:30/06:30 UTC died silent). Partial file target: translations/dhammapada/dhammatthavagga-264-267-4lang.md."
     },
     {
       "id": "dhp-dhammatthavagga-268-271",
