@@ -2,7 +2,7 @@
 
 *Dhammapada, chapter 20 Maggavagga **verses 285, 286, 287, 288** — the THIRD body-continuation batch, following the 01-01 15:30 VANA/KHĪRAPAKA build at V. 281-284 (rank 20). The target quartet carries V. 285's **UDDHARE SINEHAM** exhortation (`ucchinda sinehamattano / kumudaṁ sāradikaṁ va pāṇinā` — uproot the affection of self, as one plucks an autumn-water-lily by hand); V. 286's **CATURMĀSA MERCHANT'S RECKONING** (`idha vassaṁ vasissāmi, idha hemantagimhisu / iti bālo vicinteti, antarāyaṁ na bujjhati` — "here I shall spend the rains, here the winter and summer" — so the fool reckons, not grasping the intervening danger); V. 287's **PUTTAPASUSAMMATTA** death-verse (`taṁ puttapasusammattaṁ byāsattamanasaṁ naraṁ / suttaṁ gāmaṁ mahogho va maccu ādāya gacchati` — that man engrossed in sons and cattle, his mind attached, death snatches away as the great flood the sleeping village); and V. 288's **NA SANTI PUTTĀ** grief-verse (`na santi puttā tāṇāya na pitā nāpi bandhavā / antakenādhipannassa natthi ñātīsu tāṇatā` — no sons are shelter, no father, no kinsfolk — for one overtaken by the End-maker, there is no refuge in relatives).*
 
-*SKELETON COMMITTED FIRST (early-commit discipline 2027-01-01 after the 03:30 silent-death arc — refined across rank-18 retry + rank-20 281-284 continuation). Findings will accumulate in WIP commits as pixel work proceeds.*
+*Built in two phases: 18:30 UTC initial dispatch (5 WIP commits — skeleton + Pāli + Latin + Müller + Tibetan-draft columns), silent death at 18:36:50 UTC; 21:30 UTC CONTINUATION subagent (6 WIP commits + 1 final — findings, matrix, CHANGELOG, QUEUE flip, decision entry) closed the build with 3 re-verification image calls. Third attested CONTINUATION-OF-PARTIAL closure pattern (after 12-31 264-267 and 01-01 281-284).*
 
 ## Sources
 
@@ -38,8 +38,6 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 ---
 
 ## Four-column parallel text
-
-*(pending pixel attestation — WIP)*
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
