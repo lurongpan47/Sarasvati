@@ -26,7 +26,7 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 27 奉持品) |
 | --- | --- | --- | --- | --- |
-| **272** | Phusāmi nekkhammasukhaṁ¹ aputhujjanasevitaṁ; / bhikkhu vissāsa² mâpādi appatto āsavakkhayaṁ. | _(pending image-call 2)_ | _(pending image-call 3)_ | ⟨འགྲོ་ཅད⟩ |
+| **272** | Phusāmi nekkhammasukhaṁ¹ aputhujjanasevitaṁ; / bhikkhu vissāsa² mâpādi appatto āsavakkhayaṁ. | “secreto adipiscor secessus gaudium viris excellentibus appetitum; o bhikkhus, ne fiduciam habueris qui cupiditatum interitum non sis adeptus.” *(continuation of the periodic sentence opened at V. 271; Fausbøll’s marginal `272.` marks the verse-end)* | _(pending image-call 3)_ | ⟨འགྲོ་ཅད⟩ |
 
 **Chapter colophon (pixel-attested on leaf 0077 immediately below V. 272):** `Dhammaṭṭhavaggo ekūnavīsatimo.`
 
