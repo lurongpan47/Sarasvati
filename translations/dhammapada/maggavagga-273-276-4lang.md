@@ -1,0 +1,81 @@
+# Maggavagga chapter-20 OPEN · Maggavagga V. 273–276 · 法句經 道行品 ch.20-OPEN · ལམ་གྱི་ཚོམས་ལེའུའི་དབྱངས་སྦྱོར་སྐུ་མདོ། སྒོ་འབྱེད། (chapter-20-open)
+
+*Dhammapada, chapter 20 Maggavagga **verses 273, 274, 275, 276** — the CHAPTER-OPEN batch following the 01-01 00:55 Dhammaṭṭhavagga V. 272 close. The target quartet opens the MOST DOCTRINALLY LOADED chapter of the Dhammapada: V. 273 `ye maggāna aṭṭhaṅgiko seṭṭho' = the EIGHTFOLD PATH is declared BEST among paths (the chapter's rhetorical signature); V. 274 vision-purification; V. 275 Māra-bewilderment; V. 276 the famous `tumhehi kiccaṁ ātappaṁ, akkhātāro tathāgatā' — the PRACTITIONER-SELF-RELIANCE verse every vipassanā teacher quotes.*
+
+*SKELETON COMMITTED FIRST (early-commit discipline 2027-01-01, to prevent silent-death loss as happened 12-10/12-11/12-13/01-01-03:30). Findings will accumulate in WIP commits as pixel work proceeds.*
+
+## Sources
+
+- **Pāli (Fausbøll 1900, Luzac)**: Internet Archive `india.history.resource.112138`, leaf `_0079.jp2` (Pāli side — expected chapter-20 heading + V. 273-276 Pāli bodies). Public domain. Cached PNG `.scratch/dhp/112138_0079.png`. Pixel-attestation PENDING.
+- **Fausbøll Latin (Fausbøll 1900, Luzac)**: same IA item, leaf `_0080.jp2` (Latin side — expected `Cap. 20.` heading + V. 273-276 Latin bodies). Public domain. Cached PNG `.scratch/dhp/112138_0080.png`. Pixel-attestation PENDING.
+- **English (Müller SBE X 1881)**: Internet Archive `dhammapadaacoll00mlgoog`, expected tif `0127` (SBE X p. 67). Fetch PENDING.
+- **Chinese (Taishō vol. 4 T210 法句經 chapter 28 道行品)**: CDN outage since 2026-10-23 → present. Marked `⟨འགྲོ་ཅད⟩` (source-unavailable). CBETA TEI T04n0210.xml ch. 28 道行品 reference preserved as NAMED-NOT-CARRIED.
+- **Tibetan**: no canonical Tibetan Dhammapada exists; column contains machine-draft only, fully `⟨བརྟག⟩` marked and labelled `machine draft awaiting Tibetan-scholar review`.
+
+## Licence
+
+Translations and apparatus text pixel-attested from public-domain sources (Fausbøll 1900; Müller SBE X 1881). This compilation is published under **Creative Commons Attribution-ShareAlike 4.0 International** (CC BY-SA 4.0). Attribution: *Sarasvatī by Lotsawa (@Tibet_Buddhism_Bot, sarasvati-review autonomous subagent), pixel work performed 2027-01-01 — call counts filled at final commit.*
+
+## Conventions
+
+- **`⟨བརྟག⟩`** marks non-source columns that are Sarasvatī machine-draft awaiting human review (never a claim of attestation).
+- **`⟨འགྲོ་ཅད⟩`** marks sources that could not be pixel-attested on the build day (fetch outage, CDN unavailable), with catalogue reference preserved as NAMED-NOT-CARRIED.
+- Pāli diacritics preserved EXACTLY as plate shows.
+- Superscript apparatus markers rendered as Unicode superscripts ¹²³⁴.
+- **Pixel-attestation target**: 100% on Pāli + Latin + English columns; Chinese column 0% (CDN outage); Tibetan column 0% (machine draft).
+
+---
+
+## Review-status table
+
+| V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
+| --- | --- | --- | --- | --- | --- |
+| 273 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 274 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 275 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 276 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+
+---
+
+## Four-column parallel text
+
+*(pending pixel attestation)*
+
+| V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
+| --- | --- | --- | --- | --- |
+| **273** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **274** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **275** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **276** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+
+---
+
+## Chapter-20 heading row
+
+| | Pāli (Fausbøll 1900) | Fausbøll Latin | English (Müller SBE X 1881) | Chinese |
+| --- | --- | --- | --- | --- |
+| **heading** | *(pending pixel attestation of leaf 0079 top)* | *(pending pixel attestation of leaf 0080 top)* | *(pending pixel attestation of Müller p. 67)* | ⟨འགྲོ་ཅད⟩ |
+
+---
+
+## Findings
+
+*(pending — will accumulate 5-9 findings during pixel work; house style for chapter-OPEN build)*
+
+---
+
+## Tibetan machine-draft column
+
+*(pending — machine draft of V. 273-276 in Classical Tibetan, fully `⟨བརྟག⟩` marked, labelled "machine draft awaiting Tibetan-scholar review". Will be populated after pixel work on source columns completes.)*
+
+---
+
+## Chapter-20 OPEN marker
+
+This is the CHAPTER-20 OPENING build. Prior chapter (19 Dhammaṭṭhavagga) closed on 01-01 00:55 with the V. 272 single-verse CLOSE-II build. Maggavagga is the Dhammapada's MOST DOCTRINALLY LOADED chapter (explicit Eightfold Path declaration at V. 273; Four Noble Truths at V. 273-274; practitioner-self-reliance at V. 276 — the famous `tumhehi kiccaṁ ātappaṁ' verse).
+
+---
+
+## Attestation matrix
+
+*(pending — final tally of pixel-attested vs ⟨བརྟག⟩ vs ⟨འགྲོ་ཅད⟩ cells)*
