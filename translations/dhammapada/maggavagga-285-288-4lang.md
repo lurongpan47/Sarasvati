@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 285 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 286 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 287 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 288 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 285 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 286 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 287 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 288 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
-| **285** | Ucchinda¹ sineham attano / kumudaṁ sāradikaṁ va pāṇinā, / santimaggam eva brūhaya / nibbānaṁ Sugatena desitaṁ. | *(Latin p. 65)* `Exstirpa tuam ipsius propensionem lotum auctumnalem velut manu, tranquillitatis viam amplifica, Nibbānum (enim) a Buddha institutum est.` | *(pending Müller pixel attestation — p. 69-70)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **286** | Idha vassaṁ vasissāmi idha hemantagimhisu / iti bālo vicinteti¹ antarāyaṁ na bujjhati. | *(Latin p. 65)* `„Hic per tempus pluvium habitabo, hic frigido et fervido (tempore)", sic stultus secum volvit, interitum (vitæ) non animadvertit.` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **287** | Taṁ puttapasusammattaṁ byāsattamanasaṁ naraṁ / suttaṁ gāmaṁ mahogho va Maccu ādāya gacchati¹. | *(Latin p. 65)* `Illum de filiis et pecudibus sollicitum, constrictæ mentis virum, sopitum vicum torrens velut, mors prehendens proficiscitur.` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **288** | Na santi puttā tāṇāya na pitā na pi¹ bandhavā / antakenâdhipannassa n' atthi ñātīsu tāṇatā. | *(Latin p. 65)* `Non sunt filii saluti, non pater neque propinqui; quem mors adiit, ei non est penes cognatos salus.` ¹ | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **285** | Ucchinda¹ sineham attano / kumudaṁ sāradikaṁ va pāṇinā, / santimaggam eva brūhaya / nibbānaṁ Sugatena desitaṁ. | *(Latin p. 65)* `Exstirpa tuam ipsius propensionem lotum auctumnalem velut manu, tranquillitatis viam amplifica, Nibbānum (enim) a Buddha institutum est.` | *(Müller p. 69)* `285. Cut out the love of self, like an autumn lotus, with thy hand! Cherish the road of peace. Nirvâna has been shown by Sugata (Buddha).` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **286** | Idha vassaṁ vasissāmi idha hemantagimhisu / iti bālo vicinteti¹ antarāyaṁ na bujjhati. | *(Latin p. 65)* `„Hic per tempus pluvium habitabo, hic frigido et fervido (tempore)", sic stultus secum volvit, interitum (vitæ) non animadvertit.` | *(Müller p. 69)* `286. ‘Here I shall dwell in the rain, here in winter and summer,’ thus the fool meditates, and does not think of his death.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **287** | Taṁ puttapasusammattaṁ byāsattamanasaṁ naraṁ / suttaṁ gāmaṁ mahogho va Maccu ādāya gacchati¹. | *(Latin p. 65)* `Illum de filiis et pecudibus sollicitum, constrictæ mentis virum, sopitum vicum torrens velut, mors prehendens proficiscitur.` | *(Müller p. 69)* `287. Death comes and carries off that man, praised for his children and flocks, his mind distracted, as a flood carries off a sleeping village.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **288** | Na santi puttā tāṇāya na pitā na pi¹ bandhavā / antakenâdhipannassa n' atthi ñātīsu tāṇatā. | *(Latin p. 65)* `Non sunt filii saluti, non pater neque propinqui; quem mors adiit, ei non est penes cognatos salus.` ¹ | *(Müller p. 69)* `288. Sons are no help, nor a father, nor relations; there is no help from kinsfolk for one whom death has seized.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
 
 ---
 
