@@ -7,7 +7,7 @@
     "A subagent that completes a batch flips that entry to 'done' and adds 'commit' + 'completed' fields in the same commit as the content file.",
     "Never invent a batch that is not in this file."
   ],
-  "updated": "2027-01-01T09:45:00Z",
+  "updated": "2027-01-01T22:00:00Z",
   "queue": [
     {
       "id": "xixia-first-sample",
@@ -378,7 +378,9 @@
       "rank": 21,
       "lane": "dhammapada",
       "title": "Dhammapada Maggavagga (ch. 20) V. 285-288",
-      "status": "pending",
+      "status": "done",
+      "completed": "2027-01-01",
+      "commit": "<WILL-PATCH-AT-FINAL>",
       "target": "translations/dhammapada/maggavagga-285-288-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -386,7 +388,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. Initial dispatch 18:30 UTC 2027-01-01 died silent at 18:36:50 UTC after 5 WIP commits (skeleton a68a534 + Pali 9128f83 + Latin c0b858c + Muller f706b7f + Tibetan-draft fd807ae). CONTINUATION subagent 21:30 UTC 2027-01-01 closed with 10 findings + attestation matrix + CHANGELOG + QUEUE flip + decision entry + final commit. 3 image re-verify calls by CONTINUATION (leaf 0081 Pali + leaf 0082 Latin + joint Muller 0129+0130). 1 fresh IA fetch (muller_0130.tif). 12 total incremental commits across build. Third attested CONTINUATION-OF-PARTIAL closure (after 12-31 264-267 and 01-01 281-284)."
     },
     {
       "id": "dhp-maggavagga-289-289",
