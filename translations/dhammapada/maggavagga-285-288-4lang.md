@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 285 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 286 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 287 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 288 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 285 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 286 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 287 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 288 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
-| **285** | *(pending Pāli pixel attestation — leaf 0081)* | *(pending Latin pixel attestation — leaf 0082)* | *(pending Müller pixel attestation — p. 69-70)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **286** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **287** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **288** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **285** | Ucchinda¹ sineham attano / kumudaṁ sāradikaṁ va pāṇinā, / santimaggam eva brūhaya / nibbānaṁ Sugatena desitaṁ. | *(pending Latin pixel attestation — leaf 0082)* | *(pending Müller pixel attestation — p. 69-70)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **286** | Idha vassaṁ vasissāmi idha hemantagimhisu / iti bālo vicinteti¹ antarāyaṁ na bujjhati. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **287** | Taṁ puttapasusammattaṁ byāsattamanasaṁ naraṁ / suttaṁ gāmaṁ mahogho va Maccu ādāya gacchati¹. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **288** | Na santi puttā tāṇāya na pitā na pi¹ bandhavā / antakenâdhipannassa n' atthi ñātīsu tāṇatā. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
 
 ---
 
