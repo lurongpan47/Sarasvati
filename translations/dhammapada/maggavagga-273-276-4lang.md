@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 273 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 274 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 275 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 276 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 273 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 274 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 275 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 276 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
-| **273** | Maggān' aṭṭhaṅgiko seṭṭho saccānaṁ caturo padā¹, / virāgo seṭṭho dhammānaṁ dipadānañ² ca cakkhumā. | *(Latin p. 63)* `Viarum octopartita (est) optima, veritatum quatuor versus, a cupidine vacuitas optimus (est) statuum, bipedumque contemplatione præditus.` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **274** | Es' eva maggo n' atth' añño dassanassa visuddhiyā, / etaṁ¹ hi tumhe paṭipajjatha, Mārass' etaṁ pamohanaṁ. | *(Latin p. 63)* `Hæc ipsa via (est), non est alia cognitionis lustrationi (subveniens); hanc igitur vos amplectimini, Māræ hæc (est) illusio.` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **275** | Etaṁ hi tumhe paṭipannā dukkhass' antaṁ karissatha, / akkhāto ve¹ mayā maggo aññāya sallasanthanaṁ. | *(Latin p. 63)* `Hanc enim vos amplectentes doloris finem facietis; enarrata profecto a me (est) via, intellecta doloris sedatione.` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **276** | Tumhehi kiccaṁ¹ ātappaṁ, akkhātāro Tathāgatā, / paṭipannā pamokkhanti jhāyino Mārabandhanā. | *(Latin p. 63)* `Vobis facienda (est) virium contentio, enarratores (tantum) Tathāgatæ; (viam) amplectentes liberabuntur meditabundi e Māræ vinculis.` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **273** | Maggān' aṭṭhaṅgiko seṭṭho saccānaṁ caturo padā¹, / virāgo seṭṭho dhammānaṁ dipadānañ² ca cakkhumā. | *(Latin p. 63)* `Viarum octopartita (est) optima, veritatum quatuor versus, a cupidine vacuitas optimus (est) statuum, bipedumque contemplatione præditus.` | *(Müller p. 67)* `273. The best of ways is the eightfold ; the best of truths the four words; the best of virtues passionlessness ; the best of men he who has eyes to see.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **274** | Es' eva maggo n' atth' añño dassanassa visuddhiyā, / etaṁ¹ hi tumhe paṭipajjatha, Mārass' etaṁ pamohanaṁ. | *(Latin p. 63)* `Hæc ipsa via (est), non est alia cognitionis lustrationi (subveniens); hanc igitur vos amplectimini, Māræ hæc (est) illusio.` | *(Müller p. 67)* `274. This is the way, there is no other that leads to the purifying of intelligence. Go on this way! Everything else is the deceit of Mâra (the tempter).` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **275** | Etaṁ hi tumhe paṭipannā dukkhass' antaṁ karissatha, / akkhāto ve¹ mayā maggo aññāya sallasanthanaṁ. | *(Latin p. 63)* `Hanc enim vos amplectentes doloris finem facietis; enarrata profecto a me (est) via, intellecta doloris sedatione.` | *(Müller p. 67)* `275. If you go on this way, you will make an end of pain ! The way was preached by me, when I had understood the removal of the thorns (in the flesh).` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **276** | Tumhehi kiccaṁ¹ ātappaṁ, akkhātāro Tathāgatā, / paṭipannā pamokkhanti jhāyino Mārabandhanā. | *(Latin p. 63)* `Vobis facienda (est) virium contentio, enarratores (tantum) Tathāgatæ; (viam) amplectentes liberabuntur meditabundi e Māræ vinculis.` | *(Müller p. 67)* `276. You yourself must make an effort. The Tathâgatas (Buddhas) are only preachers. The thoughtful who enter the way are freed from the bondage of Mâra.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
 
 ---
 
@@ -54,7 +54,7 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | | Pāli (Fausbøll 1900) | Fausbøll Latin | English (Müller SBE X 1881) | Chinese |
 | --- | --- | --- | --- | --- |
-| **heading** | **`20.   M a g g a v a g g a .`** — arabic `20.` (non-spaced) + wide space + LETTER-SPACED vagga-name `M a g g a v a g g a' + terminal full stop. Centred roman, leaf 0079 p. 62. NO chapter-19 colophon on this leaf (chapter 19 closed on preceding leaf). | **`Cap. 20.`** — centred roman, NON-letter-spaced (contrast to apparatus letter-spaced lemmas). NO vagga-name translation. NO preceding chapter-19 colophon. Standing `Cap. N.` convention. | *(pending pixel attestation of Müller p. 67)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 chapter heading pixel-fetch deferred; CBETA TEI T04n0210.xml 道行品第二十八 heading preserved as NAMED-NOT-CARRIED⟩ |
+| **heading** | **`20.   M a g g a v a g g a .`** — arabic `20.` (non-spaced) + wide space + LETTER-SPACED vagga-name `M a g g a v a g g a' + terminal full stop. Centred roman, leaf 0079 p. 62. NO chapter-19 colophon on this leaf (chapter 19 closed on preceding leaf). | **`Cap. 20.`** — centred roman, NON-letter-spaced (contrast to apparatus letter-spaced lemmas). NO vagga-name translation. NO preceding chapter-19 colophon. Standing `Cap. N.` convention. | **`CHAPTER XX.`** (large caps, terminal full stop) + blank line + **`THE WAY.`** (letter-spaced small caps, terminal full stop). Centred, roman. Running head `THE WAY.` (letter-spaced small caps) + page-no `67`. SBE X three-part heading standard. | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 chapter heading pixel-fetch deferred; CBETA TEI T04n0210.xml 道行品第二十八 heading preserved as NAMED-NOT-CARRIED⟩ |
 
 ---
 
