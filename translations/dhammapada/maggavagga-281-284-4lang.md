@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
-| **281** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **282** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **283** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **284** | *pending* | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **281** | Vācānurakkhī manasā susaṁvuto / kāyena ca akusalaṁ na kayirā¹ / ete tayo kammapathe visodhaye, / ārādhaye maggam² isippaveditaṁ. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **282** | Yogā ve jāyatī bhūrī¹ ayogā bhūrisaṁkhayo / etaṁ dvedhāpathaṁ ñatvā bhavāya vibhavāya ca / tath' attānaṁ niveseyya yathā bhūrī² pavaḍḍhati. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **283** | Vanaṁ chindatha, mā rukkhaṁ, vanato jāyatī¹ bhayaṁ, / chetvā vanaṁ² vanathañ ca nibbanā³ hotha bhikkhavo. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **284** | Yāvaṁ [hi] vanatho na chijjati / anumatto¹ pi narassa nārisu / paṭibaddhamano va tāva so / vaccho khīrapako² va mātari. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
 
 ---
 
