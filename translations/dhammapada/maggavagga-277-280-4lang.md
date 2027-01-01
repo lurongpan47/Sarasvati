@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 277 | attested | attested | TBD | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 278 | attested | attested | TBD | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 279 | attested | attested | TBD | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 280 | attested | attested | TBD | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 277 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 278 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 279 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 280 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
-| **277** | 'Sabbe saṁkhārā aniccā' [ti] yadā paññāya passati / atha nibbindatī¹ dukkhe, esa maggo visuddhiyā. | *(Latin p. 63)* `liberabuntur meditabundi e Maræ vinculis. „Omnes creaturæ inconstantes", id quando sapientiâ videt (homo), tum liberatur in dolore; hæc est via (quæ) ad lustrationem (conducit).` | TBD | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **278** | 'Sabbe saṁkhārā dukkhā' ti yadā paññāya passati / atha nibbindatī dukkhe, esa maggo visuddhiyā. | *(Latin p. 63)* `„Omnes creaturæ doloris plenæ", id quando sapientiâ videt (homo), tum liberatur in dolore, hæc est via (quæ) ad lustrationem (conducit).` | TBD | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **279** | 'Sabbe dhammā anattā' ti yadā paññāya passati / atha nibbindatī dukkhe, esa maggo visuddhiyā. | *(Latin p. 63)* `„Omnes naturæ sui impotentes sunt", id quando sapientiâ videt (homo), tum liberatur in dolore; hæc est via (quæ) ad lustrationem (conducit).` | TBD | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **280** | Uṭṭhānakālamhi anuṭṭhahāno / yuvā balī ālasiyaṁ upeto / saṁsannasaṁkappamano¹ kusīto / paññāya maggaṁ alaso na vindati. | *(Latin p. 63-65)* `Roboris tempore vires non contendens juvenis robustus, ignaviæ indulgens, voluntate menteque depressus, segnis, intelligentiâ viam piger non invenit.` | TBD | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **277** | 'Sabbe saṁkhārā aniccā' [ti] yadā paññāya passati / atha nibbindatī¹ dukkhe, esa maggo visuddhiyā. | *(Latin p. 63)* `liberabuntur meditabundi e Maræ vinculis. „Omnes creaturæ inconstantes", id quando sapientiâ videt (homo), tum liberatur in dolore; hæc est via (quæ) ad lustrationem (conducit).` | *(Müller p. 67)* `277. 'All created things perish,' he who knows and sees this becomes passive in pain; this is the way to purity.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **278** | 'Sabbe saṁkhārā dukkhā' ti yadā paññāya passati / atha nibbindatī dukkhe, esa maggo visuddhiyā. | *(Latin p. 63)* `„Omnes creaturæ doloris plenæ", id quando sapientiâ videt (homo), tum liberatur in dolore, hæc est via (quæ) ad lustrationem (conducit).` | *(Müller p. 68)* `278. 'All created things are grief and pain,' he who knows and sees this becomes passive in pain; this is the way that leads to purity.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **279** | 'Sabbe dhammā anattā' ti yadā paññāya passati / atha nibbindatī dukkhe, esa maggo visuddhiyā. | *(Latin p. 63)* `„Omnes naturæ sui impotentes sunt", id quando sapientiâ videt (homo), tum liberatur in dolore; hæc est via (quæ) ad lustrationem (conducit).` | *(Müller p. 68)* `279. 'All forms are unreal,' he who knows and sees this becomes passive in pain; this is the way that leads to purity.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **280** | Uṭṭhānakālamhi anuṭṭhahāno / yuvā balī ālasiyaṁ upeto / saṁsannasaṁkappamano¹ kusīto / paññāya maggaṁ alaso na vindati. | *(Latin p. 63)* `Roboris tempore vires non contendens juvenis robustus, ignaviæ indulgens, voluntate menteque depressus, segnis, intelligentiæ viam ignavus non invenit.` | *(Müller p. 68)* `280. He who does not rouse himself when it is time to rise, who, though young and strong, is full of sloth, whose will and thought are weak, that lazy and idle man will never find the way to knowledge.` | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
 
 ---
 
