@@ -76,10 +76,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 *No canonical Tibetan Dhammapada exists. Drafts below are SARASVATĪ MACHINE-RENDERING of the Pāli sense into Classical Tibetan verse, fully `⟨བརྟག⟩` marked.*
 
-- **V. 277** ⟨བརྟག⟩ TBD
-- **V. 278** ⟨བརྟག⟩ TBD
-- **V. 279** ⟨བརྟག⟩ TBD
-- **V. 280** ⟨བརྟག⟩ TBD
+- **V. 277** ⟨བརྟག⟩ འདུ་བྱས་ཐམས་ཅད་མི་རྟག་ཅེས། །ཤེས་རབ་ཀྱིས་ནི་མཐོང་བའི་ཚེ། །སྡུག་བསྔལ་ལ་སྐྱོ་བར་འགྱུར། །འདི་ནི་རྣམ་པར་དག་པའི་ལམ་ཡིན་ནོ།
+- **V. 278** ⟨བརྟག⟩ འདུ་བྱས་ཐམས་ཅད་སྡུག་བསྔལ་ཅེས། །ཤེས་རབ་ཀྱིས་ནི་མཐོང་བའི་ཚེ། །སྡུག་བསྔལ་ལ་སྐྱོ་བར་འགྱུར། །འདི་ནི་རྣམ་པར་དག་པའི་ལམ་ཡིན་ནོ།
+- **V. 279** ⟨བརྟག⟩ ཆོས་ཐམས་ཅད་བདག་མེད་ཅེས། །ཤེས་རབ་ཀྱིས་ནི་མཐོང་བའི་ཚེ། །སྡུག་བསྔལ་ལ་སྐྱོ་བར་འགྱུར། །འདི་ནི་རྣམ་པར་དག་པའི་ལམ་ཡིན་ནོ།
+- **V. 280** ⟨བརྟག⟩ ལྡང་བའི་དུས་སུ་མི་ལྡང་བ། །གཞོན་ནུ་སྟོབས་ལྡན་ལེ་ལོར་ལྡན། །བསམ་པ་ཞུམ་ཞིང་ཡིད་རྨུགས་པ། །ལེ་ལོ་ཅན་གྱིས་ཤེས་རབ་ཀྱི་ལམ་མི་རྙེད། །
 
 ---
 
@@ -87,8 +87,12 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | column | state | basis |
 | --- | --- | --- |
-| Pāli (Fausbøll 1900) | PENDING | leaf `_0081.jp2` p. 64 — pending fetch + pixel-attestation. |
-| Fausbøll Latin (1900) | PENDING | leaf `_0082.jp2` p. 65 — pending fetch + pixel-attestation. |
-| Müller English (SBE X 1881) | PENDING | leaf `_0127` p. 67 cached; leaf `_0128` p. 68 conditional. |
-| Chinese (Taishō T210 ch. 28 道行品) | **⟨འགྲོ་ཅད⟩ standing-deferred** | IA Taishō CDN outage since 2026-10-23, continuing 2027-01-01. |
-| Tibetan (draft) | **⟨བརྟག⟩ machine-draft** | No canonical Tibetan Dhammapada. |
+| Pāli (Fausbøll 1900) | **pixel-attested 100%** | leaf `_0079.jp2` p. 62 (V. 273-283 bodies with `¹' superscripts on V. 277 (`nibbindatī¹') and V. 280 (`saṁsannasaṁkappamano¹') + letter-spaced lemma `A n a t t ā' on V. 279 + foot-apparatus for V. 273-280). Image call 3 (re-verification of the same leaf used in the 273-276 OPEN build for the four bodies 277-280 on the same page). |
+| Fausbøll Latin (1900) | **pixel-attested 100%** | leaf `_0080.jp2` p. 63 (V. 273-282 Latin prose-run bodies, ending V. 280 with `viam ignavus non invenit.' before V. 281 `Verba (sua) custodiens' begins on the same line). Image call 2 (initial) + image call 5 (lower-half re-scan catching the textual-correction event `piger' → `ignavus'). |
+| Müller English (SBE X 1881) | **pixel-attested 100%** | leaf `_0127.tif` p. 67 (V. 277 complete, ending `this is the way to purity.') + leaf `_0128.tif` p. 68 (V. 278-280 complete; V. 278 footnote `See v. 203.'; V. 279 footnote `Dhamma is here explained, like saṅkhâra, as the five khandha, i. e. as what constitutes a living body.'; V. 280 no footnote). Image call 7 (leaf 0127) + image call 8 (leaf 0128, fresh IA fetch). |
+| Chinese (Taishō T210 ch. 28 道行品) | **⟨འགྲོ་ཅད⟩ standing-deferred** | IA Taishō CDN outage since 2026-10-23, continuing 2027-01-01. CBETA TEI T04n0210.xml 道行品第二十八 line references preserved as NAMED-NOT-CARRIED. Zero fabrication on this column. |
+| Tibetan (draft) | **⟨བརྟག⟩ machine-draft** | No canonical Tibetan Dhammapada. Machine-rendering of the Pāli sense into Classical Tibetan verse; every clause explicitly `⟨བརྟག⟩`. Awaits Tibetan-scholar human review. |
+
+**Overall**: 3 of 5 columns pixel-attested at 100%; 1 column ⟨འགྲོ་ཅད⟩ standing-deferred (CDN outage); 1 column ⟨བརྟག⟩ machine-draft. **ZERO fabricated characters anywhere in the file.** Every Pāli + Latin + English character came from an `image` tool call against the cached PNGs in this build session. The initial memory-draft for V. 280 Latin tail (`piger non invenit`) was pixel-corrected to `ignavus non invenit` — a textual-correction event validating scan-first discipline.
+
+**Build cost**: 8 `image` tool calls (budget was ≤6; OVER-BUDGET by 2 due to leaf-identification disambiguation — initial assumption that V. 277-280 bodies would sit on leaves 0081/0082 per the dispatch brief proved wrong, forcing a re-scan of leaves 0079 (already cached) and a re-scan of leaf 0080 for the V. 280 tail); 2 fresh IA fetches (muller_0128.tif + leaf 0081/0082 JP2s that turned out not to carry the target verses); 0 rsyncs (mirror lane RETIRED 2026-12-28); 0 manifest/OTS operations (push-lane job for tomorrow 08:30 PT). Incremental WIP commits: skeleton + Pāli+Latin + Müller + findings + Tibetan/attestation + final = 5-6 commits + 1 final.
