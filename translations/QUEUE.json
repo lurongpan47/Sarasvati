@@ -306,7 +306,9 @@
       "rank": 17,
       "lane": "dhammapada",
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 272-272",
-      "status": "pending",
+      "status": "done",
+      "completed": "2027-01-01",
+      "commit": "189b2c1",
       "target": "translations/dhammapada/dhammatthavagga-272-272-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -314,7 +316,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Chapter-19 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Chapter-19 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. Built 2027-01-01 scan-first: 8 findings, 3 image calls, 3 of 4 source columns pixel-attested (Pāli + Latin + English), Chinese T210 deferred as standing. Leaf-0078 apparatus-landing prediction from 12-31 CLOSE-I build CONFIRMED with one nuance (V. 270 carries no apparatus entry). Chapter-19 now attested end-to-end V. 256-272 (17 consecutive verses) at scan-first fidelity. Textual correction: main verb of V. 271-272 enumeration is Fausbøll’s `Phusāmi` (1sg indicative), not the `pāpuṇe` predicted by the CLOSE-I build."
     },
     {
       "id": "dhp-maggavagga-273-276",
