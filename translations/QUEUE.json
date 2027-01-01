@@ -360,7 +360,9 @@
       "rank": 20,
       "lane": "dhammapada",
       "title": "Dhammapada Maggavagga (ch. 20) V. 281-284",
-      "status": "pending",
+      "status": "done",
+      "completed": "2027-01-01",
+      "commit": "<will-patch-in-final>",
       "target": "translations/dhammapada/maggavagga-281-284-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -368,7 +370,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. Initial dispatch 12:30 UTC died silent at 12:37 after 4 WIP commits (skeleton + Pali + Latin + Muller); CONTINUATION subagent 15:30 UTC closed with findings/Tibetan/matrix + CHANGELOG + final."
     },
     {
       "id": "dhp-maggavagga-285-288",
