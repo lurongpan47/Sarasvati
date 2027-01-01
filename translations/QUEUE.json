@@ -308,7 +308,7 @@
       "title": "Dhammapada Dhammatthavagga (ch. 19) V. 272-272",
       "status": "done",
       "completed": "2027-01-01",
-      "commit": "189b2c1",
+      "commit": "1ab81e5",
       "target": "translations/dhammapada/dhammatthavagga-272-272-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
