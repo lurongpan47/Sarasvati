@@ -26,7 +26,7 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 27 奉持品) |
 | --- | --- | --- | --- | --- |
-| **272** | _(pending image-call 1)_ | _(pending image-call 2)_ | _(pending image-call 3)_ | ⟨འགྲོ་ཅད⟩ |
+| **272** | Phusāmi nekkhammasukhaṁ¹ aputhujjanasevitaṁ; / bhikkhu vissāsa² mâpādi appatto āsavakkhayaṁ. | _(pending image-call 2)_ | _(pending image-call 3)_ | ⟨འགྲོ་ཅད⟩ |
 
 **Chapter colophon (pixel-attested on leaf 0077 immediately below V. 272):** `Dhammaṭṭhavaggo ekūnavīsatimo.`
 
