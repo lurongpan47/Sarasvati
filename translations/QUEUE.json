@@ -380,7 +380,7 @@
       "title": "Dhammapada Maggavagga (ch. 20) V. 285-288",
       "status": "done",
       "completed": "2027-01-01",
-      "commit": "<WILL-PATCH-AT-FINAL>",
+      "commit": "0ecbf95",
       "target": "translations/dhammapada/maggavagga-285-288-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
