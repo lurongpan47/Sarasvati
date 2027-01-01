@@ -80,9 +80,16 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 ---
 
-## Tibetan machine-draft column
+## Tibetan machine-draft column ⟨བརྟག⟩ — machine draft awaiting Tibetan-scholar review
 
-*(pending — machine draft of V. 273-276 in Classical Tibetan, fully `⟨བརྟག⟩` marked, labelled "machine draft awaiting Tibetan-scholar review". Will be populated after pixel work on source columns completes.)*
+*No canonical Tibetan Dhammapada exists; the Udānavarga (Ch'os kyi tshigs su bcad pa) is the closest Tibetan parallel but its verse-numbering does NOT align with Fausbøll's Pāli Dhp V. 273-276. The draft below is SARASVATĪ MACHINE-RENDERING of the Pāli sense into Classical Tibetan verse, fully `⟨བརྟག⟩` marked. NEVER a claim of canonical attestation.*
+
+- **V. 273** ⟨བརྟག⟩ ལམ་རྣམས་ཀྱི་མཆོག་ནི་ཡན་ལག་བརྒྱད་པའི་ལམ། །བདེན་པ་རྣམས་ཀྱི་མཆོག་ནི་ཚིག་བཞི། །ཆོས་རྣམས་ཀྱི་མཆོག་ནི་འདོད་ཆགས་བྲལ་བ། །མི་རྐང་གཉིས་པ་རྣམས་ཀྱི་མཆོག་ནི་མིག་ལྡན་པ། །
+- **V. 274** ⟨བརྟག⟩ འདི་ཉིད་ལམ་ཡིན་ཏེ། །ཤེས་པ་དག་པར་བྱེད་པའི་གཞན་ནི་མེད། །ལམ་འདིར་ཁྱོད་ཅག་ཞུགས་ཤིག །གཞན་ནི་བདུད་ཀྱི་རྨོངས་པར་བྱེད་པ་ཡིན། །
+- **V. 275** ⟨བརྟག⟩ ལམ་འདིར་ཁྱོད་ཅག་ཞུགས་ནས། །སྡུག་བསྔལ་གྱི་མཐར་བྱེད་ནུས། །ཟུག་རྔུ་འཛད་པར་བྱེད་པ་རིག་ནས། །ངས་ལམ་འདི་བསྟན་ཏོ། །
+- **V. 276** ⟨བརྟག⟩ ཁྱོད་ཅག་གིས་ཉིད་བརྩོན་འགྲུས་བྱ་དགོས། །དེ་བཞིན་གཤེགས་པ་རྣམས་ནི་སྟོན་པ་པོ་ཁོ་ན་ཡིན། །ལམ་འདིར་ཞུགས་པའི་བསམ་གཏན་པ་རྣམས། །བདུད་ཀྱི་འཆིང་བ་ལས་གྲོལ་བར་འགྱུར། །
+
+*Every Tibetan clause above is `⟨བརྟག⟩` machine-draft, NOT a canonical rendering. Standing recruitment effort for Tibetan-scholar human review continues.*
 
 ---
 
@@ -92,6 +99,16 @@ This is the CHAPTER-20 OPENING build. Prior chapter (19 Dhammaṭṭhavagga) clo
 
 ---
 
-## Attestation matrix
+## Attestation matrix (column-level)
 
-*(pending — final tally of pixel-attested vs ⟨བརྟག⟩ vs ⟨འགྲོ་ཅད⟩ cells)*
+| column | state | basis |
+| --- | --- | --- |
+| Pāli (Fausbøll 1900) | **pixel-attested 100%** | leaf `_0079.jp2` p. 62 (chapter-20 heading `20.   M a g g a v a g g a .' + V. 273-276 bodies with `¹²' superscripts + foot-apparatus for V. 273-280). Image call 1. |
+| Fausbøll Latin (1900) | **pixel-attested 100%** | leaf `_0080.jp2` p. 63 (chapter-20 heading `Cap. 20.' non-letter-spaced + V. 273-280 Latin prose-run bodies). Image call 2. Foot-apparatus on this leaf runs AHEAD to V. 281-283 (FINDING C apparatus-offset). |
+| Müller English (SBE X 1881) | **pixel-attested 100%** | tif `_0127.tif` p. 67 (`CHAPTER XX.` + `THE WAY.` three-part heading + running head `THE WAY.' + V. 273-276 separate paragraphs + V. 273 Four-Truths mini-catechism footnote + V. 274 alt-rendering footnote + V. 275 arrow/thorn footnote). Image call 3. Fresh IA fetch this session (1 of 1 budget). |
+| Chinese (Taishō T210 ch. 28 道行品) | **⟨འགྲོ་ཅད⟩ standing-deferred** | IA Taishō CDN outage since 2026-10-23, continuing 2027-01-01. CBETA TEI T04n0210.xml 道行品第二十八 line references preserved as NAMED-NOT-CARRIED. Zero fabrication on this column. |
+| Tibetan (draft) | **⟨བརྟག⟩ machine-draft** | No canonical Tibetan Dhammapada. Machine-rendering of the Pāli sense into Classical Tibetan verse; every clause explicitly `⟨བརྟག⟩`. Awaits Tibetan-scholar human review. |
+
+**Overall**: 3 of 5 columns pixel-attested at 100%; 1 column ⟨འགྲོ་ཅད⟩ standing-deferred (CDN outage); 1 column ⟨བརྟག⟩ machine-draft. **ZERO fabricated characters anywhere in the file.** Every Pāli + Latin + English character came from an `image` tool call against the cached PNGs in this build session.
+
+**Build cost**: 3 `image` tool calls (out of ≤6 budget); 1 fresh IA fetch (muller_0127.tif → PNG conversion); 0 rsyncs (mirror lane RETIRED 2026-12-28); 0 manifest/OTS operations (push-lane job). 8 WIP commits + 1 final commit.
