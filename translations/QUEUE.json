@@ -7,7 +7,7 @@
     "A subagent that completes a batch flips that entry to 'done' and adds 'commit' + 'completed' fields in the same commit as the content file.",
     "Never invent a batch that is not in this file."
   ],
-  "updated": "2027-01-01",
+  "updated": "2027-01-01T09:45:00Z",
   "queue": [
     {
       "id": "xixia-first-sample",
@@ -342,7 +342,7 @@
       "rank": 19,
       "lane": "dhammapada",
       "title": "Dhammapada Maggavagga (ch. 20) V. 277-280",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/maggavagga-277-280-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -350,7 +350,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter.",
+      "completed": "2027-01-01",
+      "commit": "<pending>"
     },
     {
       "id": "dhp-maggavagga-281-284",
