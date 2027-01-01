@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
-| **281** | Vācānurakkhī manasā susaṁvuto / kāyena ca akusalaṁ na kayirā¹ / ete tayo kammapathe visodhaye, / ārādhaye maggam² isippaveditaṁ. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **282** | Yogā ve jāyatī bhūrī¹ ayogā bhūrisaṁkhayo / etaṁ dvedhāpathaṁ ñatvā bhavāya vibhavāya ca / tath' attānaṁ niveseyya yathā bhūrī² pavaḍḍhati. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **283** | Vanaṁ chindatha, mā rukkhaṁ, vanato jāyatī¹ bhayaṁ, / chetvā vanaṁ² vanathañ ca nibbanā³ hotha bhikkhavo. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
-| **284** | Yāvaṁ [hi] vanatho na chijjati / anumatto¹ pi narassa nārisu / paṭibaddhamano va tāva so / vaccho khīrapako² va mātari. | *pending* | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **281** | Vācānurakkhī manasā susaṁvuto / kāyena ca akusalaṁ na kayirā¹ / ete tayo kammapathe visodhaye, / ārādhaye maggam² isippaveditaṁ. | *(Latin p. 63)* `Verba (sua) custodiens (sit), mente bene domitus (sit), corporeque malum ne faciat; has tres actionis vias purget, amplectatur viam a vatibus enarratam.` | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **282** | Yogā ve jāyatī bhūrī¹ ayogā bhūrisaṁkhayo / etaṁ dvedhāpathaṁ ñatvā bhavāya vibhavāya ca / tath' attānaṁ niveseyya yathā bhūrī² pavaḍḍhati. | *(Latin p. 63 → p. 65)* `E meditatione certe nascitur intelligentia, e distractione intelligentiæ interitus; hac bipartita via cognita incrementi et decrementi, talem se ipse reddat (homo), ut intelligentia crescat.` | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **283** | Vanaṁ chindatha, mā rukkhaṁ, vanato jāyatī¹ bhayaṁ, / chetvā vanaṁ² vanathañ ca nibbanā³ hotha bhikkhavo. | *(Latin p. 65)* `Cupiditatem (vana i. e. cupiditas s. silva) exstirpate, non arborem (dico), e cupiditate oritur metus; cupiditate vel minima exstirpata (miseriis) liberati estote, o mendici.` | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
+| **284** | Yāvaṁ [hi] vanatho na chijjati / anumatto¹ pi narassa nārisu / paṭibaddhamano va tāva so / vaccho khīrapako² va mātari. | *(Latin p. 65)* `Quamdiu enim cupiditas non exstirpatur vel minima viri in feminas, tamdiu mente constrictus est ille, sicut vitulus lactens matri.` | *pending* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred⟩ |
 
 ---
 
