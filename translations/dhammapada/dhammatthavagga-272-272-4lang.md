@@ -90,13 +90,29 @@ The chapter therefore defines EIGHT Buddhist-identity terms by negation-plus-pos
 
 ## Modern Chinese (现代汉语) — Sarasvatī machine draft ⟨བརྟག⟩
 
-_(pending)_
+> **272。** 我触及出离之乐，非凡夫所能享。比丘啊，未滵尽漏者，勿生自满。⟨བརྟག⟩
+>
+> *（译法说明）*
+>
+> - `Phusāmi` — 「我触及」，第一人称现在式等致频严格；非愿望语气「愿我得」，而是自述语气「我触」。
+> - `nekkhammasukha` — 「出离之乐」；`nekkhamma` 古汉译「出离」，指离家以至离五欲的小、大、极三重层次；象魏晨《通用》以「release / 解脱」换之实失原義（见上文 V. 272 Finding 3）。
+> - `aputhujjanasevita` — 「非凡夫所能享」；`a-` 私称字首 + `puthujjana` 「凡夫」 + `sevita` 「所亲近、所依止」，等致整体的「不被凡夫所涉足」。
+> - `vissāsa mâpādi` — 「勿生自满」；`mā + apādi` 私称 + 过去式二称命令「未曾生」，全句「于自己未月漏尽之前、勿生信赖／自满」。
+> - `āsavakkhaya` — 「漏尽」；`āsava` 诸漏（欲、有、见、无明四漏）+ `khaya` 尽；此为一切阱漢所致。Müller 「the extinction of desires」将 `āsava` 简化为「desires」，是译变。
+>
+> **章末尾颗 / chapter colophon：** `Dhammaṭṭhavaggo ekūnavīsatimo.` — 《法句经奉持品》第十九章童。
+>
+> *本 V. 272 为章 19 的收束单句，接续 V. 271 未完的五项枚举。所有中文仅作机器草稿，待中文审校。*
 
 ---
 
 ## Tibetan draft (བོད་ཡིག) — Sarasvatī machine draft ⟨བརྟག⟩
 
-_(pending)_
+> **272。** ངས་ནི་ངེས་འབྱུང་གི་བདེ་བ་རེག།  སོ་སྱེས་སྐྱེ་བོས་མ་སྤྱད་པའི།  དགེ་སྲུང་ཁྱོད་མ་མ་ཡིད་ཅེས་བྱེད།  ཟག་པ་ཟད་མ་ཐོབ་བར་ཡིད་ཅེས་མ་བྱེད།  ⟨བརྟག⟩
+>
+> **ལེུ་མཇུག་མདོ།། ཅོས་གནས་པའི་ཚོམས་ལེུ་བཅུ་དགུ་པ།།** — *Dhammaṭṭhavaggo ekūnavīsatimo.*
+>
+> *Note: Tibetan draft follows CLOSE-I register conventions (nekkhamma = ངས་ནི་ནེས་འབྱུང་བ in the renunciation-of-household sense; `puthujjana` = སོ་སྱེས་སྐྱེ་བོ; `āsava` = ཟག་བཅད). Marked ⟨བརྟག⟩ — requires Tibetan scholar review before any downstream use. Not derived from any Kangyur rendering known to the subagent; metrical fidelity and sandhi NOT checked.*
 
 ---
 
