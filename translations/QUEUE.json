@@ -334,7 +334,7 @@
       ],
       "note": "Chapter-20 OPEN event. Built 2027-01-01 06:30 UTC subagent sarasvati-t3-maggavagga-273-276-retry (second attempt, 03:30 subagent silent-death); 3 image calls, 1 IA fetch (muller_0127.tif), 9 findings, 8 wip commits. Silent-death-prevention via early-skeleton-commit discipline (new).",
       "completed": "2027-01-01",
-      "commit": "db9094f"
+      "commit": "5a10ded"
     },
     {
       "id": "dhp-maggavagga-277-280",
