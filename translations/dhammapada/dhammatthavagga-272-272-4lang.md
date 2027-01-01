@@ -120,9 +120,9 @@ The chapter therefore defines EIGHT Buddhist-identity terms by negation-plus-pos
 
 | Column | Status |
 | --- | --- |
-| Pāli (Fausbøll 1900) | _(pending)_ |
-| Fausbøll Latin (1900) | _(pending)_ |
-| English (Müller SBE X 1881) | _(pending)_ |
+| Pāli (Fausbøll 1900) | **attested** — leaf 0077 (printed p. 60), V. 272 body + chapter colophon `Dhammaṭṭhavaggo ekūnavīsatimo.` pixel-read 2027-01-01 UTC |
+| Fausbøll Latin (1900) | **attested** — leaf 0078 (printed p. 61), V. 272 Latin prose + V. 268-272 apparatus block (V. 270 absent as expected) pixel-read 2027-01-01 UTC |
+| English (Müller SBE X 1881) | **attested** — muller_0126 (printed p. 66, running head `DHAMMAPADA. CHAP. XIX.`), joint V. 271, 272 block + Müller footnote `272. See Childers, Notes, p. 7.` pixel-read 2027-01-01 UTC |
 | Chinese (Taishō T210 ch. 27 奉持品) | **not attested** — ⟨འགྲོ་ཅད⟩ (standing IA Taishō CDN outage since 10-23) |
 | Modern Chinese draft | ⟨བརྟག⟩ — machine draft, needs Chinese-reader review |
 | Tibetan draft | ⟨བརྟག⟩ — machine draft, needs Tibetan-scholar review |
