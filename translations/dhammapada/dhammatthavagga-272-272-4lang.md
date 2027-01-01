@@ -34,7 +34,57 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 ## V. 272 — expanded footnote block
 
-_(pending — see finding-block section below)_
+**Pixel-attested apparatus (Fausbøll p. 61, leaf 0078):** *V. 272.* ¹ `Bʳ nekkhama-`. ² `so Cᵏ Cᶜ Sᵏ for vissāsaṁ, metri causa, cfr. kuta v. 74, Bʳ visāsa, Jāt. III ⁸⁰⁄₄.` Followed by the sperrdruck lemma-gloss `A p p a t t a = S. a-prāpta.` (numerator of the Jātaka fraction is damaged in this impression; `80` is the most plausible reading). The apparatus block on leaf 0078 opens with the run-over catchword `brahmacariyaṁ.` (completing the V. 267 note that broke off on leaf 0077 at `Bʳ bāhitvā`) and then carries V. 268, V. 269, V. 271, V. 272 in order — V. 270 has NO apparatus entry on either plate.
+
+**Finding 1 — leaf-0078 apparatus-landing prediction from the 2026-12-31 CLOSE-I build is CONFIRMED (with one nuance).** The V. 268-271 build (commit 15d0981, 2026-12-31) predicted that “apparatus for V. 268-272 begins on this leaf after the catchword `brahmacariyaṁ.` continuation from leaf 0077.” Today’s pixel-read verifies: (a) the catchword `brahmacariyaṁ.` IS the first token of the apparatus block on leaf 0078 (completing the V. 267 `Bʳ bāhitvā`- tail from leaf 0077); (b) apparatus entries for V. 268, V. 269, V. 271, V. 272 all appear here. The nuance not predicted by the CLOSE-I build: **V. 270 carries no apparatus entry on either plate.** V. 270 was also the chapter’s cleanest main-text line (no superscripts on p. 60), so the absence of a foot-note is internally consistent with the verse bearing no variant readings worth recording in Fausbøll’s apparatus economy. The CLOSE-I finding-7 (“apparatus for V. 267 continues to leaf 0078 head”) is likewise confirmed.
+
+**Finding 2 — the resolving verb `phāsāmi` / `phusāmi` (Fausbøll’s reading) is the syntactic cap the CLOSE-I build predicted.** The CLOSE-I finding-8 stated: “the five `na`-items of V. 271 all depend on a single main verb that appears only in V. 272 (`pāpuṇe` = `may I attain`), making the enumeration syntactically incomplete without V. 272.” Today’s pixel-read of Fausbøll’s Pāli gives the main verb as **`Phusāmi`** (first-person singular present indicative of `phusati` ‘touches, attains’) rather than the optative `pāpuṇe` predicted from memory of the PTS/Von-Hinüber editions. The two readings agree in semantic effect (‘I touch / may I attain’) but differ in mood and person: Fausbøll’s `phusāmi` is first-person **indicative**, turning V. 271-272 into a first-person confessional rather than an optative wish. This is a **textual correction** to the CLOSE-I build’s prediction: the verb is `phusāmi`, not `pāpuṇe`, in the Fausbøll recension. The syntactic dependency the CLOSE-I build identified (V. 271’s five `na`-items depending on V. 272’s main verb) is nevertheless confirmed.
+
+**Finding 3 — `nekkhammasukhaṁ aputhujjanasevitaṁ` is the chapter’s doctrinal punchline, and Müller’s gloss partly obscures it.** V. 272a reads literally “I touch the happiness-of-renunciation not-frequented-by-the-worldling.” The compound `aputhujjana-sevitaṁ` (privative `a-` + `puthujjana` ‘ordinary person, worldling’ + past-participle `sevita` ‘frequented, resorted-to’) is a formal double-negation that sharply demarcates the arahant’s joy from any pleasure accessible to the unawakened. Müller’s “happiness of release which no worldling can know” (SBE X p. 66) rendering (a) substitutes ‘release’ for ‘renunciation’ — blurring `nekkhamma` (renunciation of the household life, specifically the third ariya-thought) into the broader soteriological lexicon of `vimutti / mokkha`; (b) compresses ‘not-frequented-by’ into ‘can know’, shifting from *practice* (not partaken of) to *cognition* (not knowable). These are translation-theory choices of Müller’s 1881 readership-oriented SBE edition, not errors, but they worth flagging for modern critical use. Fausbøll’s Latin `secessus gaudium viris excellentibus appetitum` (‘joy-of-withdrawal desired-by excellent-men’) is closer to the Pāli’s formal shape.
+
+**Finding 4 — the apparatus’ `vissāsa` defence is a metrical-meaning interlock worth unpacking.** Fausbøll’s V. 272 foot-note ² reads: `so Cᵏ Cᶜ Sᵏ for vissāsaṁ, metri causa, cfr. kuta v. 74, Bʳ visāsa`. Three of Fausbøll’s four manuscript witnesses (Cambridge-k, Cambridge-c, Sinhalese-k) give `vissāsa` (without the final niggahīta `ṁ`) for what strict sandhi/morphology would demand be `vissāsaṁ` (accusative singular governing `māpādi`). Fausbøll ADOPTS `vissāsa` in his main text explicitly `metri causa` (‘for-metre’s-sake’) — i.e. the shortened form is required by the śloka metre even though it leaves the accusative morphologically defective. The cross-reference `cfr. kuta v. 74` points to V. 74 of the Dhammapada where the same metri-causa shortening occurs with `kutaṇā`/`kuta`. The Burmese witness (Bʳ) gives the further-shortened `visāsa` (single-s), likely a scribal simplification rather than an independent tradition. The sperrdruck gloss `A p p a t t a = S. a-prāpta` aligns the Pāli `appatto` with Sanskrit `a-prāpta` ‘not-attained’ — the privative-past-participle form of `√pāp` that the CLOSE-I build had (mistakenly) predicted as the main verb of V. 272.
+
+**Finding 5 — Müller’s joint-numbering of V. 271, 272 is now cross-confirmed from the English side.** CLOSE-I finding 8 read Fausbøll’s Latin as supporting Müller’s joint-numbering of V. 271-272 (single-sentence enumeration depending on V. 272’s main verb). Today’s read of Müller p. 66 confirms directly: the print block is headed `271, 272.` (comma, no ‘and’, no en-dash) and the verses run as a single paragraph with NO paragraph break between them. Müller inserts a full-stop after “know.” mid-paragraph (the natural English-sentence end), then begins V. 272’s imperative “Bhikshu, be not confident” without a paragraph break. His sole footnote on this block is a terse deferral: `272. See Childers, Notes, p. 7.` — Müller declines to gloss `āsavakkhaya`, `nekkhamma`, or `aputhujjanasevita` himself, referring the reader to R. C. Childers’ *Notes on the Sinhalese Buddhist Literature* (1876) instead. This is a rare point in SBE X where Müller’s characteristic paraphrase apparatus falls silent — worth noting as a marker of where Müller felt outside his own Pāli-lexical comfort zone.
+
+**Finding 6 — chapter colophon `Dhammaṭṭhavaggo ekūnavīsatimo.` is pixel-attested and closes chapter 19 end-to-end.** Immediately below V. 272 on leaf 0077 (p. 60), centred and set off by a short horizontal rule, stands the chapter colophon: **`Dhammaṭṭhavaggo ekūnavīsatimo.`** (‘The Dhammaṭṭhavagga, the nineteenth [chapter].’ `ekūna-vīsati-ma` = ‘one-less-than-twenty-th’ = nineteenth, the standard Indic ordinal for 19.) The colophon carries the long-ū on `ekūna-`, the long-ī on `-vīsati-`, and the doubled-ṭ in `Dhammaṭṭha-`, all preserved in the pixel-read. This colophon is the chapter-19 structural CLOSE marker; today’s attestation completes the chapter-19 arc that opened with the 2026-12-30 V. 256-259 build and ran through V. 260-263 (12-30), V. 264-267 (12-31 BODY-II), V. 268-271 (12-31 CLOSE-I), and now V. 272 (2027-01-01 CLOSE-II). Chapter 19 is now attested end-to-end at scan-first fidelity across 17 consecutive verses.
+
+**Finding 7 — full chapter-19 definition-by-negation tally across V. 256-272 (structural summary).** The chapter’s signature architecture (`na X-ena Y hoti; … ariyo / sādhu / sāmiṇo ti pavuccati`) is now attested across the following seven definienda:
+
+| Verses | Definiendum | Negative / positive axis |
+| --- | --- | --- |
+| 256-257 | `dhammaṭṭha` (one-who-stands-in-dhamma, the chapter’s title term) | ‘not by forceful-pushing’ / ‘by carefully-discerning both dhamma & a-dhamma’ |
+| 258-259 | `paṇḍita` (wise-one) | ‘not by much speaking’ / ‘by being peaceful, friendly, fearless’ |
+| 260-261 | `thera` (elder) | ‘not by grey hair’ / ‘by truth, dhamma, non-harming, self-control’ |
+| 262-263 | `sādhu-rūpa` (of-good-form) | ‘not by mere bodily beauty or fluent speech’ / ‘by having cut off envy, greed, deceit’ |
+| 264-265 | `samaṇa` (renunciant) | ‘not by shaven head without discipline’ / ‘by being calmed (root `√śam`)’ |
+| 266-267 | `bhikkhu` (alms-mendicant) | ‘not by begging alms from others’ / ‘by taking up the entire dhamma and living the holy-life’ |
+| 268-269 | `muni` (sage / silent-one) | ‘not by silence (`monena`)’ / ‘by weighing both worlds (`munāti`)’ |
+| 270 | `ariya` (noble-one) | ‘not by harming beings’ / ‘by non-harming of all beings’ |
+| 271-272 | *(no new definiendum — chapter-closing first-person confession)* | ‘not by five penultimate attainments alone’ / ‘I touch the renunciation-joy unfrequented-by-the-worldling’ |
+
+The chapter therefore defines EIGHT Buddhist-identity terms by negation-plus-positive, then closes with a first-person confession-vow (V. 271-272) that refuses complacency even about the penultimate attainments and aims at `āsavakkhaya` (the destruction of the cankers) as the only legitimate terminus. The chapter’s signature move — denying that outward marks (silence, grey hair, shaven head, begging bowl, fluent speech, discipline-and-vows alone, learning alone, trance alone, solitary sleep alone) suffice for Buddhist identity — is thus structurally complete at V. 272.
+
+**Finding 8 — typographic singularity of the chapter-close plate (leaf 0077).** The chapter-close plate is the densest in the chapter: it carries 11 verses of Pāli (V. 262-272, where every other chapter-19 plate carries 4-6 verses) AND the chapter colophon AND the continuation of the prior chapter’s apparatus (V. 262-267 foot-notes) all on a single plate. The typesetting compromise shows in two signals pixel-observed today: (a) the verse-numbers in the small-figure margin are visibly battered, the `272.` reading almost as `27a.`; (b) the apparatus overflows entirely to leaf 0078 (as the CLOSE-I build predicted and today confirmed). This density pattern is a Fausbøll 1900 editorial signature at chapter-CLOSE plates — a useful codicological marker for future scan-first builds approaching any chapter-close verse in this edition.
+
+---
+
+### Scratch note — V. 272 Pāli body verbatim as printed (leaf 0077, margin-numeral aligned)
+
+```
+272.  Phusāmi nekkhammasukhaṁ¹ aputhujjanasevitaṁ;
+      bhikkhu vissāsa² mâpādi appatto āsavakkhayaṁ.
+
+      Dhammaṭṭhavaggo ekūnavīsatimo.
+```
+
+### Scratch note — V. 272 Latin body verbatim as printed (leaf 0078, margin-numeral aligned, with run-in from V. 271)
+
+```
+271.  …vel lecto
+272.  secreto adipiscor secessus gaudium viris excellentibus
+      appetitum; o bhikkhus, ne fiduciam habueris qui
+      cupiditatum interitum non sis adeptus.
+```
 
 ---
 
