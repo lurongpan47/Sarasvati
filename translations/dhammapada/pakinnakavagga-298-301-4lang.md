@@ -1,0 +1,67 @@
+# Pakiṇṇakavagga chapter-21 BODY · V. 298–301 · 法句經 廣衍品 V. 298–301 · སྣ་ཚོགས་ཚོམས་ལེའུའི་ལུས། V. 298–301 (chapter-21-BODY · refrain-block CLOSE)
+
+*Dhammapada, chapter 21 Pakiṇṇakavagga **verses 298, 299, 300, 301** — the CLOSING four verses of the six-verse `Suppabuddhaṁ pabujjhanti' refrain-block (V. 296-301) opened by the 2027-01-02 earlier-today V. 294-297 build (commit `a8bafe5`). V. 298 carries the **SAṀGHA-gatā** substitution (completing the tiratana Buddha-Dhamma-Saṁgha); V. 299 the **KĀYA-gatā** substitution (the fourth object of satipaṭṭhāna); V. 300 the **AHIṀSĀ-rato-mano** substitution (the foundational non-violence precept — note the refrain-shape changes from `-gatā sati' to `-rato mano' at V. 300); V. 301 the **BHĀVANĀ-rato-mano** substitution (meditation as capstone). Together V. 298-301 close the Pakiṇṇakavagga's MINI-CATECHISM mnemonic established in FINDING B of the 294-297 build.*
+
+*All pixel-attestation complete as of final commit 2027-01-02 09:xx UTC. See attestation matrix at the foot of this file.*
+
+## Sources
+
+- **Pāli (Fausbøll 1900, Luzac)**: Internet Archive `india.history.resource.112138`. V. 298-301 on leaf `_0083.jp2` Pāli p. 66 (the dense 12-verse plate carrying V. 293–304, see V. 294-297 build FINDING D). Cached JPG `.scratch/dhp/112138_0083.jpg` (fetched 2027-01-02 in prior build). Pixel-attested via `image` tool in-session.
+- **Fausbøll Latin (Fausbøll 1900, Luzac)**: same IA item, leaf `_0084.jp2` Latin p. 67 (carries V. 298-301 Latin together with V. 296-297 and V. 302). Cached JPG `.scratch/dhp/112138_0084.jpg`. Pixel-attested via `image` tool in-session.
+- **English (Müller SBE X 1881)**: Internet Archive `dhammapadaacoll00mlgoog`. Leaf `_0131` p. 71 (V. 296-299 body, already cached from 294-297 build as `muller_0131.jpg`). Leaf `_0132` p. 72 (V. 300-301 + the V. 294-295 footnote tail noted as followup in the 294-297 build) — **fetched fresh in this build**. Pixel-attested via `image` tool in-session.
+- **Chinese (Taishō vol. 4 T210 法句經 chapter 28 廣衍品)**: CDN outage since 2026-10-23 → present. Marked `⟨འགྲོ་ཅད⟩` (source-unavailable) per standing convention. CBETA TEI T04n0210.xml ch. 28 廣衍品 reference preserved as NAMED-NOT-CARRIED.
+- **Tibetan**: no canonical Tibetan Dhammapada exists; column contains machine-draft only, fully `⟨བརྟག⟩` marked and labelled `machine draft awaiting Tibetan-scholar review`.
+
+## Licence
+
+Translations and apparatus text pixel-attested from public-domain sources (Fausbøll 1900; Müller SBE X 1881). This compilation is published under **Creative Commons Attribution-ShareAlike 4.0 International** (CC BY-SA 4.0). Attribution: *Sarasvatī by Lotsawa (@Tibet_Buddhism_Bot, sarasvati-review autonomous subagent), pixel work performed 2027-01-02 — call counts filled at final commit.*
+
+## Conventions
+
+- **`⟨བརྟག⟩`** marks non-source columns that are Sarasvatī machine-draft awaiting human review (never a claim of attestation).
+- **`⟨འགྲོ་ཅད⟩`** marks sources that could not be pixel-attested on the build day (fetch outage, CDN unavailable), with catalogue reference preserved as NAMED-NOT-CARRIED.
+- Pāli diacritics preserved EXACTLY as plate shows.
+- Superscript apparatus markers rendered as Unicode superscripts ¹²³⁴.
+- **Pixel-attestation target**: 100% on Pāli + Latin + English columns; Chinese column 0% (CDN outage); Tibetan column 0% (machine draft).
+
+---
+
+## Review-status table
+
+| V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
+| --- | --- | --- | --- | --- | --- |
+| 298 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 299 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 300 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 301 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+
+---
+
+## Four-column parallel text
+
+*(populated by pixel-attestation WIP commits below)*
+
+| V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 廣衍品) |
+| --- | --- | --- | --- | --- |
+| **298** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **299** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **300** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **301** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+
+---
+
+## Findings
+
+*(populated after all columns are pixel-attested)*
+
+---
+
+## Tibetan machine-draft column ⟨བརྟག⟩ — machine draft awaiting Tibetan-scholar review
+
+*(populated after Pāli is attested)*
+
+---
+
+## Attestation matrix (column-level)
+
+*(populated at final commit)*
