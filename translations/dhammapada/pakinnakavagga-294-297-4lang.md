@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 294 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
-| 295 | attested | attested (with cross-line hyphen-breaks `brahma-/nicis` and `brāh-/manas`) | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
-| 296 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
-| 297 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
+| 294 | attested | attested | attested (with joint 294-295 footnote) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
+| 295 | attested | attested (with cross-line hyphen-breaks `brahma-/nicis` and `brāh-/manas`) | attested (shares V. 294 footnote) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
+| 296 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
+| 297 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 29 廣衍品) |
 | --- | --- | --- | --- | --- |
-| **294** | Mātaraṁ pitaraṁ hantvā rājāno dve ca khattiye / raṭṭhaṁ sānucaraṁ hantvā anīgho¹ yāti brāhmaṇo. | *(Latin p. 67)* `Matre (et) patre occisis regibusque duobus militaribus, regno unacum eo pertinentibus devastato insons evadit brāhmanas.` | *pending* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **295** | Mātaraṁ pitaraṁ hantvā rājāno dve ca sotthiye / veyyagghapañcamaṁ hantvā anīgho yāti brāhmaṇo. | *(Latin p. 67)* `Matre (et) patre occisis regibusque duobus brahma-nicis, occiso viro errante quinto insons evadit brāh-manas.` [hyphen-breaks `brahma-/nicis` and `brāh-/manas`] | *pending* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
-| **296** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ Buddha-gatā sati. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ auscultatores, quorum et interdiu et noctu semper Buddham respiciens recordatio (est).` | *pending* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
-| **297** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ Dhamma-gatā sati. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ auscultatores, quorum et interdiu et noctu semper legem respiciens recordatio (est).` | *pending* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **294** | Mātaraṁ pitaraṁ hantvā rājāno dve ca khattiye / raṭṭhaṁ sānucaraṁ hantvā anīgho¹ yāti brāhmaṇo. | *(Latin p. 67)* `Matre (et) patre occisis regibusque duobus militaribus, regno unacum eo pertinentibus devastato insons evadit brāhmanas.` | *(Müller p. 70)* `294. A true Brâhma`*n*`a goes scatheless, though he have killed father and mother, and two valiant kings, though he has destroyed a kingdom with all its subjects.` [Müller footnote keyed to 294-295 at foot of p. 70, continuing onto p. 71: `These two verses are either meant to show that a truly holy man who, by accident, commits all these crimes is guiltless, or they refer to some particular event in Buddha's history. The commentator is so startled that he explains them allegorically...`] | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **295** | Mātaraṁ pitaraṁ hantvā rājāno dve ca sotthiye / veyyagghapañcamaṁ hantvā anīgho yāti brāhmaṇo. | *(Latin p. 67)* `Matre (et) patre occisis regibusque duobus brahma-nicis, occiso viro errante quinto insons evadit brāh-manas.` [hyphen-breaks `brahma-/nicis` and `brāh-/manas`] | *(Müller p. 70)* `295. A true Brâhma`*n*`a goes scatheless, though he have killed father and mother, and two holy kings, and an eminent man besides.` [shares the joint V. 294-295 footnote] | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **296** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ Buddha-gatā sati. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ auscultatores, quorum et interdiu et noctu semper Buddham respiciens recordatio (est).` | *(Müller p. 71)* `296. The disciples of Gotama (Buddha) are always well awake, and their thoughts day and night are always set on Buddha.` [no footnote] | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **297** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ Dhamma-gatā sati. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ auscultatores, quorum et interdiu et noctu semper legem respiciens recordatio (est).` | *(Müller p. 71)* `297. The disciples of Gotama are always well awake, and their thoughts day and night are always set on the law.` [no footnote] | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
 
 ---
 
