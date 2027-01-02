@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 290 | attested | attested | (pending) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 291 | attested | attested | (pending) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 292 | attested | attested (leaf 0082 break) | (pending) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 293 | (pending leaf 0083) | (pending leaf 0084) | (pending) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 290 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 291 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 292 | attested | attested (cross-leaf 0082→0084) | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 293 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 29 廣衍品) |
 | --- | --- | --- | --- | --- |
-| **290** | Mattāsukhapariccāgā passe ce vipulaṁ sukhaṁ / caje mattāsukhaṁ dhīro sampassaṁ vipulaṁ sukhaṁ, | *(Latin p. 65)* `Exigui gaudii relictione si videt amplum gaudium, relinquat exiguum gaudium sapiens, amplum gaudium spectans.` | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **291** | Paradukkhūpadhānena¹ yo attano² sukham icchati / verasaṁsaggasaṁsaṭṭho verā so na pamuccati³. | *(Latin p. 65)* `Aliis dolorem imponendo qui suum ipsius gaudium exoptat, iracundiæ vinculo vinctus, iracundia ille non liberatur.` | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
-| **292** | Yaṁ hi kiccaṁ¹ apaviddhaṁ akiccaṁ pana kayrati² / unnaḷānaṁ³ pamattānaṁ tesaṁ vaḍḍhanti āsavā. | *(Latin pp. 65 → 67)* `Quod nempe faciendum (est) id` [break, leaf 0082 foot, no catchword — Latin continuation on leaf 0084] | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
-| **293** | *(pending leaf 0083)* | *(pending leaf 0084)* | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **290** | Mattāsukhapariccāgā passe ce vipulaṁ sukhaṁ / caje mattāsukhaṁ dhīro sampassaṁ vipulaṁ sukhaṁ, | *(Latin p. 65)* `Exigui gaudii relictione si videt amplum gaudium, relinquat exiguum gaudium sapiens, amplum gaudium spectans.` | *(Müller p. 70)* `290. If by leaving a small pleasure one sees a great pleasure, let a wise man leave the small pleasure, and look to the great.` | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **291** | Paradukkhūpadhānena¹ yo attano² sukham icchati / verasaṁsaggasaṁsaṭṭho verā so na pamuccati³. | *(Latin p. 65)* `Aliis dolorem imponendo qui suum ipsius gaudium exoptat, iracundiæ vinculo vinctus, iracundia ille non liberatur.` | *(Müller p. 70)* `291. He who, by causing pain to others, wishes to obtain pleasure for himself, he, entangled in the bonds of hatred, will never be free from hatred.` | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **292** | Yaṁ hi kiccaṁ¹ apaviddhaṁ akiccaṁ pana kayrati² / unnaḷānaṁ³ pamattānaṁ tesaṁ vaḍḍhanti āsavā. | *(Latin pp. 65 → 67)* `Quod nempe faciendum (est) id negligitur, (quod) rursus non faciendum (id) agitur; insolentium, socordium, horum crescunt cupiditates.` [cross-leaf break at `id / negligitur`: `id` is the final word of leaf 0082 foot with NO catchword; `negligitur` opens leaf 0084 head] | *(Müller p. 70)* `292. What ought to be done is neglected, what ought not to be done is done; the desires of unruly, thoughtless people are always increasing.` [Müller footnote: `292. Cf. Beal, Catena, p. 264.`] | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **293** | Yesañ ca susamāraddhā niccaṁ kāyagatā sati / akiccan te na sevanti kicce sātaccakārino, / satānaṁ sampajānānaṁ atthaṁ gacchanti āsavā. [THREE pādas in Fausbøll's setting — a six-line verse, not a four] | *(Latin p. 67)* `Quorum vero valde firma est semper corpus respi-ciens recordatio, quod non faciendum ii non perse-quuntur, quæ facienda semper agentes; recordantium intelligentium intereunt cupiditates.` [hyphen-breaks `respi-/ciens` and `perse-/quuntur`] | *(Müller p. 70)* `293. But they whose whole watchfulness is always directed to their body, who do not follow what ought not to be done, and who steadfastly do what ought to be done, the desires of such watchful and wise people will come to an end.` [no footnote] | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
 
 ---
 
