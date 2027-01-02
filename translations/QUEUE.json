@@ -450,7 +450,9 @@
       "rank": 25,
       "lane": "dhammapada",
       "title": "Dhammapada Pakinnakavagga (ch. 21) V. 298-301",
-      "status": "pending",
+      "status": "done",
+      "completed": "2027-01-02",
+      "commit": "<pending>",
       "target": "translations/dhammapada/pakinnakavagga-298-301-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -458,7 +460,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. Closed 2027-01-02 15:xx UTC by sarasvati-t3-pakinnakavagga-298-301-cont2 subagent (CONTINUATION-2 close-out of silent-dead 12:30 UTC CONTINUATION, itself closing the 09:30 RETRY-3 stub's 5 WIP commits); 0 fresh image calls by CONTINUATION-2 (reuse of prior WIP pixel-attestation); 6 findings A-F; completes V. 296-301 refrain-block across two builds; chapter-21 two-thirds complete."
     },
     {
       "id": "dhp-pakinnakavagga-302-305",
