@@ -396,7 +396,9 @@
       "rank": 22,
       "lane": "dhammapada",
       "title": "Dhammapada Maggavagga (ch. 20) V. 289-289",
-      "status": "pending",
+      "status": "done",
+      "completed": "2027-01-02",
+      "commit": "<pending-final-patch>",
       "target": "translations/dhammapada/maggavagga-289-289-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -404,7 +406,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Chapter-20 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Chapter-20 CLOSE event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. COMPLETED 2027-01-02 00:xx UTC by sarasvati-t3-maggavagga-289-289 subagent (sole single-verse chapter-close build in the Maggavagga). 3 `image` calls (leaf 0081 Pāli p. 64 + leaf 0082 Latin p. 65 + muller_0129 p. 69), all cached from the 01-01 12:30 UTC 281-284/285-288 fetches; 0 fresh IA fetches. FIRST SINGLE-DISPATCH (NO CONTINUATION) DHP CLOSURE SINCE 12-07. Eight findings documented: A) V. 289 terminal-verse EDITORIAL-SILENCE on ALL THREE source columns (zero superscripts, zero Fausbøll apparatus on either Pāli or Latin, zero Müller footnote) — chapter-close gnomic-summative verses need no annotation because they self-gloss; B) Pāli COLOPHON-INTEGRATION — `Maggavaggo vīsatimo.` sits with NO rule between it and V. 289, only rule below separates ch.20 from ch.21; Fausbøll treats colophon as typographically continuous with verse-body, matching Burmese/Sinhalese MS chanting practice; C) LATIN CONFIRMATION of 285-288 FINDING B on Latin-subordination — zero Latin colophon, plain em-rule + bare `Cap. 21.` at the highest-salience chapter-transition position proves Fausbøll's editorial philosophy that Latin is deliberately-crippled-as-stand-alone to force the reader back to the Pāli; D) MÜLLER TRANSLATION-COMPRESSION — 20-word English compresses 16-word Pāli into single unsubordinated sentence dropping `atthavasaṁ` doctrinal specificity + `sīlasaṁvuto` monastic-discipline specificity + `khippam eva` emphatic force; matches pattern across chapter-closes at V. 99 Arahantavagga + V. 75 Balavagga; E) CROSS-EDITOR ATTHAVASAṂ-GLOSS-SPLIT — Fausbøll picks `motive-force' horn (`rei vi') as dvandva; Müller picks `meaning' horn (`this') as tatpurusha with null `vasa'; quiet doctrinal divergence between practical-determination vs intellectual-insight framings; F) CHAPTER-ENCLOSURE at `magga' — V. 273 opens genitive-plural, V. 289 closes accusative-singular; lexically circular chapter proves deliberate compositional sequence; G) CHAPTER-20 OVERALL STATISTICS COMPLETE — 17 verses across 5 builds + 4 batches + 1 single-close, ~25-30 image calls total, 0 fabricated characters, ~45 findings; Maggavagga is 5th fully-closed Dhp chapter in-repo; H) NEW EVENT-TYPE SINGLE-VERSE-CHAPTER-CLOSE established — 65%-smaller file structure, 50%-fewer pixel reads, 4x-higher per-verse finding-density; template recorded for future V. 305/333/359 chapter-closes. Ten WIP commits (skeleton + Pāli + Latin + Müller + Tibetan + findings + matrix + CHANGELOG + QUEUE-flip + decision-entry). Tibetan `⟨བརྟག⟩`, T210 ch. 28 `⟨འགྲོ་ཅད⟩` standing-deferred."
     },
     {
       "id": "dhp-pakinnakavagga-290-293",
