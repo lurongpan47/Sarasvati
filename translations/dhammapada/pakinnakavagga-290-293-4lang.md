@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 29 廣衍品) |
 | --- | --- | --- | --- | --- |
-| **290** | *(pending commit)* | *(pending commit)* | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **291** | *(pending commit)* | *(pending commit)* | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
-| **292** | *(pending commit)* | *(pending commit)* | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
-| **293** | *(pending commit)* | *(pending commit)* | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **290** | Mattāsukhapariccāgā passe ce vipulaṁ sukhaṁ / caje mattāsukhaṁ dhīro sampassaṁ vipulaṁ sukhaṁ, | *(Latin p. 65)* `Exigui gaudii relictione si videt amplum gaudium, relinquat exiguum gaudium sapiens, amplum gaudium spectans.` | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **291** | Paradukkhūpadhānena¹ yo attano² sukham icchati / verasaṁsaggasaṁsaṭṭho verā so na pamuccati³. | *(Latin p. 65)* `Aliis dolorem imponendo qui suum ipsius gaudium exoptat, iracundiæ vinculo vinctus, iracundia ille non liberatur.` | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **292** | Yaṁ hi kiccaṁ¹ apaviddhaṁ akiccaṁ pana kayrati² / unnaḷānaṁ³ pamattānaṁ tesaṁ vaḍḍhanti āsavā. | *(Latin pp. 65 → 67)* `Quod nempe faciendum (est) id` [break, leaf 0082 foot, no catchword — Latin continuation on leaf 0084] | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
+| **293** | *(pending leaf 0083)* | *(pending leaf 0084)* | *(pending commit)* | ⟨འགྲོ་ཅད·T210 ch. 29 廣衍品 CDN pixel-fetch deferred⟩ |
 
 ---
 
