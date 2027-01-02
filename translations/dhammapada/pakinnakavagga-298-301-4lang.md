@@ -58,7 +58,14 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 ## Tibetan machine-draft column ⟨བརྟག⟩ — machine draft awaiting Tibetan-scholar review
 
-*(populated after Pāli is attested)*
+*No canonical Tibetan Dhammapada exists. Drafts below are SARASVATĪ MACHINE-RENDERING of the Pāli sense into Classical Tibetan verse, fully `⟨བརྟག⟩` marked.*
+
+- **V. 298** ⟨བརྟག⟩ གོ་ཏམ་ཉན་ཐོས་པ་རྒྱག་ཎམས་ཉིན་མཚན་ལེགས་པར་སད་ཁ་ཉིན་མཚན་དང་མཚན་མོ་རྒྱཔ་ཏུ་དགེ་འདུན་ལ་དྲན་པ་ས་གནས་པཁ (*The disciples of Gotama awaken, well-awakened, always — they whose mindfulness, day and night, constantly abides directed to the Saṁgha.*)
+- **V. 299** ⟨བརྟག⟩ གོ་ཏམ་ཉན་ཐོས་པ་རྒྱག་ཎམས་ཉིན་མཚན་ལེགས་པར་སད་ཁ་ཉིན་མཚན་དང་མཚན་མོ་རྒྱཔ་ཏུ་ལུས་ལ་དྲན་པ་ས་གནས་པཁ (*The disciples of Gotama awaken, well-awakened, always — they whose mindfulness, day and night, constantly abides directed to the body (kāya).*)
+- **V. 300** ⟨བརྟག⟩ གོ་ཏམ་ཉན་ཐོས་པ་རྒྱག་ཎམས་ཉིན་མཚན་ལེགས་པར་སད་ཁ་ཉིན་མཚན་དང་མཚན་མོ་མི་འཚེ་བ་ལ་དགའ་པའི་སེམས་སོཁ (*The disciples of Gotama awaken, well-awakened, always — their mind, day and night, delights in non-harming (ahiṁsā).*) [NOTE: refrain-shape changes at V. 300 from `-gatā sati' (`mindfulness directed to X') to `rato mano' (`mind delights in X'); the Tibetan draft follows the Pāli shift.]
+- **V. 301** ⟨བརྟག⟩ གོ་ཏམ་ཉན་ཐོས་པ་རྒྱག་ཎམས་ཉིན་མཚན་ལེགས་པར་སད་ཁ་ཉིན་མཚན་དང་མཚན་མོ་སྒོམ་པ་ལ་དགའ་པའི་སེམས་སོཁ (*The disciples of Gotama awaken, well-awakened, always — their mind, day and night, delights in meditation (bhāvanā / sgom pa).*)
+
+*Note: V. 298-301 close the six-verse `Suppabuddhaṁ pabujjhanti' refrain-series (V. 296-301) opened in the V. 294-297 build. The Tibetan drafts preserve the refrain's formulaic repetition while marking the refrain-shape-shift at V. 300 where `niccaṁ X-gatā sati' (`always mindfulness directed to X') gives way to `X-rato mano' (`mind delights in X') — a shift that the Pāli, Latin, and Müller texts all honour, and which the Tibetan draft also respects.*
 
 ---
 
