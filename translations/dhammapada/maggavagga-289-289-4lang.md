@@ -50,7 +50,11 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 ## Tibetan machine-draft column ⟨བརྟག⟩ — machine draft awaiting Tibetan-scholar review
 
-*(populated after pixel-reads)*
+*No canonical Tibetan Dhammapada exists. The draft below is a SARASVATĪ MACHINE-RENDERING of the Pāli sense into Classical Tibetan verse, fully `⟨བརྟག⟩` marked.*
+
+- **V. 289** ⟨བརྟག⟩ དོན་དུ་དེ་ཤེས་ནས་མཁས་པ་ཏིཔལ་མདོམ་པ་དང་ལྡན་པ། ། མྱ་ངན་ལས་འདས་པར་འགྲོ་བའི་ལམ་མར་དུ་དག་པ་བཡ། ། (*Knowing this profit-ground, the wise one restrained in morality should swiftly clear the path that leads to Nirvāṇa.*)
+
+*The chapter-20 colophon (Pāli `Maggavaggo vīsatimo.`) is rendered in the header title as Tibetan `ལམ་གྱི་ཚོམས་ལེའུའི་མཏུདྷ་གི་ཚིགས་བཅད།` (⟨བརྟག⟩ 'the closing verse of the chapter of the Path') — machine-draft only, not a canonical Tibetan colophon.*
 
 ---
 
