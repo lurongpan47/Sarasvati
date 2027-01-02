@@ -432,7 +432,9 @@
       "rank": 24,
       "lane": "dhammapada",
       "title": "Dhammapada Pakinnakavagga (ch. 21) V. 294-297",
-      "status": "pending",
+      "status": "done",
+      "completed": "2027-01-02",
+      "commit": "<pending>",
       "target": "translations/dhammapada/pakinnakavagga-294-297-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -440,7 +442,7 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter. Closed 2027-01-02 06:xx UTC by sarasvati-t3-pakinnakavagga-294-297 subagent; 4 image calls; 1 fresh IA fetch (muller_0131); chapter-21 body-continuation; THIRD consecutive single-dispatch Dhp closure in 24h."
     },
     {
       "id": "dhp-pakinnakavagga-298-301",
