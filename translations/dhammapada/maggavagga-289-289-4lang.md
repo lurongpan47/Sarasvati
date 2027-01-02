@@ -30,7 +30,7 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 289 | pending pixel-read | pending pixel-read | pending pixel-read | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 289 | attested | pending pixel-read | pending pixel-read | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -38,7 +38,7 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 道行品) |
 | --- | --- | --- | --- | --- |
-| **289** | *(pixel-read pending)* | *(pixel-read pending)* | *(pixel-read pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **289** | Etam atthavasaṁ ñatvā paṇḍito sīlasaṁvuto / nibbānagamanaṁ maggaṁ khippam eva visodhaye. | *(pixel-read pending)* | *(pixel-read pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 道行品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
 
 ---
 
