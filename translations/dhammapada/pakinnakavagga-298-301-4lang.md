@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 298 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 299 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 300 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 301 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 298 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 299 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 300 | attested | attested (with intra-word breaks `au-/scultatores' and `mansuetu-/dine') | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 301 | attested | attested | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 廣衍品) |
 | --- | --- | --- | --- | --- |
-| **298** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ Saṁgha-gatā sati. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **299** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ kāyagatā sati. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
-| **300** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā. / yesaṁ divā ca ratto ca ahiṁsāya rato mano. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
-| **301** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca bhāvanāya rato mano. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **298** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ Saṁgha-gatā sati. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ au-scultatores, quorum et interdiu et noctu semper conventum respiciens recordatio (est).` [intra-word break `au-/scultatores'] | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **299** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ kāyagatā sati. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ auscultatores, quorum et interdiu et noctu semper corpus respiciens recordatio (est).` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **300** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā. / yesaṁ divā ca ratto ca ahiṁsāya rato mano. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ au-scultatores, quorum et interdiu et noctu mansuetu-dine gaudens mens (est).` [intra-word breaks `au-/scultatores' and `mansuetu-/dine' — TWO intra-word hyphen-breaks in a single Latin verse, matching V. 295 double-break pattern; plus Latin-foot-apparatus `V. 300. Cfr. S., Fr. p. 32.' — a cross-reference to the Schiefner/Fragments Sanskrit-parallel collection] | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **301** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca bhāvanāya rato mano. | *(Latin p. 67)* `Vigilantissime vigilant semper Gotamidæ auscultatores, quorum et interdiu et noctu meditatione gaudens mens (est).` | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
 
 ---
 
