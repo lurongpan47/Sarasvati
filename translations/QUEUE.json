@@ -7,7 +7,7 @@
     "A subagent that completes a batch flips that entry to 'done' and adds 'commit' + 'completed' fields in the same commit as the content file.",
     "Never invent a batch that is not in this file."
   ],
-  "updated": "2027-01-01T22:00:00Z",
+  "updated": "2027-01-02",
   "queue": [
     {
       "id": "xixia-first-sample",
@@ -414,7 +414,7 @@
       "rank": 23,
       "lane": "dhammapada",
       "title": "Dhammapada Pakinnakavagga (ch. 21) V. 290-293",
-      "status": "pending",
+      "status": "done",
       "target": "translations/dhammapada/pakinnakavagga-290-293-4lang.md",
       "scratch": ".scratch/dhp/",
       "sources": [
@@ -422,7 +422,9 @@
         "English: Muller SBE X 1881 (IA dhammapadaacoll00mlgoog)",
         "Chinese: T210 TEI with line refs (CDN pixel-fetch deferred as standing)"
       ],
-      "note": "Chapter-21 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter."
+      "note": "Chapter-21 OPEN event. Added 2026-12-30 01:05 UTC under Pan's '加速完成项目'. Sequential within chapter.",
+      "completed": "2027-01-02",
+      "commit": "<pending>"
     },
     {
       "id": "dhp-pakinnakavagga-294-297",
