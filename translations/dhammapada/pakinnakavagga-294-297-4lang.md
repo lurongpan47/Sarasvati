@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 294 | attested | attested | attested (with joint 294-295 footnote) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
-| 295 | attested | attested (with cross-line hyphen-breaks `brahma-/nicis` and `brāh-/manas`) | attested (shares V. 294 footnote) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
-| 296 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
-| 297 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft (pending) |
+| 294 | attested | attested | attested (with joint 294-295 footnote) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 295 | attested | attested (with cross-line hyphen-breaks `brahma-/nicis` and `brāh-/manas`) | attested (shares V. 294 footnote) | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 296 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 297 | attested | attested | attested | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -60,7 +60,12 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 *No canonical Tibetan Dhammapada exists. Drafts below are SARASVATĪ MACHINE-RENDERING of the Pāli sense into Classical Tibetan verse, fully `⟨བརྟག⟩` marked.*
 
-*(pending)*
+- **V. 294** ⟨བརྟག⟩ མ་དང་ཕ་བསད་ནས་རྒྱལ་པོ་རྒྱལ་རིགས་གཉིས་ས་ རྒྱར་མེད་པར་བསད་ནས་ཁ་རྒྱལ་ཁམས་༦ས་བཅས་པ་དང་བཅས་མྱོངས་བསད་ནས་བྲེམ་ཛེ་སྒྲིབ་མེད་པར་བྲམ་ཛེ་ཨཁྲཔ་རིབ་མ་སོང་ངོ། (*Having killed mother and father and two kshatriya-king[s] and the realm together with its retinue, the brāhmaṇa goes on without grief.*)
+- **V. 295** ⟨བརྟག⟩ མ་དང་ཕ་བསད་ནས་བྲམ་ཛེ་ཁྱིམ་པ་རྒྱལ་པོ་གཉིས་ས་ སྤར་མ་ལྔ་ཕྱེད་ཁྱི་ལྔ་མཁར་བསད་ནས་ཨཁྲཔ་རིབ་མ་སོང་ངོ། (*Having killed mother and father and two brahmanical-king[s], and having killed the wandering man as the fifth, the brāhmaṇa goes on without grief.*) [NOTE: Fausbøll's own Pāli-side apparatus observes `the meaning of veyyaggha is still very doubtful` — the Tibetan draft renders it as `wandering man / fifth-outsider` conjecturally and explicitly retains `⟨བརྟག⟩` for the referent.]
+- **V. 296** ⟨བརྟག⟩ གོ་ཏམ་ཉན་ཐོས་པ་རྒྱིང་ཎམས་ཉིན་མཚན་ལེགས་པར་སད་བྷཧྱང་བསད་ཁ་ཉིན་མཚན་དང་མཚན་མོ་རྒྱཔ་ཏུ་སངས་རྒྱས་ལ་དྲན་པ་ས་གནས་པ། (*The disciples of Gotama awaken, well-awakened, always — they whose mindfulness, day and night, constantly abides directed to the Buddha.*)
+- **V. 297** ⟨བརྟག⟩ གོ་ཏམ་ཉན་ཐོས་པ་རྒྱིང་ཎམས་ཉིན་མཚན་ལེགས་པར་སད་བྷཧྱང་བསད་ཁ་ཉིན་མཚན་དང་མཚན་མོ་རྒྱཔ་ཏུ་ཆོས་ལ་དྲན་པ་ས་གནས་པ། (*The disciples of Gotama awaken, well-awakened, always — they whose mindfulness, day and night, constantly abides directed to the Dhamma.*)
+
+*Note: V. 296 and V. 297 are the first two of a six-verse `Suppabuddhaṁ pabujjhanti` refrain-series (V. 296-301) on Fausbøll's leaf 0083. The Tibetan drafts preserve the refrain's formulaic repetition — only the object of mindfulness (Buddha / Dhamma) differs between adjacent verses.*
 
 ---
 
