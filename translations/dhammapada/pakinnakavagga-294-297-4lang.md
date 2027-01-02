@@ -2,7 +2,7 @@
 
 *Dhammapada, chapter 21 Pakiṇṇakavagga **verses 294, 295, 296, 297** — the CHAPTER-21 BODY-CONTINUATION batch, sequential to V. 290-293 (commit `8fb8c54`, built 2027-01-02 earlier today). The target quartet carries V. 294's **MĀTARAṀ PITARAṀ HANTVĀ / ANĪGHO** shocking-formula (`by having killed mother and father, and two kshatriya kings, and a realm with its retinue — the brāhmaṇa goes on unperturbed`); V. 295's **VEYYAGGHA-PAÑCAMA** variant-formula (`by having killed mother and father, and two brahmanical kings, having killed the veyyaggha-fifth — the brāhmaṇa goes on unperturbed`) which Fausbøll's own apparatus flags as `the meaning of veyyaggha is still very doubtful`; V. 296-297's **SUPPABUDDHAṀ PABUJJHANTI** opening of the Gotama-sāvaka refrain-series (`the disciples of Gotama awaken well-awakened, whose mindfulness is ever, day and night, directed to the Buddha / Dhamma`). V. 296-297 are the first two of a six-verse formulaic refrain-series that continues V. 298-301 (Saṁgha, body, ahiṁsā, bhāvanā) on p. 66 of Fausbøll's Pāli text.*
 
-*SKELETON COMMITTED FIRST (early-commit discipline 2027-01-02 under the continuing silent-death-prevention template). Findings will accumulate in WIP commits as pixel work proceeds.*
+*All pixel-attestation complete as of final commit 2027-01-02 06:xx UTC. See attestation matrix at the foot of this file.*
 
 ## Sources
 
@@ -38,8 +38,6 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 ---
 
 ## Four-column parallel text
-
-*(WIP — pixel attestation in progress)*
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 29 廣衍品) |
 | --- | --- | --- | --- | --- |
