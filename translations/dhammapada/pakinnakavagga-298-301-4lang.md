@@ -30,10 +30,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll) | Latin (Fausbøll) | English (Müller) | Chinese (T210) | Tibetan (draft) |
 | --- | --- | --- | --- | --- | --- |
-| 298 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 299 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 300 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
-| 301 | pending | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 298 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 299 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 300 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
+| 301 | attested | pending | pending | ⟨འགྲོ་ཅད⟩ | ⟨བརྟག⟩ machine-draft |
 
 ---
 
@@ -43,10 +43,10 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 | V. | Pāli (Fausbøll 1900) | Fausbøll Latin (1900) | English (Müller SBE X 1881) | Chinese (Taishō T210, ch. 28 廣衍品) |
 | --- | --- | --- | --- | --- |
-| **298** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
-| **299** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
-| **300** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
-| **301** | *(pending)* | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **298** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ Saṁgha-gatā sati. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred 2026-10-23 → present⟩ |
+| **299** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca niccaṁ kāyagatā sati. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **300** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā. / yesaṁ divā ca ratto ca ahiṁsāya rato mano. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
+| **301** | Suppabuddhaṁ pabujjhanti sadā Gotamasāvakā / yesaṁ divā ca ratto ca bhāvanāya rato mano. | *(pending)* | *(pending)* | ⟨འགྲོ་ཅད·T210 ch. 28 廣衍品 CDN pixel-fetch deferred⟩ |
 
 ---
 
