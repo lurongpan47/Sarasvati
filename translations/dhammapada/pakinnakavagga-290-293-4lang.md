@@ -58,7 +58,14 @@ Translations and apparatus text pixel-attested from public-domain sources (Fausb
 
 ## Tibetan machine-draft column ⟨བརྟག⟩ — machine draft awaiting Tibetan-scholar review
 
-*(pending commit)*
+*No canonical Tibetan Dhammapada exists. Drafts below are SARASVATĪ MACHINE-RENDERING of the Pāli sense into Classical Tibetan verse, fully `⟨བརྟག⟩` marked.*
+
+- **V. 290** ⟨བརྟག⟩ སསར་བདེ་བ་ཆུང་ངུ་རིམ་བཟུང་བས་མཐོང་ཅེ། །བདེ་བ་ཆུང་ངུ་མཁས་པས་སྤངས་རིམ་བཟུང་མཐོང་བཟུང་བ་བདེ་བ། ། (*If by relinquishing a small happiness he would see a vast happiness, let the wise one, looking on the vast happiness, relinquish the small.*)
+- **V. 291** ⟨བརྟག⟩ གཞན་ལ་སྡུག་བསྒྲུབ་ནས་རང་གི་བདེ་བ་འདོད་པ། །ཟེ་སྒིག་མཐུད་པའི་འཆིང་བས་བཅིངས་པ་དེ་ཟེ་སྒྲིབ་ལས་མ་གྲོལ། ། (*He who, inflicting pain on others, seeks his own happiness — tangled in the coils of hatred, he is not freed from hatred.*)
+- **V. 292** ⟨བརྟག⟩ གང་ཞིག་བྱ་བའི་རིགས་དོར་བསྒྱུར། །བྱ་མི་རུང་བའི་རིགས་བྱས་ན། །ཁེངས་ཤིང་བག་རྡུལ་བ་མེད་པ་རནམས་ལ་ཟག་པའི་མགྷེ་བ་འཕེལ། ། (*What should be done is thrown away; what should not be done is pursued. For the up-reed-ish (arrogant-swollen) and the heedless, their taints increase.*)
+- **V. 293** ⟨བརྟག⟩ གང་དག་རྟག་ཏུ་ལུས་ལ་དྲན་པ་ལེགས་པར་ཞུགས་ཤིང། །བྱ་མི་རུང་བ་མི་སྤྱོད་ཅིང་བྱ་བའི་ལམ་ནི་སྤྱོད་པ། །དཌྷན་པ་ཤེས་བཞིན་ཤེས་རིག་དང་ལྡན་པ་རནམས་ལ་ཟག་པ་འཕེལ་ཞིང་མཐར་པར་འགྱུར། ། (*But for those whose mindfulness-of-body is ever firmly undertaken, who do not pursue what should not be done and practise unremittingly what should be done — for those mindful, wise ones, their taints come to an end.*)
+
+*Note: V. 293 is a THREE-pāda verse in Fausbøll's setting (six lines of Roman text, not four) — the Tibetan draft above honours the three-clause structure.*
 
 ---
 
